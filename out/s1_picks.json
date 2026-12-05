@@ -418,7 +418,7 @@
    "round": 4,
    "label": "CIN RD4",
    "original": "Cincinnati Aces",
-   "owner": "Chicago Flames"
+   "owner": "San Diego Sol"
   },
   {
    "pick": 61,
@@ -563,14 +563,6 @@
  ],
  "trades": [
   {
-   "message_id": "1578694282385293394",
-   "date": "2026-12-05",
-   "pick": "CIN RD4",
-   "from": "San Diego Sol",
-   "to": "Chicago Flames",
-   "text": "S1 Cincinnato Round 4 Pick"
-  },
-  {
    "message_id": "1578702977609244725",
    "date": "2026-12-05",
    "pick": "TOR RD2",
@@ -587,8 +579,5 @@
    "text": "Destin's 1st round pick"
   }
  ],
- "warnings": [
-  "[2026-12-05 msg 1578694282385293394] CIN already owns CHC RD1",
-  "[2026-12-05 msg 1578694282385293394] CIN RD4 was owned by SD, not CIN - applied anyway"
- ]
+ "warnings": []
 }
