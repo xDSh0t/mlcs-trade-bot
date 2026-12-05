@@ -1,0 +1,198 @@
+"""MLCS trade bot: reads the transactions channel, applies pick trades on top of
+Bus's base order, and writes the current pick ownership.
+
+Run:  python bot.py            (reads token.txt or DISCORD_BOT_TOKEN)
+      python bot.py --offline  (re-uses messages.json from the last run)
+
+The whole channel is re-read every run, so edited or deleted trade posts are
+picked up automatically.
+"""
+import json
+import os
+import sys
+import time
+import urllib.error
+import urllib.request
+
+from parse_trades import parse_message
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+API = "https://discord.com/api/v10"
+TEAM_ORDER = ["VAN", "SD", "LV", "TOR", "CLE", "SED", "NY", "NO",
+              "CHC", "JAX", "LA", "HOU", "CIN", "PHI", "OKC", "DES"]
+
+
+def path(name):
+    return os.path.join(HERE, name)
+
+
+def load_config():
+    with open(path("config.json"), encoding="utf-8") as f:
+        return json.load(f)
+
+
+def token():
+    t = os.environ.get("DISCORD_BOT_TOKEN")
+    for name in ("token.txt", "token.txt.txt"):  # Notepad + hidden extensions can double it
+        if not t and os.path.exists(path(name)):
+            t = open(path(name), encoding="utf-8-sig").read().strip()
+    if not t:
+        sys.exit("No bot token: put it in token.txt next to bot.py (or set DISCORD_BOT_TOKEN).")
+    return t
+
+
+def api(route, tok):
+    req = urllib.request.Request(API + route, headers={
+        "Authorization": "Bot " + tok, "User-Agent": "MLCSTradeBot (local, 1.0)"})
+    while True:
+        try:
+            with urllib.request.urlopen(req) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            if e.code == 429:
+                time.sleep(float(json.load(e).get("retry_after", 1)) + 0.2)
+                continue
+            body = e.read().decode("utf-8", "replace")
+            hints = {401: "token is wrong or was reset",
+                     403: "bot can't see that channel (check View Channel + Read Message History)",
+                     404: "channel id is wrong, or the bot isn't in that server"}
+            sys.exit(f"Discord error {e.code} on {route}: {hints.get(e.code, body)}")
+
+
+def fetch_messages(cfg, tok):
+    ch = cfg["channel_id"]
+    info = api(f"/channels/{ch}", tok)
+    roles = {r["id"]: r["name"] for r in api(f"/guilds/{info['guild_id']}/roles", tok)}
+    msgs, after = [], cfg.get("start_after_message_id") or "0"
+    while True:
+        page = api(f"/channels/{ch}/messages?limit=100&after={after}", tok)
+        if not page:
+            break
+        msgs.extend(page)
+        after = max(page, key=lambda m: int(m["id"]))["id"]
+        if len(page) < 100:
+            break
+    msgs.sort(key=lambda m: int(m["id"]))
+    slim = [{"id": m["id"], "time": m["timestamp"], "author": m["author"].get("global_name") or m["author"]["username"],
+             "content": m.get("content", ""),
+             "embeds": [" ".join(filter(None, [e.get("title"), e.get("description")] +
+                                        [f"{fl.get('name', '')}: {fl.get('value', '')}" for fl in e.get("fields", [])]))
+                        for e in m.get("embeds", [])]} for m in msgs]
+    return slim, roles
+
+
+def apply_trades(msgs, roles, base):
+    owner = {(p["original"], p["round"]): p["owner"] for p in base}
+    log, warnings = [], []
+    for m in msgs:
+        text = "\n".join([m["content"]] + m["embeds"])
+        moves, notes = parse_message(text, roles)
+        for n in notes:
+            warnings.append(f"[{m['time'][:10]} msg {m['id']}] {n}")
+        for mv in moves:
+            key = (mv["original"], mv["round"])
+            if key not in owner:
+                warnings.append(f"[{m['time'][:10]} msg {m['id']}] unknown pick {key}")
+                continue
+            before = owner[key]
+            if before == mv["receiver"]:
+                warnings.append(f"[{m['time'][:10]} msg {m['id']}] {mv['receiver']} already owns {key[0]} RD{key[1]}")
+                continue
+            if mv["giver"] and before != mv["giver"]:
+                warnings.append(f"[{m['time'][:10]} msg {m['id']}] {key[0]} RD{key[1]} was owned by {before}, "
+                                f"not {mv['giver']} - applied anyway")
+            owner[key] = mv["receiver"]
+            log.append({"message_id": m["id"], "date": m["time"][:10], "pick": f"{key[0]} RD{key[1]}",
+                        "from": before, "to": mv["receiver"], "text": mv["text"]})
+    return owner, log, warnings
+
+
+def grid_rows(owner, base):
+    """Rows for the 'S1 Draft Update' tab (paste at C7), same dash layout as the sheet."""
+    lines = []
+    for team in TEAM_ORDER:
+        row = []
+        for rd in range(1, 6):
+            mine = owner.get((team, rd)) == team
+            acq = [f"{p['original']} RD{rd}" for p in base
+                   if p["round"] == rd and p["original"] != team and owner[(p["original"], rd)] == team]
+            picks = ([f"Rd {rd}"] if mine else []) + acq
+            if not picks:
+                cells = ["-", "", ""]
+            elif len(picks) == 1:
+                cells = ["-", picks[0], "-"]
+            elif len(picks) == 2:
+                cells = picks + ["-"] if mine else ["-"] + picks
+            else:
+                cells = picks[:3]
+            row += cells
+        lines.append(row)
+    return lines
+
+
+TEAM_NAMES = {"VAN": "Vancouver Ravens", "SD": "San Diego Sol", "LV": "Las Vegas Lights", "TOR": "Toronto Tempest",
+              "CLE": "Cleveland Steel", "SED": "Sedona Sentinels", "NY": "New York Knights", "NO": "New Orleans Krewe",
+              "CHC": "Chicago Flames", "JAX": "Jacksonville Kings", "LA": "Los Angeles Devils", "HOU": "Houston Havoc",
+              "CIN": "Cincinnati Aces", "PHI": "Philadelphia Phantoms", "OKC": "Oklahoma City Bison", "DES": "Destin Hurricanes"}
+
+
+def write_csv(name, rows):
+    import csv
+    with open(path(name), "w", encoding="utf-8", newline="") as f:
+        csv.writer(f, lineterminator="\n").writerows(rows)
+
+
+def write_if_changed(name, text):
+    p = path(name)
+    if os.path.exists(p) and open(p, encoding="utf-8").read() == text:
+        return
+    with open(p, "w", encoding="utf-8", newline="\n") as f:
+        f.write(text)
+
+
+def main():
+    cfg = load_config()
+    base = json.load(open(path("base_order_s1.json"), encoding="utf-8"))
+    if "--offline" in sys.argv:
+        cache = json.load(open(path("messages.json"), encoding="utf-8"))
+        msgs, roles = cache["messages"], cache["roles"]
+    else:
+        msgs, roles = fetch_messages(cfg, token())
+        json.dump({"messages": msgs, "roles": roles}, open(path("messages.json"), "w", encoding="utf-8"), indent=1)
+    owner, log, warnings = apply_trades(msgs, roles, base)
+    os.makedirs(path("out"), exist_ok=True)
+
+    # 1) S1 Draft Update grid (paste/IMPORTDATA at C7): 16 rows x 15 cells, sheet's dash layout
+    grid = grid_rows(owner, base)
+    write_csv("out/s1_grid.csv", grid)
+    with open(path("S1_Draft_Update_paste_C7.txt"), "w", encoding="utf-8", newline="\r\n") as f:
+        f.write("\n".join("\t".join(r) for r in grid) + "\n")
+    # 2) owners table (same shape as 'S1 Draft Pick Value Data'!Y21:AN36): team name + 15 cells, full labels
+    owners = []
+    for team, row in zip(TEAM_ORDER, grid):
+        owners.append([TEAM_NAMES[team]] + [f"{team} RD{i // 3 + 1}" if c.startswith("Rd ") else c for i, c in enumerate(row)])
+    write_csv("out/s1_owners.csv", owners)
+    # 3) trade log
+    write_csv("out/s1_trades.csv", [["Date", "Pick", "From", "To", "As written", "Message"]] +
+              [[t["date"], t["pick"], TEAM_NAMES[t["from"]], TEAM_NAMES[t["to"]], t["text"], t["message_id"]] for t in log])
+    # 4) everything for the website
+    order = [{"pick": p["pick"], "round": p["round"], "label": f"{p['original']} RD{p['round']}",
+              "original": TEAM_NAMES[p["original"]], "owner": TEAM_NAMES[owner[(p["original"], p["round"])]]} for p in base]
+    state = {"order": order, "trades": [dict(t, **{"from": TEAM_NAMES[t["from"]], "to": TEAM_NAMES[t["to"]]}) for t in log],
+             "warnings": warnings}
+    write_if_changed("out/s1_picks.json", json.dumps(state, indent=1, ensure_ascii=False) + "\n")
+    # once-a-day heartbeat so GitHub keeps the schedule switched on even when nobody trades
+    write_if_changed("out/last_checked.txt", time.strftime("%Y-%m-%d", time.gmtime()) + "\n")
+
+    print(f"Read {len(msgs)} message(s), applied {len(log)} pick move(s).")
+    for t in log:
+        print(f"  {t['date']}  {t['pick']}: {t['from']} -> {t['to']}   [{t['text']}]")
+    if warnings:
+        print("Check these:")
+        for w in warnings:
+            print("  " + w)
+    print("Wrote out/ (s1_grid.csv, s1_owners.csv, s1_trades.csv, s1_picks.json) and S1_Draft_Update_paste_C7.txt")
+
+
+if __name__ == "__main__":
+    main()

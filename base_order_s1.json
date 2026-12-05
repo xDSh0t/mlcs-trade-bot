@@ -1,0 +1,482 @@
+[
+ {
+  "pick": 1,
+  "round": 1,
+  "original": "CLE",
+  "owner": "CHC"
+ },
+ {
+  "pick": 2,
+  "round": 1,
+  "original": "LV",
+  "owner": "DES"
+ },
+ {
+  "pick": 3,
+  "round": 1,
+  "original": "HOU",
+  "owner": "SD"
+ },
+ {
+  "pick": 4,
+  "round": 1,
+  "original": "SD",
+  "owner": "SD"
+ },
+ {
+  "pick": 5,
+  "round": 1,
+  "original": "CIN",
+  "owner": "TOR"
+ },
+ {
+  "pick": 6,
+  "round": 1,
+  "original": "OKC",
+  "owner": "SED"
+ },
+ {
+  "pick": 7,
+  "round": 1,
+  "original": "CHC",
+  "owner": "CIN"
+ },
+ {
+  "pick": 8,
+  "round": 1,
+  "original": "DES",
+  "owner": "HOU"
+ },
+ {
+  "pick": 9,
+  "round": 1,
+  "original": "PHI",
+  "owner": "DES"
+ },
+ {
+  "pick": 10,
+  "round": 1,
+  "original": "TOR",
+  "owner": "TOR"
+ },
+ {
+  "pick": 11,
+  "round": 1,
+  "original": "SED",
+  "owner": "OKC"
+ },
+ {
+  "pick": 12,
+  "round": 1,
+  "original": "LA",
+  "owner": "OKC"
+ },
+ {
+  "pick": 13,
+  "round": 1,
+  "original": "NY",
+  "owner": "NY"
+ },
+ {
+  "pick": 14,
+  "round": 1,
+  "original": "JAX",
+  "owner": "CLE"
+ },
+ {
+  "pick": 15,
+  "round": 1,
+  "original": "VAN",
+  "owner": "LA"
+ },
+ {
+  "pick": 16,
+  "round": 1,
+  "original": "NO",
+  "owner": "NO"
+ },
+ {
+  "pick": 17,
+  "round": 2,
+  "original": "NO",
+  "owner": "NO"
+ },
+ {
+  "pick": 18,
+  "round": 2,
+  "original": "VAN",
+  "owner": "VAN"
+ },
+ {
+  "pick": 19,
+  "round": 2,
+  "original": "JAX",
+  "owner": "HOU"
+ },
+ {
+  "pick": 20,
+  "round": 2,
+  "original": "NY",
+  "owner": "NY"
+ },
+ {
+  "pick": 21,
+  "round": 2,
+  "original": "LA",
+  "owner": "JAX"
+ },
+ {
+  "pick": 22,
+  "round": 2,
+  "original": "SED",
+  "owner": "SED"
+ },
+ {
+  "pick": 23,
+  "round": 2,
+  "original": "TOR",
+  "owner": "TOR"
+ },
+ {
+  "pick": 24,
+  "round": 2,
+  "original": "PHI",
+  "owner": "DES"
+ },
+ {
+  "pick": 25,
+  "round": 2,
+  "original": "DES",
+  "owner": "CLE"
+ },
+ {
+  "pick": 26,
+  "round": 2,
+  "original": "CHC",
+  "owner": "CHC"
+ },
+ {
+  "pick": 27,
+  "round": 2,
+  "original": "OKC",
+  "owner": "DES"
+ },
+ {
+  "pick": 28,
+  "round": 2,
+  "original": "CIN",
+  "owner": "JAX"
+ },
+ {
+  "pick": 29,
+  "round": 2,
+  "original": "SD",
+  "owner": "CIN"
+ },
+ {
+  "pick": 30,
+  "round": 2,
+  "original": "HOU",
+  "owner": "LA"
+ },
+ {
+  "pick": 31,
+  "round": 2,
+  "original": "LV",
+  "owner": "LV"
+ },
+ {
+  "pick": 32,
+  "round": 2,
+  "original": "CLE",
+  "owner": "CLE"
+ },
+ {
+  "pick": 33,
+  "round": 3,
+  "original": "CLE",
+  "owner": "CHC"
+ },
+ {
+  "pick": 34,
+  "round": 3,
+  "original": "LV",
+  "owner": "VAN"
+ },
+ {
+  "pick": 35,
+  "round": 3,
+  "original": "HOU",
+  "owner": "HOU"
+ },
+ {
+  "pick": 36,
+  "round": 3,
+  "original": "SD",
+  "owner": "HOU"
+ },
+ {
+  "pick": 37,
+  "round": 3,
+  "original": "CIN",
+  "owner": "HOU"
+ },
+ {
+  "pick": 38,
+  "round": 3,
+  "original": "OKC",
+  "owner": "OKC"
+ },
+ {
+  "pick": 39,
+  "round": 3,
+  "original": "CHC",
+  "owner": "CHC"
+ },
+ {
+  "pick": 40,
+  "round": 3,
+  "original": "DES",
+  "owner": "VAN"
+ },
+ {
+  "pick": 41,
+  "round": 3,
+  "original": "PHI",
+  "owner": "PHI"
+ },
+ {
+  "pick": 42,
+  "round": 3,
+  "original": "TOR",
+  "owner": "SD"
+ },
+ {
+  "pick": 43,
+  "round": 3,
+  "original": "SED",
+  "owner": "JAX"
+ },
+ {
+  "pick": 44,
+  "round": 3,
+  "original": "LA",
+  "owner": "CHC"
+ },
+ {
+  "pick": 45,
+  "round": 3,
+  "original": "NY",
+  "owner": "NY"
+ },
+ {
+  "pick": 46,
+  "round": 3,
+  "original": "JAX",
+  "owner": "JAX"
+ },
+ {
+  "pick": 47,
+  "round": 3,
+  "original": "VAN",
+  "owner": "VAN"
+ },
+ {
+  "pick": 48,
+  "round": 3,
+  "original": "NO",
+  "owner": "NO"
+ },
+ {
+  "pick": 49,
+  "round": 4,
+  "original": "NO",
+  "owner": "NO"
+ },
+ {
+  "pick": 50,
+  "round": 4,
+  "original": "VAN",
+  "owner": "SD"
+ },
+ {
+  "pick": 51,
+  "round": 4,
+  "original": "JAX",
+  "owner": "LV"
+ },
+ {
+  "pick": 52,
+  "round": 4,
+  "original": "NY",
+  "owner": "NY"
+ },
+ {
+  "pick": 53,
+  "round": 4,
+  "original": "LA",
+  "owner": "LA"
+ },
+ {
+  "pick": 54,
+  "round": 4,
+  "original": "SED",
+  "owner": "SED"
+ },
+ {
+  "pick": 55,
+  "round": 4,
+  "original": "TOR",
+  "owner": "TOR"
+ },
+ {
+  "pick": 56,
+  "round": 4,
+  "original": "PHI",
+  "owner": "HOU"
+ },
+ {
+  "pick": 57,
+  "round": 4,
+  "original": "DES",
+  "owner": "PHI"
+ },
+ {
+  "pick": 58,
+  "round": 4,
+  "original": "CHC",
+  "owner": "SD"
+ },
+ {
+  "pick": 59,
+  "round": 4,
+  "original": "OKC",
+  "owner": "OKC"
+ },
+ {
+  "pick": 60,
+  "round": 4,
+  "original": "CIN",
+  "owner": "SD"
+ },
+ {
+  "pick": 61,
+  "round": 4,
+  "original": "SD",
+  "owner": "PHI"
+ },
+ {
+  "pick": 62,
+  "round": 4,
+  "original": "HOU",
+  "owner": "HOU"
+ },
+ {
+  "pick": 63,
+  "round": 4,
+  "original": "LV",
+  "owner": "LV"
+ },
+ {
+  "pick": 64,
+  "round": 4,
+  "original": "CLE",
+  "owner": "JAX"
+ },
+ {
+  "pick": 65,
+  "round": 5,
+  "original": "CLE",
+  "owner": "CLE"
+ },
+ {
+  "pick": 66,
+  "round": 5,
+  "original": "LV",
+  "owner": "LV"
+ },
+ {
+  "pick": 67,
+  "round": 5,
+  "original": "HOU",
+  "owner": "VAN"
+ },
+ {
+  "pick": 68,
+  "round": 5,
+  "original": "SD",
+  "owner": "LV"
+ },
+ {
+  "pick": 69,
+  "round": 5,
+  "original": "CIN",
+  "owner": "CHC"
+ },
+ {
+  "pick": 70,
+  "round": 5,
+  "original": "OKC",
+  "owner": "JAX"
+ },
+ {
+  "pick": 71,
+  "round": 5,
+  "original": "CHC",
+  "owner": "CHC"
+ },
+ {
+  "pick": 72,
+  "round": 5,
+  "original": "DES",
+  "owner": "PHI"
+ },
+ {
+  "pick": 73,
+  "round": 5,
+  "original": "PHI",
+  "owner": "HOU"
+ },
+ {
+  "pick": 74,
+  "round": 5,
+  "original": "TOR",
+  "owner": "TOR"
+ },
+ {
+  "pick": 75,
+  "round": 5,
+  "original": "SED",
+  "owner": "SED"
+ },
+ {
+  "pick": 76,
+  "round": 5,
+  "original": "LA",
+  "owner": "CHC"
+ },
+ {
+  "pick": 77,
+  "round": 5,
+  "original": "NY",
+  "owner": "NY"
+ },
+ {
+  "pick": 78,
+  "round": 5,
+  "original": "JAX",
+  "owner": "JAX"
+ },
+ {
+  "pick": 79,
+  "round": 5,
+  "original": "VAN",
+  "owner": "LA"
+ },
+ {
+  "pick": 80,
+  "round": 5,
+  "original": "NO",
+  "owner": "NO"
+ }
+]

@@ -1,0 +1,578 @@
+{
+ "order": [
+  {
+   "pick": 1,
+   "round": 1,
+   "label": "CLE RD1",
+   "original": "Cleveland Steel",
+   "owner": "Chicago Flames"
+  },
+  {
+   "pick": 2,
+   "round": 1,
+   "label": "LV RD1",
+   "original": "Las Vegas Lights",
+   "owner": "Destin Hurricanes"
+  },
+  {
+   "pick": 3,
+   "round": 1,
+   "label": "HOU RD1",
+   "original": "Houston Havoc",
+   "owner": "San Diego Sol"
+  },
+  {
+   "pick": 4,
+   "round": 1,
+   "label": "SD RD1",
+   "original": "San Diego Sol",
+   "owner": "San Diego Sol"
+  },
+  {
+   "pick": 5,
+   "round": 1,
+   "label": "CIN RD1",
+   "original": "Cincinnati Aces",
+   "owner": "Toronto Tempest"
+  },
+  {
+   "pick": 6,
+   "round": 1,
+   "label": "OKC RD1",
+   "original": "Oklahoma City Bison",
+   "owner": "Sedona Sentinels"
+  },
+  {
+   "pick": 7,
+   "round": 1,
+   "label": "CHC RD1",
+   "original": "Chicago Flames",
+   "owner": "Cincinnati Aces"
+  },
+  {
+   "pick": 8,
+   "round": 1,
+   "label": "DES RD1",
+   "original": "Destin Hurricanes",
+   "owner": "Houston Havoc"
+  },
+  {
+   "pick": 9,
+   "round": 1,
+   "label": "PHI RD1",
+   "original": "Philadelphia Phantoms",
+   "owner": "Destin Hurricanes"
+  },
+  {
+   "pick": 10,
+   "round": 1,
+   "label": "TOR RD1",
+   "original": "Toronto Tempest",
+   "owner": "Toronto Tempest"
+  },
+  {
+   "pick": 11,
+   "round": 1,
+   "label": "SED RD1",
+   "original": "Sedona Sentinels",
+   "owner": "Oklahoma City Bison"
+  },
+  {
+   "pick": 12,
+   "round": 1,
+   "label": "LA RD1",
+   "original": "Los Angeles Devils",
+   "owner": "Oklahoma City Bison"
+  },
+  {
+   "pick": 13,
+   "round": 1,
+   "label": "NY RD1",
+   "original": "New York Knights",
+   "owner": "New York Knights"
+  },
+  {
+   "pick": 14,
+   "round": 1,
+   "label": "JAX RD1",
+   "original": "Jacksonville Kings",
+   "owner": "Cleveland Steel"
+  },
+  {
+   "pick": 15,
+   "round": 1,
+   "label": "VAN RD1",
+   "original": "Vancouver Ravens",
+   "owner": "Los Angeles Devils"
+  },
+  {
+   "pick": 16,
+   "round": 1,
+   "label": "NO RD1",
+   "original": "New Orleans Krewe",
+   "owner": "New Orleans Krewe"
+  },
+  {
+   "pick": 17,
+   "round": 2,
+   "label": "NO RD2",
+   "original": "New Orleans Krewe",
+   "owner": "New Orleans Krewe"
+  },
+  {
+   "pick": 18,
+   "round": 2,
+   "label": "VAN RD2",
+   "original": "Vancouver Ravens",
+   "owner": "Vancouver Ravens"
+  },
+  {
+   "pick": 19,
+   "round": 2,
+   "label": "JAX RD2",
+   "original": "Jacksonville Kings",
+   "owner": "Houston Havoc"
+  },
+  {
+   "pick": 20,
+   "round": 2,
+   "label": "NY RD2",
+   "original": "New York Knights",
+   "owner": "New York Knights"
+  },
+  {
+   "pick": 21,
+   "round": 2,
+   "label": "LA RD2",
+   "original": "Los Angeles Devils",
+   "owner": "Jacksonville Kings"
+  },
+  {
+   "pick": 22,
+   "round": 2,
+   "label": "SED RD2",
+   "original": "Sedona Sentinels",
+   "owner": "Sedona Sentinels"
+  },
+  {
+   "pick": 23,
+   "round": 2,
+   "label": "TOR RD2",
+   "original": "Toronto Tempest",
+   "owner": "Toronto Tempest"
+  },
+  {
+   "pick": 24,
+   "round": 2,
+   "label": "PHI RD2",
+   "original": "Philadelphia Phantoms",
+   "owner": "Destin Hurricanes"
+  },
+  {
+   "pick": 25,
+   "round": 2,
+   "label": "DES RD2",
+   "original": "Destin Hurricanes",
+   "owner": "Cleveland Steel"
+  },
+  {
+   "pick": 26,
+   "round": 2,
+   "label": "CHC RD2",
+   "original": "Chicago Flames",
+   "owner": "Chicago Flames"
+  },
+  {
+   "pick": 27,
+   "round": 2,
+   "label": "OKC RD2",
+   "original": "Oklahoma City Bison",
+   "owner": "Destin Hurricanes"
+  },
+  {
+   "pick": 28,
+   "round": 2,
+   "label": "CIN RD2",
+   "original": "Cincinnati Aces",
+   "owner": "Jacksonville Kings"
+  },
+  {
+   "pick": 29,
+   "round": 2,
+   "label": "SD RD2",
+   "original": "San Diego Sol",
+   "owner": "Cincinnati Aces"
+  },
+  {
+   "pick": 30,
+   "round": 2,
+   "label": "HOU RD2",
+   "original": "Houston Havoc",
+   "owner": "Los Angeles Devils"
+  },
+  {
+   "pick": 31,
+   "round": 2,
+   "label": "LV RD2",
+   "original": "Las Vegas Lights",
+   "owner": "Las Vegas Lights"
+  },
+  {
+   "pick": 32,
+   "round": 2,
+   "label": "CLE RD2",
+   "original": "Cleveland Steel",
+   "owner": "Cleveland Steel"
+  },
+  {
+   "pick": 33,
+   "round": 3,
+   "label": "CLE RD3",
+   "original": "Cleveland Steel",
+   "owner": "Chicago Flames"
+  },
+  {
+   "pick": 34,
+   "round": 3,
+   "label": "LV RD3",
+   "original": "Las Vegas Lights",
+   "owner": "Vancouver Ravens"
+  },
+  {
+   "pick": 35,
+   "round": 3,
+   "label": "HOU RD3",
+   "original": "Houston Havoc",
+   "owner": "Houston Havoc"
+  },
+  {
+   "pick": 36,
+   "round": 3,
+   "label": "SD RD3",
+   "original": "San Diego Sol",
+   "owner": "Houston Havoc"
+  },
+  {
+   "pick": 37,
+   "round": 3,
+   "label": "CIN RD3",
+   "original": "Cincinnati Aces",
+   "owner": "Houston Havoc"
+  },
+  {
+   "pick": 38,
+   "round": 3,
+   "label": "OKC RD3",
+   "original": "Oklahoma City Bison",
+   "owner": "Oklahoma City Bison"
+  },
+  {
+   "pick": 39,
+   "round": 3,
+   "label": "CHC RD3",
+   "original": "Chicago Flames",
+   "owner": "Chicago Flames"
+  },
+  {
+   "pick": 40,
+   "round": 3,
+   "label": "DES RD3",
+   "original": "Destin Hurricanes",
+   "owner": "Vancouver Ravens"
+  },
+  {
+   "pick": 41,
+   "round": 3,
+   "label": "PHI RD3",
+   "original": "Philadelphia Phantoms",
+   "owner": "Philadelphia Phantoms"
+  },
+  {
+   "pick": 42,
+   "round": 3,
+   "label": "TOR RD3",
+   "original": "Toronto Tempest",
+   "owner": "San Diego Sol"
+  },
+  {
+   "pick": 43,
+   "round": 3,
+   "label": "SED RD3",
+   "original": "Sedona Sentinels",
+   "owner": "Jacksonville Kings"
+  },
+  {
+   "pick": 44,
+   "round": 3,
+   "label": "LA RD3",
+   "original": "Los Angeles Devils",
+   "owner": "Chicago Flames"
+  },
+  {
+   "pick": 45,
+   "round": 3,
+   "label": "NY RD3",
+   "original": "New York Knights",
+   "owner": "New York Knights"
+  },
+  {
+   "pick": 46,
+   "round": 3,
+   "label": "JAX RD3",
+   "original": "Jacksonville Kings",
+   "owner": "Jacksonville Kings"
+  },
+  {
+   "pick": 47,
+   "round": 3,
+   "label": "VAN RD3",
+   "original": "Vancouver Ravens",
+   "owner": "Vancouver Ravens"
+  },
+  {
+   "pick": 48,
+   "round": 3,
+   "label": "NO RD3",
+   "original": "New Orleans Krewe",
+   "owner": "New Orleans Krewe"
+  },
+  {
+   "pick": 49,
+   "round": 4,
+   "label": "NO RD4",
+   "original": "New Orleans Krewe",
+   "owner": "New Orleans Krewe"
+  },
+  {
+   "pick": 50,
+   "round": 4,
+   "label": "VAN RD4",
+   "original": "Vancouver Ravens",
+   "owner": "San Diego Sol"
+  },
+  {
+   "pick": 51,
+   "round": 4,
+   "label": "JAX RD4",
+   "original": "Jacksonville Kings",
+   "owner": "Las Vegas Lights"
+  },
+  {
+   "pick": 52,
+   "round": 4,
+   "label": "NY RD4",
+   "original": "New York Knights",
+   "owner": "New York Knights"
+  },
+  {
+   "pick": 53,
+   "round": 4,
+   "label": "LA RD4",
+   "original": "Los Angeles Devils",
+   "owner": "Los Angeles Devils"
+  },
+  {
+   "pick": 54,
+   "round": 4,
+   "label": "SED RD4",
+   "original": "Sedona Sentinels",
+   "owner": "Sedona Sentinels"
+  },
+  {
+   "pick": 55,
+   "round": 4,
+   "label": "TOR RD4",
+   "original": "Toronto Tempest",
+   "owner": "Toronto Tempest"
+  },
+  {
+   "pick": 56,
+   "round": 4,
+   "label": "PHI RD4",
+   "original": "Philadelphia Phantoms",
+   "owner": "Houston Havoc"
+  },
+  {
+   "pick": 57,
+   "round": 4,
+   "label": "DES RD4",
+   "original": "Destin Hurricanes",
+   "owner": "Philadelphia Phantoms"
+  },
+  {
+   "pick": 58,
+   "round": 4,
+   "label": "CHC RD4",
+   "original": "Chicago Flames",
+   "owner": "San Diego Sol"
+  },
+  {
+   "pick": 59,
+   "round": 4,
+   "label": "OKC RD4",
+   "original": "Oklahoma City Bison",
+   "owner": "Oklahoma City Bison"
+  },
+  {
+   "pick": 60,
+   "round": 4,
+   "label": "CIN RD4",
+   "original": "Cincinnati Aces",
+   "owner": "Chicago Flames"
+  },
+  {
+   "pick": 61,
+   "round": 4,
+   "label": "SD RD4",
+   "original": "San Diego Sol",
+   "owner": "Philadelphia Phantoms"
+  },
+  {
+   "pick": 62,
+   "round": 4,
+   "label": "HOU RD4",
+   "original": "Houston Havoc",
+   "owner": "Houston Havoc"
+  },
+  {
+   "pick": 63,
+   "round": 4,
+   "label": "LV RD4",
+   "original": "Las Vegas Lights",
+   "owner": "Las Vegas Lights"
+  },
+  {
+   "pick": 64,
+   "round": 4,
+   "label": "CLE RD4",
+   "original": "Cleveland Steel",
+   "owner": "Jacksonville Kings"
+  },
+  {
+   "pick": 65,
+   "round": 5,
+   "label": "CLE RD5",
+   "original": "Cleveland Steel",
+   "owner": "Cleveland Steel"
+  },
+  {
+   "pick": 66,
+   "round": 5,
+   "label": "LV RD5",
+   "original": "Las Vegas Lights",
+   "owner": "Las Vegas Lights"
+  },
+  {
+   "pick": 67,
+   "round": 5,
+   "label": "HOU RD5",
+   "original": "Houston Havoc",
+   "owner": "Vancouver Ravens"
+  },
+  {
+   "pick": 68,
+   "round": 5,
+   "label": "SD RD5",
+   "original": "San Diego Sol",
+   "owner": "Las Vegas Lights"
+  },
+  {
+   "pick": 69,
+   "round": 5,
+   "label": "CIN RD5",
+   "original": "Cincinnati Aces",
+   "owner": "Chicago Flames"
+  },
+  {
+   "pick": 70,
+   "round": 5,
+   "label": "OKC RD5",
+   "original": "Oklahoma City Bison",
+   "owner": "Jacksonville Kings"
+  },
+  {
+   "pick": 71,
+   "round": 5,
+   "label": "CHC RD5",
+   "original": "Chicago Flames",
+   "owner": "Chicago Flames"
+  },
+  {
+   "pick": 72,
+   "round": 5,
+   "label": "DES RD5",
+   "original": "Destin Hurricanes",
+   "owner": "Philadelphia Phantoms"
+  },
+  {
+   "pick": 73,
+   "round": 5,
+   "label": "PHI RD5",
+   "original": "Philadelphia Phantoms",
+   "owner": "Houston Havoc"
+  },
+  {
+   "pick": 74,
+   "round": 5,
+   "label": "TOR RD5",
+   "original": "Toronto Tempest",
+   "owner": "Toronto Tempest"
+  },
+  {
+   "pick": 75,
+   "round": 5,
+   "label": "SED RD5",
+   "original": "Sedona Sentinels",
+   "owner": "Sedona Sentinels"
+  },
+  {
+   "pick": 76,
+   "round": 5,
+   "label": "LA RD5",
+   "original": "Los Angeles Devils",
+   "owner": "Chicago Flames"
+  },
+  {
+   "pick": 77,
+   "round": 5,
+   "label": "NY RD5",
+   "original": "New York Knights",
+   "owner": "New York Knights"
+  },
+  {
+   "pick": 78,
+   "round": 5,
+   "label": "JAX RD5",
+   "original": "Jacksonville Kings",
+   "owner": "Jacksonville Kings"
+  },
+  {
+   "pick": 79,
+   "round": 5,
+   "label": "VAN RD5",
+   "original": "Vancouver Ravens",
+   "owner": "Los Angeles Devils"
+  },
+  {
+   "pick": 80,
+   "round": 5,
+   "label": "NO RD5",
+   "original": "New Orleans Krewe",
+   "owner": "New Orleans Krewe"
+  }
+ ],
+ "trades": [
+  {
+   "message_id": "1578694282385293394",
+   "date": "2026-12-05",
+   "pick": "CIN RD4",
+   "from": "San Diego Sol",
+   "to": "Chicago Flames",
+   "text": "S1 Cincinnato Round 4 Pick"
+  }
+ ],
+ "warnings": [
+  "[2026-12-05 msg 1578694282385293394] CIN already owns CHC RD1",
+  "[2026-12-05 msg 1578694282385293394] CIN RD4 was owned by SD, not CIN - applied anyway"
+ ]
+}
