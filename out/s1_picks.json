@@ -5,14 +5,14 @@
    "round": 1,
    "label": "CLE RD1",
    "original": "Cleveland Steel",
-   "owner": "Destin Hurricanes"
+   "owner": "Cincinnati Aces"
   },
   {
    "pick": 2,
    "round": 1,
    "label": "LV RD1",
    "original": "Las Vegas Lights",
-   "owner": "Cincinnati Aces"
+   "owner": "Destin Hurricanes"
   },
   {
    "pick": 3,
@@ -561,23 +561,6 @@
    "owner": "New Orleans Krewe"
   }
  ],
- "trades": [
-  {
-   "message_id": "1578893491738640477",
-   "date": "2026-12-05",
-   "pick": "LV RD1",
-   "from": "Destin Hurricanes",
-   "to": "Cincinnati Aces",
-   "text": "#2"
-  },
-  {
-   "message_id": "1578893491738640477",
-   "date": "2026-12-05",
-   "pick": "CLE RD1",
-   "from": "Cincinnati Aces",
-   "to": "Destin Hurricanes",
-   "text": "#1"
-  }
- ],
+ "trades": [],
  "warnings": []
 }
