@@ -10,7 +10,7 @@ Rd 1,CIN RD1,-,-,Rd 2,-,-,,,-,Rd 4,-,-,Rd 5,-
 -,,,-,LA RD2,CIN RD2,Rd 3,SED RD3,-,-,CLE RD4,-,Rd 5,OKC RD5,-
 -,VAN RD1,-,-,HOU RD2,-,-,,,-,Rd 4,-,-,VAN RD5,-
 -,DES RD1,-,-,JAX RD2,-,Rd 3,SD RD3,CIN RD3,Rd 4,PHI RD4,-,-,PHI RD5,-
--,CLE RD1,-,-,DES RD2,-,-,,,-,,,-,,
+-,LV RD1,-,-,DES RD2,-,-,,,-,,,-,,
 -,,,-,,,-,Rd 3,-,-,DES RD4,SD RD4,-,DES RD5,-
 -,SED RD1,LA RD1,-,,,-,Rd 3,-,-,Rd 4,-,-,,
--,LV RD1,PHI RD1,-,PHI RD2,OKC RD2,-,,,-,,,-,,
+-,CLE RD1,PHI RD1,-,PHI RD2,OKC RD2,-,,,-,,,-,,
