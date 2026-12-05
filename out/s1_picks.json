@@ -54,7 +54,7 @@
    "round": 1,
    "label": "DES RD1",
    "original": "Destin Hurricanes",
-   "owner": "Houston Havoc"
+   "owner": "Toronto Tempest"
   },
   {
    "pick": 9,
@@ -159,7 +159,7 @@
    "round": 2,
    "label": "TOR RD2",
    "original": "Toronto Tempest",
-   "owner": "Toronto Tempest"
+   "owner": "Houston Havoc"
   },
   {
    "pick": 24,
@@ -569,6 +569,22 @@
    "from": "San Diego Sol",
    "to": "Chicago Flames",
    "text": "S1 Cincinnato Round 4 Pick"
+  },
+  {
+   "message_id": "1578702977609244725",
+   "date": "2026-12-05",
+   "pick": "TOR RD2",
+   "from": "Toronto Tempest",
+   "to": "Houston Havoc",
+   "text": "S1 Toronto Round 2 Pick"
+  },
+  {
+   "message_id": "1578702977609244725",
+   "date": "2026-12-05",
+   "pick": "DES RD1",
+   "from": "Houston Havoc",
+   "to": "Toronto Tempest",
+   "text": "Destin's 1st round pick"
   }
  ],
  "warnings": [
