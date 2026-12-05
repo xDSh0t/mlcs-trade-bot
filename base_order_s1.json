@@ -3,7 +3,7 @@
   "pick": 1,
   "round": 1,
   "original": "CLE",
-  "owner": "CHC"
+  "owner": "CIN"
  },
  {
   "pick": 2,
@@ -39,7 +39,7 @@
   "pick": 7,
   "round": 1,
   "original": "CHC",
-  "owner": "CIN"
+  "owner": "CHC"
  },
  {
   "pick": 8,
@@ -147,7 +147,7 @@
   "pick": 25,
   "round": 2,
   "original": "DES",
-  "owner": "CLE"
+  "owner": "CIN"
  },
  {
   "pick": 26,
@@ -171,7 +171,7 @@
   "pick": 29,
   "round": 2,
   "original": "SD",
-  "owner": "CIN"
+  "owner": "CLE"
  },
  {
   "pick": 30,

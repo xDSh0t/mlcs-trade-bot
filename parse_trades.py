@@ -108,8 +108,12 @@ def is_pick(item):
     return find_round(item) is not None and re.search(r"round|rounder|\brd|\brnd|\br\d|pick|\d(st|nd|rd|th)\b", item, re.I)
 
 
-def parse_message(content, role_names=None, season=1):
-    """-> (moves, notes). moves = [{receiver, original, round, giver}]"""
+OVERALL_RE = re.compile(r"^\s*(?:the\s+)?(?:pick\s*)?#?\s*(\d{1,2})\s*(?:st|nd|rd|th)?\s*(?:overall)?\s*(?:pick)?\s*(?:overall)?\s*$", re.I)
+
+
+def parse_message(content, role_names=None, season=1, order=None):
+    """-> (moves, notes). moves = [{receiver, original, round, giver}]
+    order: {overall pick number: (original team, round)} so "7" / "29th" can be read as picks."""
     sides = []  # (receiver, [items])
     for line in content.splitlines():
         if not line.strip():
@@ -133,6 +137,12 @@ def parse_message(content, role_names=None, season=1):
     for recv, items in sides:
         others = [t for t in teams_in_trade if t != recv]
         for item in items:
+            om = OVERALL_RE.match(item)
+            if om and order and int(om.group(1)) in order:  # "7", "29th", "pick 12": overall pick number
+                orig, rnd = order[int(om.group(1))]
+                moves.append({"receiver": recv, "original": orig, "round": rnd,
+                              "giver": others[0] if len(others) == 1 else None, "text": item.strip()})
+                continue
             if not is_pick(item):
                 continue
             s = find_season(item)

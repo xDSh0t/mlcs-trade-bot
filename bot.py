@@ -86,7 +86,7 @@ def apply_trades(msgs, roles, base):
     log, warnings = [], []
     for m in msgs:
         text = "\n".join([m["content"]] + m["embeds"])
-        moves, notes = parse_message(text, roles)
+        moves, notes = parse_message(text, roles, order={p["pick"]: (p["original"], p["round"]) for p in base})
         for n in notes:
             warnings.append(f"[{m['time'][:10]} msg {m['id']}] {n}")
         for mv in moves:
