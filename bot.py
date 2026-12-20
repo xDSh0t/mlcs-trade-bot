@@ -132,7 +132,7 @@ def grid_rows(owner, base):
 
 TEAM_NAMES = {"VAN": "Vancouver Ravens", "SD": "San Diego Sol", "LV": "Las Vegas Lights", "TOR": "Toronto Tempest",
               "CLE": "Cleveland Steel", "SED": "Sedona Sentinels", "NY": "New York Knights", "NO": "New Orleans Krewe",
-              "CHC": "Chicago Flames", "JAX": "Jacksonville Kings", "LA": "Los Angeles Devils", "HOU": "Houston Havoc",
+              "CHC": "Chicago Union", "JAX": "Jacksonville Kings", "LA": "Los Angeles Devils", "HOU": "Houston Havoc",
               "CIN": "Cincinnati Aces", "PHI": "Philadelphia Phantoms", "OKC": "Oklahoma City Bison", "DES": "Destin Hurricanes"}
 
 
