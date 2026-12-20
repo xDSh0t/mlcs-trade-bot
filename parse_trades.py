@@ -109,6 +109,20 @@ def is_pick(item):
 
 
 OVERALL_RE = re.compile(r"^\s*(?:the\s+)?(?:pick\s*)?#?\s*(\d{1,2})\s*(?:st|nd|rd|th)?\s*(?:overall)?\s*(?:pick)?\s*(?:overall)?\s*$", re.I)
+# an overall pick number inside a longer item: "pick #26 from @Chicago Union", "CHI S1 pick 33", "the 14th overall"
+OVERALL_IN_RE = re.compile(r"#\s*(\d{1,2})\b|\bpick\s*(\d{1,2})\b|\b(\d{1,2})(?:st|nd|rd|th)?\s+overall\b", re.I)
+
+
+def overall_number(item):
+    """Overall pick number in an item, or None. A bare small number after "pick" ("pick 4") is a round, not pick #4."""
+    m = OVERALL_RE.match(item)
+    if m:
+        return int(m.group(1))
+    m = OVERALL_IN_RE.search(item)
+    if not m:
+        return None
+    n = int(m.group(1) or m.group(2) or m.group(3))
+    return n if (m.group(1) or m.group(3) or n > NUM_ROUNDS) else None
 
 
 def parse_message(content, role_names=None, season=1, order=None):
@@ -136,10 +150,21 @@ def parse_message(content, role_names=None, season=1, order=None):
     teams_in_trade = [s[0] for s in sides]
     for recv, items in sides:
         others = [t for t in teams_in_trade if t != recv]
+        listed_season = None  # "season 2 2nd and 3rd round picks": the season carries on to the rest of the list
         for item in items:
-            om = OVERALL_RE.match(item)
-            if om and order and int(om.group(1)) in order:  # "7", "29th", "pick 12": overall pick number
-                orig, rnd = order[int(om.group(1))]
+            s = find_season(item)
+            if s is not None:
+                listed_season = s
+            elif listed_season is not None and listed_season != season:
+                notes.append(f"skipped (season {listed_season}): {item.strip()}")
+                continue
+            num = overall_number(item)
+            if num and order and num in order:  # "7", "29th", "pick #26 from X": overall pick number
+                s = find_season(item)
+                if s is not None and s != season:
+                    notes.append(f"skipped (season {s}): {item.strip()}")
+                    continue
+                orig, rnd = order[num]
                 moves.append({"receiver": recv, "original": orig, "round": rnd,
                               "giver": others[0] if len(others) == 1 else None, "text": item.strip()})
                 continue
