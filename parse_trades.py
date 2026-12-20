@@ -16,7 +16,7 @@ TEAMS = {
     "SED": ["Sedona Sentinels", "Sedona", "Sentinels"],
     "NY":  ["New York Knights", "New York", "Knights", "NYK"],
     "NO":  ["New Orleans Krewe", "New Orleans", "Orleans", "Krewe", "NOLA"],
-    "CHC": ["Chicago Flames", "Chicago", "Flames", "CHI"],
+    "CHC": ["Chicago Union", "Chicago Flames", "Chicago", "Union", "Flames", "CHI"],
     "JAX": ["Jacksonville Kings", "Jacksonville", "Kings", "Jax"],
     "LA":  ["Los Angeles Devils", "Los Angeles", "Devils", "LA Devils", "LA Pulse", "Pulse"],
     "HOU": ["Houston Havoc", "Houston", "Havoc"],
