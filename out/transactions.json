@@ -1,0 +1,3155 @@
+[
+ {
+  "id": "1502505308696875109",
+  "date": "2026-05-08",
+  "season": "Season 0",
+  "author": "SED | Sentra",
+  "teams": [
+   "Sedona Sentinels",
+   "San Diego Sol"
+  ],
+  "players": [],
+  "kinds": [
+   "trade",
+   "picks"
+  ],
+  "text": "@Sedona Sentinels recieve @San Diego Sol 1st round pick\n\n@San Diego Sol recieve @Sedona Sentinels 1st round pick.\n\nThese are wheel spins. its a gamble 👅"
+ },
+ {
+  "id": "1508577416472301670",
+  "date": "2026-05-25",
+  "season": "Season 0",
+  "author": "Oceyn",
+  "teams": [
+   "Jacksonville Kings",
+   "San Diego Sol"
+  ],
+  "players": [],
+  "kinds": [
+   "trade",
+   "picks"
+  ],
+  "text": "@Jacksonville Kings Receive @San Diego Sol First round pick\n\nJacksonville receives S0 pick 13\n\n@San Diego Sol Receive @Jacksonville Kings Second round pick and furture first round pick\n\nSan Diego receives S0 pick 32 and Jacksonville's S1 First"
+ },
+ {
+  "id": "1508660096086052925",
+  "date": "2026-05-25",
+  "season": "Season 0",
+  "author": "𝓐𝔃𝓮𝓷",
+  "teams": [
+   "Destin Hurricanes",
+   "Oklahoma City Bison"
+  ],
+  "players": [],
+  "kinds": [
+   "trade",
+   "picks"
+  ],
+  "text": "@Destin Hurricanes Receive\nPick 4\nPick 36\nPick 61\n\n@Oklahoma City Bison Receive\nPick 18\nPick 79\nS1 1st\nS1 3rd"
+ },
+ {
+  "id": "1508697971607339110",
+  "date": "2026-05-26",
+  "season": "Season 0",
+  "author": "Wasu",
+  "teams": [
+   "San Diego Sol",
+   "Las Vegas Lights"
+  ],
+  "players": [],
+  "kinds": [
+   "trade",
+   "picks"
+  ],
+  "text": "@San Diego Sol Receive @Las Vegas Lights Pick #30\n\n@Las Vegas Lights Receive @San Diego Sol Pick #32"
+ },
+ {
+  "id": "1516596714511925309",
+  "date": "2026-06-16",
+  "season": "Season 0",
+  "author": "JAX | Crude",
+  "teams": [
+   "Jacksonville Kings",
+   "Las Vegas Lights"
+  ],
+  "players": [],
+  "kinds": [
+   "trade",
+   "picks"
+  ],
+  "text": "@Jacksonville Kings Receive @Las Vegas Lights Round 2 of season 0\n\n@Las Vegas Lights Receive @Jacksonville Kings Round 5 of season 0\n\n@Las Vegas Lights Receive @Jacksonville Kings Round 4 of season 1"
+ },
+ {
+  "id": "1517732455405060198",
+  "date": "2026-06-19",
+  "season": "Season 0",
+  "author": "VAN | Oni",
+  "teams": [
+   "Vancouver Ravens",
+   "Cleveland Steel"
+  ],
+  "players": [],
+  "kinds": [
+   "trade",
+   "picks"
+  ],
+  "text": "@Vancouver Ravens Receive @Cleveland Steel pick 21\n\n@Cleveland Steel Receive @Vancouver Ravens picks 31 and 34"
+ },
+ {
+  "id": "1517742046268624917",
+  "date": "2026-06-19",
+  "season": "Season 0",
+  "author": "CLE | bus",
+  "teams": [
+   "Cleveland Steel",
+   "Houston Havoc"
+  ],
+  "players": [],
+  "kinds": [
+   "trade",
+   "picks"
+  ],
+  "text": "@Cleveland Steel Receive @Houston Havoc pick 7\n\n@Houston Havoc Receive @Cleveland Steel pick 12 and 31"
+ },
+ {
+  "id": "1517787649761349642",
+  "date": "2026-06-20",
+  "season": "Season 0",
+  "author": "DES | popayes5",
+  "teams": [
+   "Destin Hurricanes",
+   "Chicago Union"
+  ],
+  "players": [],
+  "kinds": [
+   "trade",
+   "picks"
+  ],
+  "text": "@Destin Hurricanes Recieve @Chicago Union pick 28 of season 0\n\n@Chicago Union Recieve @Destin Hurricanes pick 36 of season 0\n\n@Chicago Union Recieve @Destin Hurricanes Round 2 of season 1"
+ },
+ {
+  "id": "1518028888448434336",
+  "date": "2026-06-20",
+  "season": "Season 0",
+  "author": "SED | Sentra",
+  "teams": [
+   "Sedona Sentinels",
+   "San Diego Sol"
+  ],
+  "players": [
+   {
+    "name": "tjjjjjj",
+    "discord": "tcp_tj"
+   },
+   {
+    "name": "Meri Xmas",
+    "discord": "eriyuh."
+   }
+  ],
+  "kinds": [
+   "trade"
+  ],
+  "text": "@Sedona Sentinels Receive @Meri Xmas (1655) From @San Diego Sol\n\n@San Diego Sol Receive @tjjjjjj (1620) From @Sedona Sentinels"
+ },
+ {
+  "id": "1518042266776768614",
+  "date": "2026-06-20",
+  "season": "Season 0",
+  "author": "Wasu",
+  "teams": [
+   "Las Vegas Lights"
+  ],
+  "players": [],
+  "kinds": [
+   "release"
+  ],
+  "text": "@Las Vegas Lights Drops @tomzz (left the league)"
+ },
+ {
+  "id": "1518044306265608242",
+  "date": "2026-06-20",
+  "season": "Season 0",
+  "author": "CLE | bus",
+  "teams": [
+   "Houston Havoc"
+  ],
+  "players": [
+   {
+    "name": "vox",
+    "discord": "voxthefossil"
+   }
+  ],
+  "kinds": [
+   "release"
+  ],
+  "text": "@Houston Havoc Drop @vox"
+ },
+ {
+  "id": "1518049334464348230",
+  "date": "2026-06-20",
+  "season": "Season 0",
+  "author": "Wasu",
+  "teams": [
+   "Las Vegas Lights"
+  ],
+  "players": [
+   {
+    "name": "Yuboe",
+    "discord": "yuboe"
+   }
+  ],
+  "kinds": [
+   "signing"
+  ],
+  "text": "@Las Vegas Lights picks up @Yuboe"
+ },
+ {
+  "id": "1518059053555781783",
+  "date": "2026-06-20",
+  "season": "Season 0",
+  "author": "𝓐𝔃𝓮𝓷",
+  "teams": [
+   "Oklahoma City Bison"
+  ],
+  "players": [
+   {
+    "name": "she_loves_lemon",
+    "discord": "lemoniac_"
+   }
+  ],
+  "kinds": [
+   "signing"
+  ],
+  "text": "@Oklahoma City Bison pick up @she_loves_lemon"
+ },
+ {
+  "id": "1518084109887340754",
+  "date": "2026-06-20",
+  "season": "Season 0",
+  "author": "DES | popayes5",
+  "teams": [
+   "Destin Hurricanes"
+  ],
+  "players": [
+   {
+    "name": "Bubbles",
+    "discord": "bubblesdeal"
+   }
+  ],
+  "kinds": [
+   "release"
+  ],
+  "text": "@Destin Hurricanes Drop @Bubbles"
+ },
+ {
+  "id": "1518288874265382956",
+  "date": "2026-06-21",
+  "season": "Season 0",
+  "author": "SD | Midnight",
+  "teams": [
+   "Los Angeles Devils"
+  ],
+  "players": [
+   {
+    "name": "CrimsonRose",
+    "discord": "crims0nr0s3"
+   }
+  ],
+  "kinds": [
+   "release"
+  ],
+  "text": "@Los Angeles Devils Drops @CrimsonRose"
+ },
+ {
+  "id": "1518289018817613955",
+  "date": "2026-06-21",
+  "season": "Season 0",
+  "author": "SD | Midnight",
+  "teams": [
+   "Los Angeles Devils"
+  ],
+  "players": [
+   {
+    "name": "C4M",
+    "discord": "drkitten06"
+   }
+  ],
+  "kinds": [
+   "signing"
+  ],
+  "text": "@Los Angeles Devils Picks up @C4M"
+ },
+ {
+  "id": "1518322423978790962",
+  "date": "2026-06-21",
+  "season": "Season 0",
+  "author": "𝓐𝔃𝓮𝓷",
+  "teams": [
+   "Oklahoma City Bison"
+  ],
+  "players": [
+   {
+    "name": "jroddd",
+    "discord": ".jroddd"
+   },
+   {
+    "name": "CrimsonRose",
+    "discord": "crims0nr0s3"
+   }
+  ],
+  "kinds": [
+   "signing",
+   "release"
+  ],
+  "text": "@Oklahoma City Bison drop @jroddd (airing me)\n\n@Oklahoma City Bison pick up @CrimsonRose"
+ },
+ {
+  "id": "1518347735281963088",
+  "date": "2026-06-21",
+  "season": "Season 0",
+  "author": "Wasu",
+  "teams": [
+   "Las Vegas Lights"
+  ],
+  "players": [
+   {
+    "name": "DieFi",
+    "discord": "diefi13"
+   },
+   {
+    "name": "Fel0fel",
+    "discord": "f3l420"
+   }
+  ],
+  "kinds": [
+   "signing",
+   "release"
+  ],
+  "text": "@Las Vegas Lights Drops @DieFi (airing me aswell)\n\n@Las Vegas Lights Picks Up @Fel0fel"
+ },
+ {
+  "id": "1518420950213988462",
+  "date": "2026-06-21",
+  "season": "Season 0",
+  "author": "Oceyn",
+  "teams": [
+   "San Diego Sol"
+  ],
+  "players": [
+   {
+    "name": "tjjjjjj",
+    "discord": "tcp_tj"
+   }
+  ],
+  "kinds": [
+   "release"
+  ],
+  "text": "@San Diego Sol Drops @tjjjjjj for toxic behavior"
+ },
+ {
+  "id": "1518458122417602621",
+  "date": "2026-06-21",
+  "season": "Season 0",
+  "author": "Oceyn",
+  "teams": [
+   "San Diego Sol"
+  ],
+  "players": [
+   {
+    "name": "Gibby",
+    "discord": "cleanrl"
+   }
+  ],
+  "kinds": [
+   "signing"
+  ],
+  "text": "@San Diego Sol Picks up @Gibby"
+ },
+ {
+  "id": "1518461823962058873",
+  "date": "2026-06-21",
+  "season": "Season 0",
+  "author": "VAN | Oni",
+  "teams": [
+   "Vancouver Ravens"
+  ],
+  "players": [
+   {
+    "name": "su_magic",
+    "discord": "su_magic_94044"
+   }
+  ],
+  "kinds": [
+   "release"
+  ],
+  "text": "@Vancouver Ravens drop @su_magic"
+ },
+ {
+  "id": "1518461856174444554",
+  "date": "2026-06-21",
+  "season": "Season 0",
+  "author": "VAN | Oni",
+  "teams": [
+   "Vancouver Ravens"
+  ],
+  "players": [
+   {
+    "name": "tjjjjjj",
+    "discord": "tcp_tj"
+   }
+  ],
+  "kinds": [
+   "signing"
+  ],
+  "text": "@Vancouver Ravens pick up @tjjjjjj"
+ },
+ {
+  "id": "1518766297339658352",
+  "date": "2026-06-22",
+  "season": "Season 0",
+  "author": "Wasu",
+  "teams": [
+   "Las Vegas Lights"
+  ],
+  "players": [
+   {
+    "name": "Myst4kal",
+    "discord": "myst4kal"
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "@Las Vegas Lights Appoints @Myst4kal as Co-owner"
+ },
+ {
+  "id": "1518824025160159352",
+  "date": "2026-06-22",
+  "season": "Season 0",
+  "author": "Nerdy",
+  "teams": [
+   "Philadelphia Phantoms"
+  ],
+  "players": [
+   {
+    "name": "Quest",
+    "discord": "trashquest"
+   },
+   {
+    "name": "Brain",
+    "discord": ".pugsarebest"
+   }
+  ],
+  "kinds": [
+   "signing",
+   "release"
+  ],
+  "text": "@Philadelphia Phantoms drops @Quest\n\n@Philadelphia Phantoms picks up @Brain"
+ },
+ {
+  "id": "1518840193745027252",
+  "date": "2026-06-22",
+  "season": "Season 0",
+  "author": "Nerdy",
+  "teams": [
+   "Philadelphia Phantoms"
+  ],
+  "players": [
+   {
+    "name": "bacon",
+    "discord": "ttvsilverbacon3255_52264"
+   },
+   {
+    "name": "LimeDub",
+    "discord": "limedub01"
+   }
+  ],
+  "kinds": [
+   "signing",
+   "release"
+  ],
+  "text": "@Philadelphia Phantoms drops @bacon\n\n@Philadelphia Phantoms picks up @LimeDub"
+ },
+ {
+  "id": "1518840591734149241",
+  "date": "2026-06-22",
+  "season": "Season 0",
+  "author": "SD | Midnight",
+  "teams": [
+   "Los Angeles Devils"
+  ],
+  "players": [
+   {
+    "name": "JOSEGⵜ",
+    "discord": "jose_313"
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "I LA Midnight, Knight the sir @JOSEGⵜ to be the captain of this glorious team known as @Los Angeles Devils"
+ },
+ {
+  "id": "1518847570603016272",
+  "date": "2026-06-23",
+  "season": "Season 0",
+  "author": "𝓐𝔃𝓮𝓷",
+  "teams": [
+   "Oklahoma City Bison"
+  ],
+  "players": [
+   {
+    "name": "Alex",
+    "discord": ".alexthegreat1"
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "@Oklahoma City Bison designates @Alex as Captain"
+ },
+ {
+  "id": "1519087205283532880",
+  "date": "2026-06-23",
+  "season": "Season 0",
+  "author": "SD | Midnight",
+  "teams": [
+   "Los Angeles Devils"
+  ],
+  "players": [
+   {
+    "name": "hydrosin",
+    "discord": "hydrosin."
+   },
+   {
+    "name": "Bezykey",
+    "discord": "bezykeyy"
+   }
+  ],
+  "kinds": [
+   "signing",
+   "release"
+  ],
+  "text": "@Los Angeles Devils Drops @hydrosin\n\n@Los Angeles Devils Picks up @Bezykey"
+ },
+ {
+  "id": "1519159899882258492",
+  "date": "2026-06-23",
+  "season": "Season 0",
+  "author": "Nerdy",
+  "teams": [
+   "Philadelphia Phantoms"
+  ],
+  "players": [
+   {
+    "name": "Bruv",
+    "discord": "innitbruv420"
+   }
+  ],
+  "kinds": [
+   "release"
+  ],
+  "text": "@Philadelphia Phantoms drops @Bruv (toxic behavior)"
+ },
+ {
+  "id": "1519167766240690277",
+  "date": "2026-06-23",
+  "season": "Season 0",
+  "author": "Nerdy",
+  "teams": [
+   "Philadelphia Phantoms"
+  ],
+  "players": [
+   {
+    "name": "Bubbles",
+    "discord": "bubblesdeal"
+   }
+  ],
+  "kinds": [
+   "signing"
+  ],
+  "text": "@Philadelphia Phantoms pick up @Bubbles"
+ },
+ {
+  "id": "1519823846767722506",
+  "date": "2026-06-25",
+  "season": "Season 0",
+  "author": "DES | popayes5",
+  "teams": [
+   "Destin Hurricanes"
+  ],
+  "players": [
+   {
+    "name": "Sampl.",
+    "discord": "themuzzledwolf"
+   },
+   {
+    "name": "John",
+    "discord": "zethbrox"
+   }
+  ],
+  "kinds": [
+   "signing",
+   "release"
+  ],
+  "text": "@Destin Hurricanes drop @John 1470\n\n@Destin Hurricanes pick up @Sampl. 1460"
+ },
+ {
+  "id": "1519825651035672749",
+  "date": "2026-06-25",
+  "season": "Season 0",
+  "author": "DES | popayes5",
+  "teams": [
+   "Destin Hurricanes"
+  ],
+  "players": [
+   {
+    "name": "lily",
+    "discord": "lilyszn"
+   },
+   {
+    "name": "Koda :)",
+    "discord": "darkcloud0495"
+   }
+  ],
+  "kinds": [
+   "signing",
+   "release"
+  ],
+  "text": "@Destin Hurricanes drop @Koda :) 1635 (inactivity)\n\n@Destin Hurricanes pick up @lily 1555"
+ },
+ {
+  "id": "1519825713765810329",
+  "date": "2026-06-25",
+  "season": "Season 0",
+  "author": "Wasu",
+  "teams": [
+   "Las Vegas Lights",
+   "Destin Hurricanes"
+  ],
+  "players": [],
+  "kinds": [
+   "trade",
+   "picks"
+  ],
+  "text": "@Las Vegas Lights Recieve @Destin Hurricanes Aidan 1325\n\n@Destin Hurricanes Recive @Las Vegas Lights Round 1 of season 1\n\n@Destin Hurricanes Recieve @Las Vegas Lights Round 3 of season 1"
+ },
+ {
+  "id": "1519828111162872008",
+  "date": "2026-06-25",
+  "season": "Season 0",
+  "author": "Wasu",
+  "teams": [
+   "Las Vegas Lights"
+  ],
+  "players": [
+   {
+    "name": "Yuboe",
+    "discord": "yuboe"
+   }
+  ],
+  "kinds": [
+   "release"
+  ],
+  "text": "@Las Vegas Lights Drops @Yuboe (sorry bro 😞 )"
+ },
+ {
+  "id": "1519856473063161927",
+  "date": "2026-06-25",
+  "season": "Season 0",
+  "author": "Nerdy",
+  "teams": [
+   "Philadelphia Phantoms"
+  ],
+  "players": [
+   {
+    "name": "Christmas Spiritz",
+    "discord": "spiritzrll."
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "@Philadelphia Phantoms makes @Christmas Spiritz Captain"
+ },
+ {
+  "id": "1519901409636516023",
+  "date": "2026-06-25",
+  "season": "Season 0",
+  "author": "Nez",
+  "teams": [
+   "New Orleans Krewe"
+  ],
+  "players": [
+   {
+    "name": "Shooty",
+    "discord": "shootymcsnipe"
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "@New Orleans Krewe makes @Shooty Captain"
+ },
+ {
+  "id": "1519909440667521054",
+  "date": "2026-06-25",
+  "season": "Season 0",
+  "author": "Oceyn",
+  "teams": [
+   "San Diego Sol"
+  ],
+  "players": [
+   {
+    "name": "bry",
+    "discord": "chezzybry"
+   },
+   {
+    "name": "Gibby",
+    "discord": "cleanrl"
+   }
+  ],
+  "kinds": [
+   "signing",
+   "release"
+  ],
+  "text": "@San Diego Sol Unfortunately drop the goat in our hearts @Gibby 1545\n\n@San Diego Sol Will Pick up @bry 1480 🦕"
+ },
+ {
+  "id": "1520606352261517463",
+  "date": "2026-06-27",
+  "season": "Season 0",
+  "author": "𝓐𝔃𝓮𝓷",
+  "teams": [
+   "Oklahoma City Bison"
+  ],
+  "players": [
+   {
+    "name": "resurrxct",
+    "discord": "resurrrxct"
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "@Oklahoma City Bison set @resurrxct as Co-Owner"
+ },
+ {
+  "id": "1520607003007909909",
+  "date": "2026-06-27",
+  "season": "Season 0",
+  "author": "𝓐𝔃𝓮𝓷",
+  "teams": [
+   "Oklahoma City Bison"
+  ],
+  "players": [
+   {
+    "name": "she_loves_lemon",
+    "discord": "lemoniac_"
+   }
+  ],
+  "kinds": [
+   "release",
+   "staff",
+   "lineup"
+  ],
+  "text": "@Oklahoma City Bison also drop @she_loves_lemon from the active roster and set him as OKC Bison coach (if this is allowed lol)"
+ },
+ {
+  "id": "1521697588955582607",
+  "date": "2026-06-30",
+  "season": "Season 0",
+  "author": "Oceyn",
+  "teams": [
+   "San Diego Sol"
+  ],
+  "players": [
+   {
+    "name": "Cay",
+    "discord": "cayjem"
+   },
+   {
+    "name": "HispasianTV",
+    "discord": "psychopomp9810"
+   },
+   {
+    "name": "Oceyn",
+    "discord": "oceynrl"
+   },
+   {
+    "name": "AuraVash",
+    "discord": "aquavash"
+   }
+  ],
+  "kinds": [
+   "signing",
+   "release",
+   "staff",
+   "lineup"
+  ],
+  "text": "@San Diego Sol Will drop @HispasianTV 1405\n\n@San Diego Sol Pick up @AuraVash\n\n@San Diego Sol Pick up @Cay\n\nLastly, @San Diego Sol Owner @Oceyn Will commit to being a non playing Gm for the szn dropping from the active roster"
+ },
+ {
+  "id": "1521921031428898969",
+  "date": "2026-07-01",
+  "season": "Season 0",
+  "author": "𝓐𝔃𝓮𝓷",
+  "teams": [
+   "Oklahoma City Bison"
+  ],
+  "players": [
+   {
+    "name": "resurrxct",
+    "discord": "resurrrxct"
+   },
+   {
+    "name": "Lettuce",
+    "discord": "_siner777"
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "@Oklahoma City Bison demote @resurrxct to player, and set @Lettuce as new and permanent non playing Co Owner"
+ },
+ {
+  "id": "1522249453380309182",
+  "date": "2026-07-02",
+  "season": "Season 0",
+  "author": "DES | popayes5",
+  "teams": [
+   "Destin Hurricanes"
+  ],
+  "players": [
+   {
+    "name": "Posty",
+    "discord": "posty.rl"
+   }
+  ],
+  "kinds": [
+   "signing"
+  ],
+  "text": "@Destin Hurricanes pick up @Posty 1100"
+ },
+ {
+  "id": "1522694238431608873",
+  "date": "2026-07-03",
+  "season": "Season 0",
+  "author": "SD | Midnight",
+  "teams": [
+   "Los Angeles Devils"
+  ],
+  "players": [
+   {
+    "name": "Midnight",
+    "discord": "midnight_9402"
+   }
+  ],
+  "kinds": [
+   "release",
+   "staff"
+  ],
+  "text": "@Midnight step downs from player to stay the Franchise Owner of @Los Angeles Devils"
+ },
+ {
+  "id": "1522695019901751326",
+  "date": "2026-07-03",
+  "season": "Season 0",
+  "author": "SD | Midnight",
+  "teams": [
+   "Los Angeles Devils"
+  ],
+  "players": [
+   {
+    "name": "Yuboe",
+    "discord": "yuboe"
+   }
+  ],
+  "kinds": [
+   "signing"
+  ],
+  "text": "@Los Angeles Devils picks up @Yuboe (1235)"
+ },
+ {
+  "id": "1522711958351249622",
+  "date": "2026-07-03",
+  "season": "Season 0",
+  "author": "Nicholoo",
+  "teams": [
+   "Cincinnati Aces"
+  ],
+  "players": [
+   {
+    "name": "Mystiyz.",
+    "discord": "mystiyz"
+   }
+  ],
+  "kinds": [
+   "release"
+  ],
+  "text": "@Cincinnati Aces drop @Mystiyz."
+ },
+ {
+  "id": "1522777216914559026",
+  "date": "2026-07-03",
+  "season": "Season 0",
+  "author": "Conor",
+  "teams": [
+   "Toronto Tempest"
+  ],
+  "players": [
+   {
+    "name": "Honjo",
+    "discord": "honjo_kaede"
+   },
+   {
+    "name": "Mystiyz.",
+    "discord": "mystiyz"
+   }
+  ],
+  "kinds": [
+   "signing",
+   "release"
+  ],
+  "text": "@Toronto Tempest drop @Honjo and pick up @Mystiyz."
+ },
+ {
+  "id": "1522788968918290643",
+  "date": "2026-07-03",
+  "season": "Season 0",
+  "author": "DES | popayes5",
+  "teams": [
+   "Destin Hurricanes"
+  ],
+  "players": [
+   {
+    "name": "LilDae",
+    "discord": "lildae_28"
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "@Destin Hurricanes apoint @LilDae 1495 captian"
+ },
+ {
+  "id": "1523162563297415398",
+  "date": "2026-07-04",
+  "season": "Season 0",
+  "author": "DES | popayes5",
+  "teams": [
+   "Destin Hurricanes"
+  ],
+  "players": [
+   {
+    "name": "lily",
+    "discord": "lilyszn"
+   }
+  ],
+  "kinds": [
+   "release"
+  ],
+  "text": "@Destin Hurricanes drop @lily 1555 left server mid scrim"
+ },
+ {
+  "id": "1523168651153379500",
+  "date": "2026-07-04",
+  "season": "Season 0",
+  "author": "DES | popayes5",
+  "teams": [
+   "Destin Hurricanes"
+  ],
+  "players": [
+   {
+    "name": "hydrosin",
+    "discord": "hydrosin."
+   }
+  ],
+  "kinds": [
+   "signing"
+  ],
+  "text": "@Destin Hurricanes pick up @hydrosin 1845 when setup is done"
+ },
+ {
+  "id": "1523172468167147541",
+  "date": "2026-07-04",
+  "season": "Season 0",
+  "author": "CLE | bus",
+  "teams": [
+   "Cleveland Steel"
+  ],
+  "players": [
+   {
+    "name": "Joshy",
+    "discord": "joshy2024"
+   }
+  ],
+  "kinds": [
+   "release"
+  ],
+  "text": "@Cleveland Steel drop @Joshy 1605"
+ },
+ {
+  "id": "1523479086893240511",
+  "date": "2026-07-05",
+  "season": "Season 0",
+  "author": "DES | popayes5",
+  "teams": [
+   "Destin Hurricanes"
+  ],
+  "players": [
+   {
+    "name": "Posty",
+    "discord": "posty.rl"
+   },
+   {
+    "name": "Sampl.",
+    "discord": "themuzzledwolf"
+   },
+   {
+    "name": "LilDae",
+    "discord": "lildae_28"
+   },
+   {
+    "name": "hydrosin",
+    "discord": "hydrosin."
+   }
+  ],
+  "kinds": [
+   "lineup"
+  ],
+  "text": "@Destin Hurricanes make @hydrosin 1845 active roster\n\n@Destin Hurricanes make @Posty 1100 active roster\n\n@Destin Hurricanes make @LilDae 1495 sub roster\n\n@Destin Hurricanes make @Sampl. 1460 sub roster"
+ },
+ {
+  "id": "1523507124078907482",
+  "date": "2026-07-05",
+  "season": "Season 0",
+  "author": "Nicholoo",
+  "teams": [
+   "Cincinnati Aces"
+  ],
+  "players": [
+   {
+    "name": "Afrro.",
+    "discord": "simplyplxyed"
+   }
+  ],
+  "kinds": [
+   "signing"
+  ],
+  "text": "@Cincinnati Aces pick up @Afrro."
+ },
+ {
+  "id": "1524090552839311390",
+  "date": "2026-07-07",
+  "season": "Season 0",
+  "author": "𝓐𝔃𝓮𝓷",
+  "teams": [
+   "Oklahoma City Bison"
+  ],
+  "players": [
+   {
+    "name": "Invis",
+    "discord": "iminvis"
+   },
+   {
+    "name": "Joshy",
+    "discord": "joshy2024"
+   }
+  ],
+  "kinds": [
+   "signing",
+   "release"
+  ],
+  "text": "@Oklahoma City Bison drop @Invis and pick up @Joshy"
+ },
+ {
+  "id": "1524204573000990831",
+  "date": "2026-07-07",
+  "season": "Season 0",
+  "author": "Nerdy",
+  "teams": [
+   "Philadelphia Phantoms",
+   "Destin Hurricanes"
+  ],
+  "players": [
+   {
+    "name": "LilDae",
+    "discord": "lildae_28"
+   },
+   {
+    "name": "Bubbles",
+    "discord": "bubblesdeal"
+   }
+  ],
+  "kinds": [
+   "trade",
+   "release",
+   "picks"
+  ],
+  "text": "@Philadelphia Phantoms receive @LilDae, @Destin Hurricanes S1 pick 4, 5\n\n@Destin Hurricanes receive @Philadelphia Phantoms S1 pick 1, 2\n\n@Philadelphia Phantoms drop @Bubbles (availability)"
+ },
+ {
+  "id": "1524226971343786157",
+  "date": "2026-07-07",
+  "season": "Season 0",
+  "author": "CLE | bus",
+  "teams": [
+   "Cleveland Steel"
+  ],
+  "players": [
+   {
+    "name": "Aspect",
+    "discord": "ulim_aspect"
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "@Cleveland Steel appoint @Aspect to captain"
+ },
+ {
+  "id": "1524247022184562709",
+  "date": "2026-07-07",
+  "season": "Season 0",
+  "author": "Nerdy",
+  "teams": [
+   "Philadelphia Phantoms",
+   "Houston Havoc"
+  ],
+  "players": [
+   {
+    "name": "Leaf",
+    "discord": "leaf_rl"
+   },
+   {
+    "name": "jkn!",
+    "discord": "jknrl."
+   }
+  ],
+  "kinds": [
+   "trade",
+   "release",
+   "picks"
+  ],
+  "text": "@Philadelphia Phantoms receives @jkn!\n\n@Houston Havoc receive @Philadelphia Phantoms S1 4th and 5th picks\n\n@Philadelphia Phantoms drop @Leaf (Cap reasons)"
+ },
+ {
+  "id": "1524480637019492634",
+  "date": "2026-07-08",
+  "season": "Season 0",
+  "author": "𝓐𝔃𝓮𝓷",
+  "teams": [
+   "Oklahoma City Bison"
+  ],
+  "players": [
+   {
+    "name": "HispasianTV",
+    "discord": "psychopomp9810"
+   }
+  ],
+  "kinds": [
+   "signing"
+  ],
+  "text": "@Oklahoma City Bison pick up @HispasianTV"
+ },
+ {
+  "id": "1524876016294826127",
+  "date": "2026-07-09",
+  "season": "Season 0",
+  "author": "JAX | Crude",
+  "teams": [
+   "Jacksonville Kings"
+  ],
+  "players": [
+   {
+    "name": "JDS",
+    "discord": "jds0803"
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "@Jacksonville Kings Appoint @JDS as Captain."
+ },
+ {
+  "id": "1524885400643043518",
+  "date": "2026-07-09",
+  "season": "Season 0",
+  "author": "Oceyn",
+  "teams": [
+   "San Diego Sol"
+  ],
+  "players": [
+   {
+    "name": "☆𝕃𝕂",
+    "discord": "loonakami"
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "@San Diego Sol Appoint @☆𝕃𝕂 as Captain"
+ },
+ {
+  "id": "1524922734658719785",
+  "date": "2026-07-09",
+  "season": "Season 0",
+  "author": "𝓐𝔃𝓮𝓷",
+  "teams": [
+   "Oklahoma City Bison",
+   "Philadelphia Phantoms"
+  ],
+  "players": [
+   {
+    "name": "Christmas Spiritz",
+    "discord": "spiritzrll."
+   },
+   {
+    "name": "CrimsonRose",
+    "discord": "crims0nr0s3"
+   }
+  ],
+  "kinds": [
+   "trade"
+  ],
+  "text": "@Oklahoma City Bison receive @Christmas Spiritz\n\n@Philadelphia Phantoms receive @CrimsonRose"
+ },
+ {
+  "id": "1524923811261190194",
+  "date": "2026-07-09",
+  "season": "Season 0",
+  "author": "Nerdy",
+  "teams": [
+   "Philadelphia Phantoms"
+  ],
+  "players": [
+   {
+    "name": "Christmas Spiritz",
+    "discord": "spiritzrll."
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "@Philadelphia Phantoms remove Captain from @Christmas Spiritz (Traded)"
+ },
+ {
+  "id": "1524934306915553381",
+  "date": "2026-07-09",
+  "season": "Season 0",
+  "author": "Nicholoo",
+  "teams": [
+   "Cincinnati Aces"
+  ],
+  "players": [
+   {
+    "name": "Nicholoo",
+    "discord": "nicholoo"
+   },
+   {
+    "name": "Polashjl",
+    "discord": "polashjl"
+   },
+   {
+    "name": "Co.",
+    "discord": "co6697"
+   }
+  ],
+  "kinds": [
+   "release",
+   "staff"
+  ],
+  "text": "@Cincinnati Aces drops @Co. and transfers ownership from @Nicholoo to @Polashjl"
+ },
+ {
+  "id": "1524935662133051412",
+  "date": "2026-07-09",
+  "season": "Season 0",
+  "author": "CLE | bus",
+  "teams": [
+   "Cincinnati Aces"
+  ],
+  "players": [
+   {
+    "name": "Nicholoo",
+    "discord": "nicholoo"
+   }
+  ],
+  "kinds": [
+   "release"
+  ],
+  "text": "Atlanta also drops @Nicholoo ^^^"
+ },
+ {
+  "id": "1525177898678353952",
+  "date": "2026-07-10",
+  "season": "Season 0",
+  "author": "Nerdy",
+  "teams": [
+   "Philadelphia Phantoms"
+  ],
+  "players": [
+   {
+    "name": "Brain",
+    "discord": ".pugsarebest"
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "@Philadelphia Phantoms appoint @Brain captain"
+ },
+ {
+  "id": "1525251841926103213",
+  "date": "2026-07-10",
+  "season": "Season 0",
+  "author": "SED | Sentra",
+  "teams": [
+   "Sedona Sentinels"
+  ],
+  "players": [
+   {
+    "name": "Tank",
+    "discord": "tankohhh"
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "@Sedona Sentinels appoint @Tank as captain"
+ },
+ {
+  "id": "1525586108950253648",
+  "date": "2026-07-11",
+  "season": "Season 0",
+  "author": "Oceyn",
+  "teams": [
+   "San Diego Sol"
+  ],
+  "players": [
+   {
+    "name": "ᴇᴠɪʟᴇɪsʜᴀ",
+    "discord": "evileisha"
+   },
+   {
+    "name": "lily",
+    "discord": "lilyszn"
+   }
+  ],
+  "kinds": [
+   "signing",
+   "release"
+  ],
+  "text": "@San Diego Sol Drop @ᴇᴠɪʟᴇɪsʜᴀ\n\n@San Diego Sol Pick up @lily"
+ },
+ {
+  "id": "1526239759737946142",
+  "date": "2026-07-13",
+  "season": "Season 0",
+  "author": "SD | Midnight",
+  "teams": [
+   "Los Angeles Devils"
+  ],
+  "players": [
+   {
+    "name": "Bezykey",
+    "discord": "bezykeyy"
+   }
+  ],
+  "kinds": [
+   "release"
+  ],
+  "text": "@Los Angeles Devils drops @Bezykey due to planning to leave the server"
+ },
+ {
+  "id": "1526259664365551627",
+  "date": "2026-07-13",
+  "season": "Season 0",
+  "author": "SD | Midnight",
+  "teams": [
+   "Los Angeles Devils"
+  ],
+  "players": [
+   {
+    "name": "Chaos",
+    "discord": "chaos.8588"
+   },
+   {
+    "name": "C4M",
+    "discord": "drkitten06"
+   }
+  ],
+  "kinds": [
+   "release"
+  ],
+  "text": "@Los Angeles Devils drops @Chaos and @C4M do to oversize roster"
+ },
+ {
+  "id": "1526259935367921936",
+  "date": "2026-07-13",
+  "season": "Season 0",
+  "author": "JAX | Crude",
+  "teams": [
+   "Jacksonville Kings",
+   "Los Angeles Devils"
+  ],
+  "players": [
+   {
+    "name": "Daniel",
+    "discord": "xdsh0t"
+   },
+   {
+    "name": "ivy",
+    "discord": "ivykillerr"
+   }
+  ],
+  "kinds": [
+   "trade",
+   "picks"
+  ],
+  "text": "@Jacksonville Kings Trade @ivy to @Los Angeles Devils\n\n@Jacksonville Kings Trade @Daniel to @Los Angeles Devils\n\n@Jacksonville Kings Receives @Los Angeles Devils Season 1, 1st round pick\n\n@Jacksonville Kings Receives@Los Angeles Devils Season 1, 2nd round pick\n\n@Jacksonville Kings Trade 3rd round pick of season 1 to @Los Angeles Devils"
+ },
+ {
+  "id": "1526267701633220680",
+  "date": "2026-07-13",
+  "season": "Season 0",
+  "author": "SD | Midnight",
+  "teams": [
+   "Los Angeles Devils"
+  ],
+  "players": [
+   {
+    "name": "bubble",
+    "discord": "bubblefps"
+   }
+  ],
+  "kinds": [
+   "signing"
+  ],
+  "text": "@Los Angeles Devils picks up @bubble 1735 from free agency to fill in the last spot"
+ },
+ {
+  "id": "1526408183667753042",
+  "date": "2026-07-13",
+  "season": "Season 0",
+  "author": "𝓐𝔃𝓮𝓷",
+  "teams": [
+   "Jacksonville Kings",
+   "Oklahoma City Bison"
+  ],
+  "players": [],
+  "kinds": [
+   "trade",
+   "picks"
+  ],
+  "text": "@Jacksonville Kings Receive\nAlex\nS1 3rd\nS1 5th\n\n@Oklahoma City Bison Receive\nS1 1st\nS1 2nd"
+ },
+ {
+  "id": "1526409506899365898",
+  "date": "2026-07-13",
+  "season": "Season 0",
+  "author": "Lettuce",
+  "teams": [
+   "Oklahoma City Bison"
+  ],
+  "players": [
+   {
+    "name": "she_loves_lemon",
+    "discord": "lemoniac_"
+   },
+   {
+    "name": "Lettuce",
+    "discord": "_siner777"
+   }
+  ],
+  "kinds": [
+   "release",
+   "staff"
+  ],
+  "text": "@Oklahoma City Bison Drops @she_loves_lemon as coach and appoints @Lettuce as coach"
+ },
+ {
+  "id": "1526411778525761708",
+  "date": "2026-07-13",
+  "season": "Season 0",
+  "author": "JAX | Crude",
+  "teams": [
+   "Jacksonville Kings"
+  ],
+  "players": [
+   {
+    "name": "she_loves_lemon",
+    "discord": "lemoniac_"
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "@Jacksonville Kings Signs @she_loves_lemon as Coach"
+ },
+ {
+  "id": "1526447616013897789",
+  "date": "2026-07-13",
+  "season": "Season 0",
+  "author": "SD | Midnight",
+  "teams": [
+   "Los Angeles Devils"
+  ],
+  "players": [
+   {
+    "name": "Yuboe",
+    "discord": "yuboe"
+   }
+  ],
+  "kinds": [
+   "release"
+  ],
+  "text": "@Los Angeles Devils drops @Yuboe do to some personal matters in his IRL life"
+ },
+ {
+  "id": "1526449608295714908",
+  "date": "2026-07-13",
+  "season": "Season 0",
+  "author": "SD | Midnight",
+  "teams": [
+   "Los Angeles Devils"
+  ],
+  "players": [
+   {
+    "name": "Pandas",
+    "discord": "pandascafe"
+   }
+  ],
+  "kinds": [
+   "signing"
+  ],
+  "text": "@Los Angeles Devils picks up @Pandas 1720"
+ },
+ {
+  "id": "1526565550317109339",
+  "date": "2026-07-14",
+  "season": "Season 0",
+  "author": "𝓐𝔃𝓮𝓷",
+  "teams": [
+   "Oklahoma City Bison"
+  ],
+  "players": [
+   {
+    "name": "resurrxct",
+    "discord": "resurrrxct"
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "@Oklahoma City Bison set @resurrxct permanent captain"
+ },
+ {
+  "id": "1526600690691215561",
+  "date": "2026-07-14",
+  "season": "Season 0",
+  "author": "SD | Midnight",
+  "teams": [
+   "Los Angeles Devils"
+  ],
+  "players": [
+   {
+    "name": "Mr. Turtle",
+    "discord": "turtleman."
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "@Los Angeles Devils picks up @Mr. Turtle As a coach"
+ },
+ {
+  "id": "1526813132616634408",
+  "date": "2026-07-14",
+  "season": "Season 0",
+  "author": "VAN | Lemon",
+  "teams": [
+   "Jacksonville Kings"
+  ],
+  "players": [
+   {
+    "name": "C4M",
+    "discord": "drkitten06"
+   }
+  ],
+  "kinds": [
+   "signing"
+  ],
+  "text": "@Jacksonville Kings pick up @C4M (1245 sal)"
+ },
+ {
+  "id": "1527147410189451334",
+  "date": "2026-07-15",
+  "season": "Season 0",
+  "author": "𝓐𝔃𝓮𝓷",
+  "teams": [
+   "Oklahoma City Bison",
+   "Chicago Union",
+   "Houston Havoc"
+  ],
+  "players": [
+   {
+    "name": "pyrrhic",
+    "discord": "pyrrhic."
+   }
+  ],
+  "kinds": [
+   "trade",
+   "picks"
+  ],
+  "text": "@Oklahoma City Bison Receive\n@pyrrhic\n\n@Chicago Union Receive\nHouston Season 1 2nd Round Pick\n\n@Houston Havoc Receive\nKillua/Maru\nDestin Season 1 1st Round Pick\n↳ (Via Pre Draft OKC DES Trade)\nJaxonville Season 1 2nd Round Pick\n↳ (Via Alex Trade)"
+ },
+ {
+  "id": "1527168671460495502",
+  "date": "2026-07-15",
+  "season": "Season 0",
+  "author": "Wasu",
+  "teams": [
+   "Las Vegas Lights",
+   "Jacksonville Kings"
+  ],
+  "players": [
+   {
+    "name": "HaHa",
+    "discord": "haha.13"
+   },
+   {
+    "name": "Myst4kal",
+    "discord": "myst4kal"
+   }
+  ],
+  "kinds": [
+   "trade"
+  ],
+  "text": "@Las Vegas Lights trades @Myst4kal to @Jacksonville Kings\n@Las Vegas Lights Receives @HaHa"
+ },
+ {
+  "id": "1527457295188099184",
+  "date": "2026-07-16",
+  "season": "Season 0",
+  "author": "Polashjl",
+  "teams": [
+   "Cincinnati Aces"
+  ],
+  "players": [
+   {
+    "name": "Sauczii",
+    "discord": "sauczii"
+   }
+  ],
+  "kinds": [
+   "signing"
+  ],
+  "text": "@Cincinnati Aces pick up @Sauczii (1490 sal)"
+ },
+ {
+  "id": "1527506859295244408",
+  "date": "2026-07-16",
+  "season": "Season 0",
+  "author": "SD | Midnight",
+  "teams": [
+   "Los Angeles Devils"
+  ],
+  "players": [
+   {
+    "name": "JOSEGⵜ",
+    "discord": "jose_313"
+   },
+   {
+    "name": "Daniel",
+    "discord": "xdsh0t"
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "@Los Angeles Devils promotions @JOSEGⵜ to co-owner and appoints @Daniel to captain"
+ },
+ {
+  "id": "1527552044905529414",
+  "date": "2026-07-17",
+  "season": "Season 0",
+  "author": "Conor",
+  "teams": [
+   "Toronto Tempest",
+   "Cincinnati Aces"
+  ],
+  "players": [
+   {
+    "name": "Mystiyz.",
+    "discord": "mystiyz"
+   }
+  ],
+  "kinds": [
+   "trade",
+   "picks"
+  ],
+  "text": "@Toronto Tempest trades @Mystiyz. and S1 3rd Round Pick to @Cincinnati Aces\n@Toronto Tempest receives @Cincinnati Aces s1 1st Round Pick"
+ },
+ {
+  "id": "1528190125333282907",
+  "date": "2026-07-18",
+  "season": "Season 0",
+  "author": "𝓐𝔃𝓮𝓷",
+  "teams": [
+   "Oklahoma City Bison",
+   "Destin Hurricanes"
+  ],
+  "players": [
+   {
+    "name": "Sampl.",
+    "discord": "themuzzledwolf"
+   }
+  ],
+  "kinds": [
+   "trade",
+   "picks"
+  ],
+  "text": "@Oklahoma City Bison Receive\n@Sampl.\nS1 Destin 3rd Round\n\n@Destin Hurricanes Receive\nS1 OKC 2nd Round"
+ },
+ {
+  "id": "1528225142239662241",
+  "date": "2026-07-18",
+  "season": "Season 0",
+  "author": "Oceyn",
+  "teams": [
+   "San Diego Sol",
+   "Cincinnati Aces"
+  ],
+  "players": [],
+  "kinds": [
+   "trade",
+   "picks"
+  ],
+  "text": "@San Diego Sol Receive Toronto's Third Round pick from ATL\n\n@Cincinnati Aces Receive San Diego's 4th and 5th round picks"
+ },
+ {
+  "id": "1528229540403482664",
+  "date": "2026-07-18",
+  "season": "Season 0",
+  "author": "Oceyn",
+  "teams": [
+   "San Diego Sol",
+   "Houston Havoc"
+  ],
+  "players": [
+   {
+    "name": "AuraVash",
+    "discord": "aquavash"
+   }
+  ],
+  "kinds": [
+   "trade",
+   "picks"
+  ],
+  "text": "@San Diego Sol Receive Houston's future 1st round pick and both their future 5th round picks\n\n@Houston Havoc Receive @AuraVash, San Diego's future 2nd round pick and both future 3rd round picks\n\nGoodnight chat"
+ },
+ {
+  "id": "1528242910762504202",
+  "date": "2026-07-18",
+  "season": "Season 0",
+  "author": "CLE | bus",
+  "teams": [
+   "Cleveland Steel"
+  ],
+  "players": [
+   {
+    "name": "Chadley",
+    "discord": "chadley7996"
+   }
+  ],
+  "kinds": [
+   "signing"
+  ],
+  "text": "@Cleveland Steel sign @Chadley 1660"
+ },
+ {
+  "id": "1528448544200065304",
+  "date": "2026-07-19",
+  "season": "Season 0",
+  "author": "Polashjl",
+  "teams": [
+   "Cincinnati Aces"
+  ],
+  "players": [
+   {
+    "name": "Mystiyz.",
+    "discord": "mystiyz"
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "@Cincinnati Aces makes @Mystiyz. co owner and captain"
+ },
+ {
+  "id": "1528590307321577693",
+  "date": "2026-07-19",
+  "season": "Season 0",
+  "author": "DES | popayes5",
+  "teams": [
+   "Destin Hurricanes"
+  ],
+  "players": [
+   {
+    "name": "sai",
+    "discord": "sai9678"
+   }
+  ],
+  "kinds": [
+   "signing",
+   "lineup"
+  ],
+  "text": "@Destin Hurricanes sign @sai 1795 as a sub"
+ },
+ {
+  "id": "1528779907960799393",
+  "date": "2026-07-20",
+  "season": "Season 0",
+  "author": "VAN | Oni",
+  "teams": [
+   "Vancouver Ravens"
+  ],
+  "players": [
+   {
+    "name": "chrono.log",
+    "discord": "chronoap."
+   }
+  ],
+  "kinds": [
+   "release"
+  ],
+  "text": "@Vancouver Ravens drop @chrono.log"
+ },
+ {
+  "id": "1528895738480689342",
+  "date": "2026-07-20",
+  "season": "Season 0",
+  "author": "𝓐𝔃𝓮𝓷",
+  "teams": [
+   "Oklahoma City Bison"
+  ],
+  "players": [
+   {
+    "name": "pyrrhic",
+    "discord": "pyrrhic."
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "@Oklahoma City Bison set @pyrrhic NEW captain (hopefully permanent)"
+ },
+ {
+  "id": "1529214487477883001",
+  "date": "2026-07-21",
+  "season": "Season 0",
+  "author": "chances",
+  "teams": [
+   "Chicago Union"
+  ],
+  "players": [
+   {
+    "name": "chrono.log",
+    "discord": "chronoap."
+   }
+  ],
+  "kinds": [
+   "signing"
+  ],
+  "text": "@Chicago Union pick up @chrono.log"
+ },
+ {
+  "id": "1529997731173498890",
+  "date": "2026-07-23",
+  "season": "Season 0",
+  "author": "DES | popayes5",
+  "teams": [
+   "Destin Hurricanes"
+  ],
+  "players": [
+   {
+    "name": "Maximumsteel",
+    "discord": "maximum1902"
+   }
+  ],
+  "kinds": [
+   "signing",
+   "lineup"
+  ],
+  "text": "@Destin Hurricanes sign @Maximumsteel 1100 as a sub"
+ },
+ {
+  "id": "1530045915254095882",
+  "date": "2026-07-23",
+  "season": "Season 0",
+  "author": "𝓐𝔃𝓮𝓷",
+  "teams": [
+   "Oklahoma City Bison",
+   "Sedona Sentinels"
+  ],
+  "players": [
+   {
+    "name": "Joshy",
+    "discord": "joshy2024"
+   }
+  ],
+  "kinds": [
+   "trade",
+   "picks"
+  ],
+  "text": "@Oklahoma City Bison Receive\nS1 3rd Rounder\n\n@Sedona Sentinels Receive\n@Joshy"
+ },
+ {
+  "id": "1530048323845754951",
+  "date": "2026-07-23",
+  "season": "Season 0",
+  "author": "SED | Sentra",
+  "teams": [
+   "Sedona Sentinels"
+  ],
+  "players": [
+   {
+    "name": "aquaz",
+    "discord": "aquaz_51"
+   }
+  ],
+  "kinds": [
+   "release"
+  ],
+  "text": "@Sedona Sentinels Release @aquaz (sorry twin)"
+ },
+ {
+  "id": "1530805692779335690",
+  "date": "2026-07-26",
+  "season": "Season 0",
+  "author": "Wasu",
+  "teams": [
+   "Las Vegas Lights",
+   "San Diego Sol"
+  ],
+  "players": [
+   {
+    "name": "Cay",
+    "discord": "cayjem"
+   },
+   {
+    "name": "perry",
+    "discord": "rl_perry"
+   }
+  ],
+  "kinds": [
+   "trade",
+   "picks"
+  ],
+  "text": "@Las Vegas Lights trades @perry to @San Diego Sol\n\n@San Diego Sol trades @Cay and a 5th round pick to @Las Vegas Lights"
+ },
+ {
+  "id": "1531086640993534025",
+  "date": "2026-07-26",
+  "season": "Season 0",
+  "author": "Oceyn",
+  "teams": [
+   "San Diego Sol"
+  ],
+  "players": [
+   {
+    "name": "dyln",
+    "discord": "dylangarca"
+   }
+  ],
+  "kinds": [
+   "signing"
+  ],
+  "text": "@San Diego Sol Acquires @dyln aka Kavir"
+ },
+ {
+  "id": "1531108165985505290",
+  "date": "2026-07-26",
+  "season": "Season 0",
+  "author": "Nerdy",
+  "teams": [
+   "San Diego Sol",
+   "Philadelphia Phantoms"
+  ],
+  "players": [
+   {
+    "name": "perry",
+    "discord": "rl_perry"
+   },
+   {
+    "name": "CrimsonRose",
+    "discord": "crims0nr0s3"
+   }
+  ],
+  "kinds": [
+   "trade"
+  ],
+  "text": "@San Diego Sol receives @CrimsonRose\n\n@Philadelphia Phantoms receives @perry"
+ },
+ {
+  "id": "1531677176280125490",
+  "date": "2026-07-28",
+  "season": "Season 0",
+  "author": "SED | Sentra",
+  "teams": [
+   "Sedona Sentinels"
+  ],
+  "players": [
+   {
+    "name": "rob",
+    "discord": "roberts7977"
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "@Sedona Sentinels sign THE GOAT @rob as coach 🗣️ 🔥"
+ },
+ {
+  "id": "1531687468997546054",
+  "date": "2026-07-28",
+  "season": "Season 0",
+  "author": "Oceyn",
+  "teams": [
+   "San Diego Sol"
+  ],
+  "players": [
+   {
+    "name": "Krusty",
+    "discord": "krustydog"
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "@San Diego Sol Set @Krusty as AGM as well"
+ },
+ {
+  "id": "1531709950718640199",
+  "date": "2026-07-28",
+  "season": "Season 0",
+  "author": "VAN | Oni",
+  "teams": [
+   "Vancouver Ravens",
+   "Los Angeles Devils"
+  ],
+  "players": [
+   {
+    "name": "ivy",
+    "discord": "ivykillerr"
+   }
+  ],
+  "kinds": [
+   "trade",
+   "picks"
+  ],
+  "text": "@Vancouver Ravens receives @ivy\n\n@Los Angeles Devils receives 1st and 5th"
+ },
+ {
+  "id": "1531819579519799380",
+  "date": "2026-07-28",
+  "season": "Season 0",
+  "author": "Aspect",
+  "teams": [
+   "Cincinnati Aces"
+  ],
+  "players": [
+   {
+    "name": "Polashjl",
+    "discord": "polashjl"
+   },
+   {
+    "name": "Mystiyz.",
+    "discord": "mystiyz"
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "@Cincinnati Aces removes @Polashjl as owner, with @Mystiyz. taking over full ownership"
+ },
+ {
+  "id": "1531824547395801179",
+  "date": "2026-07-28",
+  "season": "Season 0",
+  "author": "CIN | Mystiyz",
+  "teams": [
+   "Cincinnati Aces"
+  ],
+  "players": [
+   {
+    "name": "Honjo",
+    "discord": "honjo_kaede"
+   },
+   {
+    "name": "Polashjl",
+    "discord": "polashjl"
+   },
+   {
+    "name": "Hush",
+    "discord": "shiz0h"
+   }
+  ],
+  "kinds": [
+   "signing",
+   "release"
+  ],
+  "text": "@Cincinnati Aces releases @Polashjl and @Hush and picks up @Honjo"
+ },
+ {
+  "id": "1531853897839284515",
+  "date": "2026-07-28",
+  "season": "Season 0",
+  "author": "CIN | Mystiyz",
+  "teams": [
+   "Cincinnati Aces"
+  ],
+  "players": [
+   {
+    "name": "Honjo",
+    "discord": "honjo_kaede"
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "@Cincinnati Aces appoints@Honjo as Capitan for the season."
+ },
+ {
+  "id": "1532043301996204102",
+  "date": "2026-07-29",
+  "season": "Season 0",
+  "author": "𝓐𝔃𝓮𝓷",
+  "teams": [
+   "Oklahoma City Bison",
+   "Vancouver Ravens"
+  ],
+  "players": [
+   {
+    "name": "Senza",
+    "discord": "senza247"
+   }
+  ],
+  "kinds": [
+   "trade",
+   "picks"
+  ],
+  "text": "@Oklahoma City Bison Receive\n@Senza 🥹\n\n@Vancouver Ravens Receive\nLas Vegas S1 3rd\n↳ Via Sampl trade\nDES S1 3rd\n↳ Via pre draft trade"
+ },
+ {
+  "id": "1532048779895771166",
+  "date": "2026-07-29",
+  "season": "Season 0",
+  "author": "Oceyn",
+  "teams": [
+   "San Diego Sol",
+   "Vancouver Ravens"
+  ],
+  "players": [],
+  "kinds": [
+   "trade",
+   "picks"
+  ],
+  "text": "@San Diego Sol Receive a Rd 4 pick\n\n@Vancouver Ravens Receive HOU Rd 5 pick from San diego"
+ },
+ {
+  "id": "1532563164271738921",
+  "date": "2026-07-30",
+  "season": "Season 0",
+  "author": "𝓐𝔃𝓮𝓷",
+  "teams": [
+   "Oklahoma City Bison"
+  ],
+  "players": [],
+  "kinds": [
+   "release"
+  ],
+  "text": "@Oklahoma City Bison drop spiritz"
+ },
+ {
+  "id": "1532585893586534592",
+  "date": "2026-07-30",
+  "season": "Season 0",
+  "author": "CIN | Mystiyz",
+  "teams": [
+   "Cincinnati Aces"
+  ],
+  "players": [
+   {
+    "name": "Bowen",
+    "discord": "bowen72"
+   }
+  ],
+  "kinds": [
+   "signing"
+  ],
+  "text": "@Cincinnati Aces sign @Bowen"
+ },
+ {
+  "id": "1532896676652515408",
+  "date": "2026-07-31",
+  "season": "Season 0",
+  "author": "Oceyn",
+  "teams": [
+   "San Diego Sol",
+   "Houston Havoc"
+  ],
+  "players": [
+   {
+    "name": "Cjayy",
+    "discord": "runaikeda"
+   },
+   {
+    "name": "lily",
+    "discord": "lilyszn"
+   }
+  ],
+  "kinds": [
+   "trade"
+  ],
+  "text": "@San Diego Sol Receives @Cjayy\n\n@Houston Havoc Recieves @lily"
+ },
+ {
+  "id": "1533604541260501033",
+  "date": "2026-08-02",
+  "season": "Season 0",
+  "author": "SD | Midnight",
+  "teams": [
+   "Los Angeles Devils"
+  ],
+  "players": [
+   {
+    "name": "jroddd",
+    "discord": ".jroddd"
+   }
+  ],
+  "kinds": [
+   "signing"
+  ],
+  "text": "@Los Angeles Devils picks up @jroddd (1480) for their final move"
+ },
+ {
+  "id": "1533608424963834046",
+  "date": "2026-08-02",
+  "season": "Season 0",
+  "author": "CIN | Mystiyz",
+  "teams": [
+   "Cincinnati Aces"
+  ],
+  "players": [
+   {
+    "name": "aquaz",
+    "discord": "aquaz_51"
+   }
+  ],
+  "kinds": [
+   "signing"
+  ],
+  "text": "@Cincinnati Aces picks up @aquaz"
+ },
+ {
+  "id": "1533634211087646852",
+  "date": "2026-08-02",
+  "season": "Season 0",
+  "author": "HOU | Kannura 𓆩♡𓆪",
+  "teams": [
+   "Houston Havoc"
+  ],
+  "players": [
+   {
+    "name": "nybanshee",
+    "discord": "nybanshee"
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "@Houston Havoc makes @nybanshee Captain"
+ },
+ {
+  "id": "1533647302898618602",
+  "date": "2026-08-02",
+  "season": "Season 0",
+  "author": "Yuki",
+  "teams": [
+   "New York Knights"
+  ],
+  "players": [
+   {
+    "name": "Sugar.",
+    "discord": "tprsugar"
+   },
+   {
+    "name": "Yuboe",
+    "discord": "yuboe"
+   }
+  ],
+  "kinds": [
+   "signing",
+   "release"
+  ],
+  "text": "@New York Knights drop @Sugar. (frick you aspect) and pickup @Yuboe"
+ },
+ {
+  "id": "1533688541396078683",
+  "date": "2026-08-02",
+  "season": "Season 0",
+  "author": "Aspect",
+  "teams": [],
+  "players": [],
+  "kinds": [
+   "notice"
+  ],
+  "text": "ROSTERS ARE NOW LOCKED 🔒"
+ },
+ {
+  "id": "1535866861495779401",
+  "date": "2026-08-08",
+  "season": "Season 0",
+  "author": "CLE | bus",
+  "teams": [
+   "San Diego Sol"
+  ],
+  "players": [
+   {
+    "name": "aces.",
+    "discord": "sir_monke."
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "@San Diego Sol sign @aces. as coach"
+ },
+ {
+  "id": "1537653937161900114",
+  "date": "2026-08-13",
+  "season": "Season 0",
+  "author": "CLE | bus",
+  "teams": [
+   "Jacksonville Kings"
+  ],
+  "players": [
+   {
+    "name": "clay",
+    "discord": "thebestgaslighteralive"
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "@Jacksonville Kings sign @clay as co owner"
+ },
+ {
+  "id": "1541252714028339312",
+  "date": "2026-08-23",
+  "season": "Season 0",
+  "author": "CLE | bus",
+  "teams": [
+   "Las Vegas Lights"
+  ],
+  "players": [
+   {
+    "name": "HaHa",
+    "discord": "haha.13"
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "@Las Vegas Lights appoint @HaHa to owner."
+ },
+ {
+  "id": "1562555654391205929",
+  "date": "2026-10-21",
+  "season": "Season 1",
+  "author": "CLE | bus",
+  "teams": [],
+  "players": [],
+  "kinds": [
+   "notice"
+  ],
+  "text": "TRANSACTIONS ARE NOW OPEN 🔓"
+ },
+ {
+  "id": "1562645644903194695",
+  "date": "2026-10-21",
+  "season": "Season 1",
+  "author": "CIN | Mystiyz",
+  "teams": [
+   "Cincinnati Aces",
+   "Houston Havoc"
+  ],
+  "players": [],
+  "kinds": [
+   "trade",
+   "picks"
+  ],
+  "text": "@Cincinnati Aces trades 37th for @Houston Havoc 29th (I have the ss if needed)"
+ },
+ {
+  "id": "1562647797730246697",
+  "date": "2026-10-21",
+  "season": "Season 1",
+  "author": "DES | popayes5",
+  "teams": [
+   "Destin Hurricanes"
+  ],
+  "players": [
+   {
+    "name": "hydrosin",
+    "discord": "hydrosin."
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "@Destin Hurricanes appoint @hydrosin as a coach"
+ },
+ {
+  "id": "1562664158414114923",
+  "date": "2026-10-21",
+  "season": "Season 1",
+  "author": "CIN | Mystiyz",
+  "teams": [
+   "Cincinnati Aces",
+   "Chicago Union"
+  ],
+  "players": [],
+  "kinds": [
+   "trade",
+   "picks"
+  ],
+  "text": "@Cincinnati Aces trades 69th pick for @Chicago Union 58th"
+ },
+ {
+  "id": "1562683959735885967",
+  "date": "2026-10-21",
+  "season": "Season 1",
+  "author": "CIN | Mystiyz",
+  "teams": [
+   "Cincinnati Aces"
+  ],
+  "players": [
+   {
+    "name": "aquaz",
+    "discord": "aquaz_51"
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "@Cincinnati Aces makes @aquaz captain for the szn"
+ },
+ {
+  "id": "1563927335131029588",
+  "date": "2026-10-25",
+  "season": "Season 1",
+  "author": "𝓐𝔃𝓮𝓷",
+  "teams": [
+   "Sedona Sentinels",
+   "Oklahoma City Bison"
+  ],
+  "players": [],
+  "kinds": [
+   "trade",
+   "picks"
+  ],
+  "text": "@Sedona Sentinels Receive\n6th overall pick\n\n@Oklahoma City Bison Receive\n11th overall pick\nS2 2nd Round\nS2 4th Round"
+ },
+ {
+  "id": "1564080667262984195",
+  "date": "2026-10-25",
+  "season": "Season 1",
+  "author": "JAX | Crude",
+  "teams": [
+   "Jacksonville Kings"
+  ],
+  "players": [
+   {
+    "name": "Alex",
+    "discord": ".alexthegreat1"
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "@Jacksonville Kings Assigns @Alex as coach"
+ },
+ {
+  "id": "1564081153017782344",
+  "date": "2026-10-25",
+  "season": "Season 1",
+  "author": "CIN | Mystiyz",
+  "teams": [
+   "Cincinnati Aces"
+  ],
+  "players": [
+   {
+    "name": "Juno",
+    "discord": "junowb"
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "@Cincinnati Aces sign @Juno as co-owner"
+ },
+ {
+  "id": "1564081227529457827",
+  "date": "2026-10-25",
+  "season": "Season 1",
+  "author": "JAX | Crude",
+  "teams": [
+   "Jacksonville Kings"
+  ],
+  "players": [
+   {
+    "name": "bus",
+    "discord": "national_tv"
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "@Jacksonville Kings signs @bus as Co-owner"
+ },
+ {
+  "id": "1564081593117581403",
+  "date": "2026-10-25",
+  "season": "Season 1",
+  "author": "CIN | Mystiyz",
+  "teams": [
+   "Cincinnati Aces"
+  ],
+  "players": [
+   {
+    "name": "aquaz",
+    "discord": "aquaz_51"
+   }
+  ],
+  "kinds": [
+   "release"
+  ],
+  "text": "@Cincinnati Aces drops @aquaz ( gl o7)"
+ },
+ {
+  "id": "1564085597335978006",
+  "date": "2026-10-25",
+  "season": "Season 1",
+  "author": "JAX | Crude",
+  "teams": [
+   "Jacksonville Kings"
+  ],
+  "players": [
+   {
+    "name": "clay",
+    "discord": "thebestgaslighteralive"
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "@Jacksonville Kings remove @clay from ownership (sadly thats my twin 😔)"
+ },
+ {
+  "id": "1565173557640568983",
+  "date": "2026-10-28",
+  "season": "Season 1",
+  "author": "VAN | Shawarma",
+  "teams": [
+   "Vancouver Ravens"
+  ],
+  "players": [
+   {
+    "name": "she_loves_lemon",
+    "discord": "lemoniac_"
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "@Vancouver Ravens signs @she_loves_lemon as co-owner"
+ },
+ {
+  "id": "1565750951644631122",
+  "date": "2026-10-30",
+  "season": "Season 1",
+  "author": "Conor",
+  "teams": [
+   "Toronto Tempest"
+  ],
+  "players": [
+   {
+    "name": "agniso",
+    "discord": "agniso"
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "@Toronto Tempest signs @agniso as co-owner"
+ },
+ {
+  "id": "1566166658828083291",
+  "date": "2026-10-31",
+  "season": "Season 1",
+  "author": "CIN | Mystiyz",
+  "teams": [
+   "Cincinnati Aces"
+  ],
+  "players": [
+   {
+    "name": "Bowen",
+    "discord": "bowen72"
+   }
+  ],
+  "kinds": [
+   "tag"
+  ],
+  "text": "@Cincinnati Aces tags @Bowen for season 1"
+ },
+ {
+  "id": "1569818414309056679",
+  "date": "2026-11-10",
+  "season": "Season 1",
+  "author": "SD | Lapis",
+  "teams": [
+   "San Diego Sol"
+  ],
+  "players": [
+   {
+    "name": "Midnight",
+    "discord": "midnight_9402"
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "@San Diego Sol sign @Midnight as Co Owner"
+ },
+ {
+  "id": "1570826570124230847",
+  "date": "2026-11-13",
+  "season": "Season 1",
+  "author": "CIN | Mystiyz",
+  "teams": [
+   "Cincinnati Aces",
+   "San Diego Sol"
+  ],
+  "players": [],
+  "kinds": [
+   "trade",
+   "picks"
+  ],
+  "text": "@Cincinnati Aces receive: SD 14th\n\n@San Diego Sol receive: 58th and 60th and szn 2 second round"
+ },
+ {
+  "id": "1570988455146553376",
+  "date": "2026-11-13",
+  "season": "Season 1",
+  "author": "Nerdy",
+  "teams": [
+   "Philadelphia Phantoms"
+  ],
+  "players": [
+   {
+    "name": "Brain",
+    "discord": ".pugsarebest"
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "@Philadelphia Phantoms Transfer Ownership to @Brain"
+ },
+ {
+  "id": "1571438697617039381",
+  "date": "2026-11-15",
+  "season": "Season 1",
+  "author": "CLE | Shadow Dwllr",
+  "teams": [
+   "Cleveland Steel",
+   "Chicago Union"
+  ],
+  "players": [],
+  "kinds": [
+   "trade",
+   "picks"
+  ],
+  "text": "@Cleveland Steel receive: 25th overall pick\n\n@Chicago Union receive: 33rd overall pick, s2 fourth round pick"
+ },
+ {
+  "id": "1576815402162323517",
+  "date": "2026-11-29",
+  "season": "Season 1",
+  "author": "CIN | Mystiyz",
+  "teams": [
+   "Cincinnati Aces"
+  ],
+  "players": [],
+  "kinds": [
+   "release"
+  ],
+  "text": "@Cincinnati Aces drop guacmanjon"
+ },
+ {
+  "id": "1577155707063509013",
+  "date": "2026-11-30",
+  "season": "Season 1",
+  "author": "PHI | Brains",
+  "teams": [
+   "Philadelphia Phantoms",
+   "Cincinnati Aces"
+  ],
+  "players": [],
+  "kinds": [
+   "trade",
+   "picks"
+  ],
+  "text": "@Philadelphia Phantoms receive: 61st overall pick\n@Cincinnati Aces receive: s2 fifth round"
+ },
+ {
+  "id": "1577207059777331313",
+  "date": "2026-12-01",
+  "season": "Season 1",
+  "author": "LA | Mikasa",
+  "teams": [
+   "Los Angeles Devils"
+  ],
+  "players": [
+   {
+    "name": "Fluffball",
+    "discord": "fluffbal"
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "@Los Angeles Devils sign @Fluffball as Co-Owner"
+ },
+ {
+  "id": "1577319995375878299",
+  "date": "2026-12-01",
+  "season": "Season 1",
+  "author": "CIN | Mystiyz",
+  "teams": [
+   "Cincinnati Aces",
+   "Cleveland Steel"
+  ],
+  "players": [],
+  "kinds": [
+   "trade",
+   "picks"
+  ],
+  "text": "@Cincinnati Aces receives: 1st overall, and s2 third round.\n\n@Cleveland Steel receives: 14, 28, s2 first round, Philadelphia’s s2 round 5."
+ },
+ {
+  "id": "1577346278331916402",
+  "date": "2026-12-01",
+  "season": "Season 1",
+  "author": "CLE | bus",
+  "teams": [
+   "Toronto Tempest"
+  ],
+  "players": [
+   {
+    "name": "Conor",
+    "discord": "conorontt"
+   },
+   {
+    "name": "agniso",
+    "discord": "agniso"
+   },
+   {
+    "name": "JDS",
+    "discord": "jds0803"
+   }
+  ],
+  "kinds": [
+   "release",
+   "staff"
+  ],
+  "text": "@Toronto Tempest sign @JDS as franchise owner, @Conor and @agniso drop from owner"
+ },
+ {
+  "id": "1577428950404046949",
+  "date": "2026-12-01",
+  "season": "Season 1",
+  "author": "CIN | Mystiyz",
+  "teams": [
+   "Cincinnati Aces",
+   "Chicago Union"
+  ],
+  "players": [],
+  "kinds": [
+   "trade",
+   "picks"
+  ],
+  "text": "@Cincinnati Aces receive: 7th, 30th and a s2 first round.\n\n@Chicago Union receive: 1st pick"
+ },
+ {
+  "id": "1577432772115566793",
+  "date": "2026-12-01",
+  "season": "Season 1",
+  "author": "CIN | Mystiyz",
+  "teams": [
+   "Cincinnati Aces",
+   "Chicago Union"
+  ],
+  "players": [],
+  "kinds": [
+   "trade",
+   "picks"
+  ],
+  "text": "@Cincinnati Aces receive: s2 round 2\n\n@Chicago Union receive pick 30"
+ },
+ {
+  "id": "1577502553233559623",
+  "date": "2026-12-01",
+  "season": "Season 1",
+  "author": "CLE | bus",
+  "teams": [
+   "Jacksonville Kings"
+  ],
+  "players": [
+   {
+    "name": "bus",
+    "discord": "national_tv"
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "@Jacksonville Kings demote @bus from co-owner to just a player"
+ },
+ {
+  "id": "1577503111398952963",
+  "date": "2026-12-01",
+  "season": "Season 1",
+  "author": "CLE | Shadow Dwllr",
+  "teams": [
+   "Jacksonville Kings",
+   "Cleveland Steel"
+  ],
+  "players": [],
+  "kinds": [
+   "trade",
+   "picks"
+  ],
+  "text": "@Jacksonville Kings Receive: 28th and 64th\n\n@Cleveland Steel Receive: Bus, s2 5th round"
+ },
+ {
+  "id": "1577584239317225494",
+  "date": "2026-12-02",
+  "season": "Season 1",
+  "author": "LA | Mikasa",
+  "teams": [
+   "Los Angeles Devils",
+   "Chicago Union"
+  ],
+  "players": [],
+  "kinds": [
+   "trade",
+   "picks"
+  ],
+  "text": "@Los Angeles Devils Get Pick #30\n\n@Chicago Union Get Pick #44, Pick #76"
+ },
+ {
+  "id": "1577833571404611757",
+  "date": "2026-12-02",
+  "season": "Season 1",
+  "author": "CIN | Mystiyz",
+  "teams": [
+   "Cincinnati Aces"
+  ],
+  "players": [
+   {
+    "name": "WaTesla",
+    "discord": "watesla"
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "@Cincinnati Aces makes @WaTesla official caster of the franchise!"
+ },
+ {
+  "id": "1578253283527757825",
+  "date": "2026-12-03",
+  "season": "Season 1",
+  "author": "CIN | Mystiyz",
+  "teams": [
+   "Cincinnati Aces"
+  ],
+  "players": [],
+  "kinds": [
+   "picks"
+  ],
+  "text": "@Cincinnati Aces receive: 1"
+ },
+ {
+  "id": "1578253341325262859",
+  "date": "2026-12-03",
+  "season": "Season 1",
+  "author": "CIN | Mystiyz",
+  "teams": [
+   "Chicago Union"
+  ],
+  "players": [],
+  "kinds": [
+   "picks"
+  ],
+  "text": "@Chicago Union receive: 7 and there s2 r1"
+ },
+ {
+  "id": "1578294637733482609",
+  "date": "2026-12-04",
+  "season": "Season 1",
+  "author": "CLE | Shadow Dwllr",
+  "teams": [
+   "Cleveland Steel",
+   "Cincinnati Aces"
+  ],
+  "players": [],
+  "kinds": [
+   "trade",
+   "picks"
+  ],
+  "text": "@Cleveland Steel receive: 29th, Chi s2 r2\n@Cincinnati Aces receive: 25th, Cle s2 r5"
+ },
+ {
+  "id": "1578630787828424845",
+  "date": "2026-12-04",
+  "season": "Season 1",
+  "author": "𝓐𝔃𝓮𝓷",
+  "teams": [
+   "Oklahoma City Bison"
+  ],
+  "players": [
+   {
+    "name": "pyrrhic",
+    "discord": "pyrrhic."
+   },
+   {
+    "name": "Az3n",
+    "discord": "az3nxnn"
+   }
+  ],
+  "kinds": [
+   "release",
+   "staff"
+  ],
+  "text": "Weekly Az Bombshell Transaction\n\n@Oklahoma City Bison transfers Team Ownership to @pyrrhic\n\n@Az3n enters free agency\n↳ I will register in a bit bus"
+ },
+ {
+  "id": "1578996626142265365",
+  "date": "2026-12-05",
+  "season": "Season 1",
+  "author": "LA | Mikasa",
+  "teams": [
+   "Los Angeles Devils"
+  ],
+  "players": [
+   {
+    "name": "Fluffball",
+    "discord": "fluffbal"
+   }
+  ],
+  "kinds": [
+   "release",
+   "staff"
+  ],
+  "text": "@Los Angeles Devils release @Fluffball as AGM (so he can do bigger and better things)"
+ },
+ {
+  "id": "1578999467179245591",
+  "date": "2026-12-05",
+  "season": "Season 1",
+  "author": "CLE | bus",
+  "teams": [
+   "Las Vegas Lights"
+  ],
+  "players": [
+   {
+    "name": "Fluffball",
+    "discord": "fluffbal"
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "@Las Vegas Lights sign @Fluffball as owner"
+ },
+ {
+  "id": "1579003678063333430",
+  "date": "2026-12-05",
+  "season": "Season 1",
+  "author": "TOR | JDS",
+  "teams": [
+   "Toronto Tempest",
+   "Chicago Union"
+  ],
+  "players": [],
+  "kinds": [
+   "trade",
+   "picks"
+  ],
+  "text": "@Toronto Tempest receive pick #7 and pick #26 from @Chicago Union\n@Chicago Union receive pick #10 and pick #23 from @Toronto Tempest"
+ },
+ {
+  "id": "1579016733468008501",
+  "date": "2026-12-06",
+  "season": "Season 1",
+  "author": "Yuki",
+  "teams": [
+   "New York Knights",
+   "Destin Hurricanes"
+  ],
+  "players": [],
+  "kinds": [
+   "trade",
+   "picks"
+  ],
+  "text": "@New York Knights Receive Pick #24 from @Destin Hurricanes\n@Destin Hurricanes Receive @New York Knights season 2 2nd and 3rd round picks"
+ },
+ {
+  "id": "1580343221245051045",
+  "date": "2026-12-09",
+  "season": "Season 1",
+  "author": "Myst",
+  "teams": [
+   "New Orleans Krewe"
+  ],
+  "players": [
+   {
+    "name": "ℓιαмχν",
+    "discord": "liam_games"
+   },
+   {
+    "name": "Myst",
+    "discord": "mystlikedat"
+   }
+  ],
+  "kinds": [
+   "release",
+   "staff"
+  ],
+  "text": "@New Orleans Krewe transfers ownership to @ℓιαмχν\n\n@New Orleans Krewe untags @Myst"
+ },
+ {
+  "id": "1581412161056407635",
+  "date": "2026-12-12",
+  "season": "Season 1",
+  "author": "DES | popayes5",
+  "teams": [
+   "Destin Hurricanes"
+  ],
+  "players": [
+   {
+    "name": "popayes5",
+    "discord": "popayes5"
+   }
+  ],
+  "kinds": [
+   "lineup"
+  ],
+  "text": "@Destin Hurricanes make @popayes5 a sub"
+ },
+ {
+  "id": "1581846008415920171",
+  "date": "2026-12-13",
+  "season": "Season 1",
+  "author": "CHI | Fluff",
+  "teams": [
+   "Chicago Union"
+  ],
+  "players": [
+   {
+    "name": "Vxdqa",
+    "discord": "vxdqa"
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "@Chicago Union picks up @Vxdqa for co owner and @Chicago Union rebrand to Chicago Union"
+ },
+ {
+  "id": "1582977300843204619",
+  "date": "2026-12-16",
+  "season": "Season 1",
+  "author": "TOR | JDS",
+  "teams": [
+   "Toronto Tempest",
+   "Chicago Union"
+  ],
+  "players": [],
+  "kinds": [
+   "trade",
+   "picks"
+  ],
+  "text": "@Toronto Tempest recieves CHI S1 pick 33\n@Chicago Union recieve TOR S2 r3 pick"
+ },
+ {
+  "id": "1582982272402071673",
+  "date": "2026-12-16",
+  "season": "Season 1",
+  "author": "Yuki",
+  "teams": [
+   "New York Knights"
+  ],
+  "players": [
+   {
+    "name": "Yuki",
+    "discord": "yuki.tl"
+   }
+  ],
+  "kinds": [
+   "release"
+  ],
+  "text": "@New York Knights untag @Yuki (only owning)"
+ },
+ {
+  "id": "1583943831978770550",
+  "date": "2026-12-19",
+  "season": "Season 1",
+  "author": "TOR | JDS",
+  "teams": [
+   "Toronto Tempest",
+   "Philadelphia Phantoms"
+  ],
+  "players": [],
+  "kinds": [
+   "trade",
+   "picks"
+  ],
+  "text": "@Toronto Tempest recieves pick 72\n@Philadelphia Phantoms recieve pick 55 + 61"
+ },
+ {
+  "id": "1583990495112208447",
+  "date": "2026-12-19",
+  "season": "Season 1",
+  "author": "PHI | Brains",
+  "teams": [
+   "Toronto Tempest"
+  ],
+  "players": [
+   {
+    "name": "JDS",
+    "discord": "jds0803"
+   }
+  ],
+  "kinds": [
+   "picks"
+  ],
+  "text": "changing this to @Toronto Tempest receiving pick 61 as well"
+ }
+]

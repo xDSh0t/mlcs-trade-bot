@@ -15,9 +15,12 @@ import urllib.error
 import urllib.request
 
 from parse_trades import parse_message
+import transactions
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 API = "https://discord.com/api/v10"
+# Season 1 hub sheet, Free Agents tab: player name + Discord username, so the history shows sheet names
+HUB_CSV = "https://docs.google.com/spreadsheets/d/1AFd5d2fF3-lhocMHGi0KzT3dUyV_d077bfhV0XOrNqA/export?format=csv&gid=969680045"
 TEAM_ORDER = ["VAN", "SD", "LV", "TOR", "CLE", "SED", "NY", "NO",
               "CHC", "JAX", "LA", "HOU", "CIN", "PHI", "OKC", "DES"]
 
@@ -73,12 +76,29 @@ def fetch_messages(cfg, tok):
         if len(page) < 100:
             break
     msgs.sort(key=lambda m: int(m["id"]))
+    global RAW
+    RAW = msgs
     slim = [{"id": m["id"], "time": m["timestamp"], "author": m["author"].get("global_name") or m["author"]["username"],
              "content": m.get("content", ""),
              "embeds": [" ".join(filter(None, [e.get("title"), e.get("description")] +
                                         [f"{fl.get('name', '')}: {fl.get('value', '')}" for fl in e.get("fields", [])]))
                         for e in m.get("embeds", [])]} for m in msgs]
     return slim, roles
+
+
+RAW = []
+
+
+def hub_names():
+    import csv
+    import io
+    try:
+        with urllib.request.urlopen(urllib.request.Request(HUB_CSV, headers={"User-Agent": "MLCSTradeBot"}), timeout=30) as r:
+            rows = list(csv.reader(io.StringIO(r.read().decode("utf-8"))))
+    except Exception as e:
+        print(f"(hub sheet unavailable, using Discord names: {e})")
+        return {}
+    return {r[3].strip().lower(): r[2].strip() for r in rows[6:] if len(r) > 4 and r[2].strip() and r[3].strip()}
 
 
 def apply_trades(msgs, roles, base):
@@ -181,6 +201,11 @@ def main():
     state = {"order": order, "trades": [dict(t, **{"from": TEAM_NAMES[t["from"]], "to": TEAM_NAMES[t["to"]]}) for t in log],
              "warnings": warnings}
     write_if_changed("out/s1_picks.json", json.dumps(state, indent=1, ensure_ascii=False) + "\n")
+    # 5) transfer history for the website's Transactions page (kept from older runs / the channel export)
+    if RAW:
+        old = json.load(open(path("out/transactions.json"), encoding="utf-8")) if os.path.exists(path("out/transactions.json")) else []
+        hist = transactions.merge(old, transactions.from_api(RAW, roles, hub_names()))
+        write_if_changed("out/transactions.json", json.dumps(hist, indent=1, ensure_ascii=False) + "\n")
     # once-a-day heartbeat so GitHub keeps the schedule switched on even when nobody trades
     write_if_changed("out/last_checked.txt", time.strftime("%Y-%m-%d", time.gmtime()) + "\n")
 
