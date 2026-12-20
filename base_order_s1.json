@@ -39,7 +39,7 @@
   "pick": 7,
   "round": 1,
   "original": "CHC",
-  "owner": "CHC"
+  "owner": "TOR"
  },
  {
   "pick": 8,
@@ -57,7 +57,7 @@
   "pick": 10,
   "round": 1,
   "original": "TOR",
-  "owner": "TOR"
+  "owner": "CHC"
  },
  {
   "pick": 11,
@@ -135,13 +135,13 @@
   "pick": 23,
   "round": 2,
   "original": "TOR",
-  "owner": "TOR"
+  "owner": "CHC"
  },
  {
   "pick": 24,
   "round": 2,
   "original": "PHI",
-  "owner": "DES"
+  "owner": "NY"
  },
  {
   "pick": 25,
@@ -153,7 +153,7 @@
   "pick": 26,
   "round": 2,
   "original": "CHC",
-  "owner": "CHC"
+  "owner": "TOR"
  },
  {
   "pick": 27,
@@ -195,7 +195,7 @@
   "pick": 33,
   "round": 3,
   "original": "CLE",
-  "owner": "CHC"
+  "owner": "TOR"
  },
  {
   "pick": 34,
@@ -327,7 +327,7 @@
   "pick": 55,
   "round": 4,
   "original": "TOR",
-  "owner": "TOR"
+  "owner": "PHI"
  },
  {
   "pick": 56,
@@ -363,7 +363,7 @@
   "pick": 61,
   "round": 4,
   "original": "SD",
-  "owner": "PHI"
+  "owner": "TOR"
  },
  {
   "pick": 62,
@@ -429,7 +429,7 @@
   "pick": 72,
   "round": 5,
   "original": "DES",
-  "owner": "PHI"
+  "owner": "TOR"
  },
  {
   "pick": 73,

@@ -46,8 +46,8 @@
    "pick": 7,
    "round": 1,
    "label": "CHC RD1",
-   "original": "Chicago Flames",
-   "owner": "Chicago Flames"
+   "original": "Chicago Union",
+   "owner": "Toronto Tempest"
   },
   {
    "pick": 8,
@@ -68,7 +68,7 @@
    "round": 1,
    "label": "TOR RD1",
    "original": "Toronto Tempest",
-   "owner": "Toronto Tempest"
+   "owner": "Chicago Union"
   },
   {
    "pick": 11,
@@ -159,14 +159,14 @@
    "round": 2,
    "label": "TOR RD2",
    "original": "Toronto Tempest",
-   "owner": "Toronto Tempest"
+   "owner": "Chicago Union"
   },
   {
    "pick": 24,
    "round": 2,
    "label": "PHI RD2",
    "original": "Philadelphia Phantoms",
-   "owner": "Destin Hurricanes"
+   "owner": "New York Knights"
   },
   {
    "pick": 25,
@@ -179,8 +179,8 @@
    "pick": 26,
    "round": 2,
    "label": "CHC RD2",
-   "original": "Chicago Flames",
-   "owner": "Chicago Flames"
+   "original": "Chicago Union",
+   "owner": "Toronto Tempest"
   },
   {
    "pick": 27,
@@ -229,7 +229,7 @@
    "round": 3,
    "label": "CLE RD3",
    "original": "Cleveland Steel",
-   "owner": "Chicago Flames"
+   "owner": "Toronto Tempest"
   },
   {
    "pick": 34,
@@ -270,8 +270,8 @@
    "pick": 39,
    "round": 3,
    "label": "CHC RD3",
-   "original": "Chicago Flames",
-   "owner": "Chicago Flames"
+   "original": "Chicago Union",
+   "owner": "Chicago Union"
   },
   {
    "pick": 40,
@@ -306,7 +306,7 @@
    "round": 3,
    "label": "LA RD3",
    "original": "Los Angeles Devils",
-   "owner": "Chicago Flames"
+   "owner": "Chicago Union"
   },
   {
    "pick": 45,
@@ -383,7 +383,7 @@
    "round": 4,
    "label": "TOR RD4",
    "original": "Toronto Tempest",
-   "owner": "Toronto Tempest"
+   "owner": "Philadelphia Phantoms"
   },
   {
    "pick": 56,
@@ -403,7 +403,7 @@
    "pick": 58,
    "round": 4,
    "label": "CHC RD4",
-   "original": "Chicago Flames",
+   "original": "Chicago Union",
    "owner": "San Diego Sol"
   },
   {
@@ -425,7 +425,7 @@
    "round": 4,
    "label": "SD RD4",
    "original": "San Diego Sol",
-   "owner": "Philadelphia Phantoms"
+   "owner": "Toronto Tempest"
   },
   {
    "pick": 62,
@@ -481,7 +481,7 @@
    "round": 5,
    "label": "CIN RD5",
    "original": "Cincinnati Aces",
-   "owner": "Chicago Flames"
+   "owner": "Chicago Union"
   },
   {
    "pick": 70,
@@ -494,15 +494,15 @@
    "pick": 71,
    "round": 5,
    "label": "CHC RD5",
-   "original": "Chicago Flames",
-   "owner": "Chicago Flames"
+   "original": "Chicago Union",
+   "owner": "Chicago Union"
   },
   {
    "pick": 72,
    "round": 5,
    "label": "DES RD5",
    "original": "Destin Hurricanes",
-   "owner": "Philadelphia Phantoms"
+   "owner": "Toronto Tempest"
   },
   {
    "pick": 73,
@@ -530,7 +530,7 @@
    "round": 5,
    "label": "LA RD5",
    "original": "Los Angeles Devils",
-   "owner": "Chicago Flames"
+   "owner": "Chicago Union"
   },
   {
    "pick": 77,
