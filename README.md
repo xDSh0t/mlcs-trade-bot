@@ -14,12 +14,15 @@ Bus's base order (`base_order_s1.json`), and publishes the results in `out/`:
 - Secret `DISCORD_BOT_TOKEN` is set under Settings → Secrets and variables → Actions.
 - Run locally: `python bot.py` (token in `token.txt`), or `python bot.py --offline` to re-use the last download.
 
-## Switching to the real transactions channel (once the bot is invited)
-`base_order_s1.json` already includes every pick trade posted up to Dec 19, 2026 (last message `1583990495112208447`).
-When the bot can see the transactions channel, set `config.json` to:
+## Fully automatic once the bot is in the server
+`config.json` already points at the real transactions channel (`1502469570215022632`), reading only posts after the
+channel export (`1584433867840819250`, Dec 20 2026). Until the bot can see that channel it falls back to
+`#transactions-test`, so runs never fail.
 
-```json
-{ "channel_id": "1502469570215022632", "start_after_message_id": "1583990495112208447" }
-```
+Invite it (needs Manage Server), and make sure it can **View Channel** + **Read Message History** in #transactions:
+https://discord.com/oauth2/authorize?client_id=1578691270199742557&scope=bot&permissions=66560
 
-so only newer posts are applied on top.
+From then on every 15 minutes it updates, with nobody touching anything:
+- `out/transactions.json`: the website's Transactions page, transfer history and roster move counts
+- `out/s2_picks.json`: Season 2 pick owners (`base_s2.json` + every newer "s2 r1"-style trade)
+- `out/youtube.json`: latest YouTube uploads (`media.py`)

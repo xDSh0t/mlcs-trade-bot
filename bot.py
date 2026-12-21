@@ -44,7 +44,11 @@ def token():
     return t
 
 
-def api(route, tok):
+class NoAccess(Exception):
+    pass
+
+
+def api(route, tok, soft=False):
     req = urllib.request.Request(API + route, headers={
         "Authorization": "Bot " + tok, "User-Agent": "MLCSTradeBot (local, 1.0)"})
     while True:
@@ -55,6 +59,8 @@ def api(route, tok):
             if e.code == 429:
                 time.sleep(float(json.load(e).get("retry_after", 1)) + 0.2)
                 continue
+            if soft and e.code in (403, 404):
+                raise NoAccess(e.code)
             body = e.read().decode("utf-8", "replace")
             hints = {401: "token is wrong or was reset",
                      403: "bot can't see that channel (check View Channel + Read Message History)",
@@ -63,10 +69,22 @@ def api(route, tok):
 
 
 def fetch_messages(cfg, tok):
-    ch = cfg["channel_id"]
-    info = api(f"/channels/{ch}", tok)
+    """Reads the transactions channel; until the bot can see it, falls back to the old channel."""
+    tried = [(cfg["channel_id"], cfg.get("start_after_message_id"))]
+    if cfg.get("fallback_channel_id"):
+        tried.append((cfg["fallback_channel_id"], cfg.get("fallback_start_after_message_id")))
+    for i, (ch, after) in enumerate(tried):
+        try:
+            return read_channel(ch, after, tok, soft=i < len(tried) - 1)
+        except NoAccess as e:
+            print(f"Can't read channel {ch} yet ({e}); trying the fallback channel.")
+
+
+def read_channel(ch, after, tok, soft=False):
+    info = api(f"/channels/{ch}", tok, soft)
+    print(f"Reading #{info.get('name', ch)} ({ch})")
     roles = {r["id"]: r["name"] for r in api(f"/guilds/{info['guild_id']}/roles", tok)}
-    msgs, after = [], cfg.get("start_after_message_id") or "0"
+    msgs, after = [], after or "0"
     while True:
         page = api(f"/channels/{ch}/messages?limit=100&after={after}", tok)
         if not page:
