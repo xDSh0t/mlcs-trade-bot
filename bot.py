@@ -127,6 +127,33 @@ def apply_trades(msgs, roles, base):
     return owner, log, warnings
 
 
+# Season 2 picks: base_s2.json holds every S2 pick's owner up to its "after" message (built from the channel export);
+# newer posts are applied on top. Only picks that name the season count ("s2 r1", "season 2 2nd round").
+S2_FIXES = {  # posts the parser can't read on its own: message id -> [(original team, round, new owner)]
+    "1578253341325262859": [("CHC", 1, "CHC")],   # "@Chicago Union receive: 7 and there s2 r1" = Chicago's own 1st back from CIN
+}
+
+
+def apply_s2(msgs, roles, owner, after="0"):
+    owner, log = dict(owner), []
+    for m in msgs:
+        if int(m["id"]) <= int(after):
+            continue
+        text = "\n".join([m["content"]] + m.get("embeds", []))
+        if m["id"] in S2_FIXES:
+            moves = [{"original": o, "round": r, "receiver": t, "text": text.strip()[:80]} for o, r, t in S2_FIXES[m["id"]]]
+        else:
+            moves, _ = parse_message(text, roles, season=2, require_season=True)
+        for mv in moves:
+            key = f"{mv['original']} {mv['round']}"
+            if key not in owner or owner[key] == mv["receiver"]:
+                continue
+            log.append({"message_id": m["id"], "date": m["time"][:10], "pick": f"{mv['original']} RD{mv['round']}",
+                        "from": owner[key], "to": mv["receiver"], "text": mv["text"]})
+            owner[key] = mv["receiver"]
+    return owner, log
+
+
 def grid_rows(owner, base):
     """Rows for the 'S1 Draft Update' tab (paste at C7), same dash layout as the sheet."""
     lines = []
@@ -201,7 +228,14 @@ def main():
     state = {"order": order, "trades": [dict(t, **{"from": TEAM_NAMES[t["from"]], "to": TEAM_NAMES[t["to"]]}) for t in log],
              "warnings": warnings}
     write_if_changed("out/s1_picks.json", json.dumps(state, indent=1, ensure_ascii=False) + "\n")
-    # 5) transfer history for the website's Transactions page (kept from older runs / the channel export)
+    # 5) Season 2 pick ownership
+    s2 = json.load(open(path("base_s2.json"), encoding="utf-8"))
+    s2_owner, s2_log = apply_s2(msgs, roles, s2["owner"], s2["after"])
+    s2_state = {"picks": [{"label": f"{t} RD{r}", "round": r, "original": TEAM_NAMES[t], "owner": TEAM_NAMES[s2_owner[f"{t} {r}"]]}
+                          for r in range(1, 6) for t in TEAM_ORDER],
+                "trades": s2["trades"] + [dict(t, **{"from": TEAM_NAMES[t["from"]], "to": TEAM_NAMES[t["to"]]}) for t in s2_log]}
+    write_if_changed("out/s2_picks.json", json.dumps(s2_state, indent=1, ensure_ascii=False) + "\n")
+    # 6) transfer history for the website's Transactions page (kept from older runs / the channel export)
     if RAW:
         old = json.load(open(path("out/transactions.json"), encoding="utf-8")) if os.path.exists(path("out/transactions.json")) else []
         hist = transactions.merge(old, transactions.from_api(RAW, roles, hub_names()))

@@ -125,9 +125,10 @@ def overall_number(item):
     return n if (m.group(1) or m.group(3) or n > NUM_ROUNDS) else None
 
 
-def parse_message(content, role_names=None, season=1, order=None):
+def parse_message(content, role_names=None, season=1, order=None, require_season=False):
     """-> (moves, notes). moves = [{receiver, original, round, giver}]
-    order: {overall pick number: (original team, round)} so "7" / "29th" can be read as picks."""
+    order: {overall pick number: (original team, round)} so "7" / "29th" can be read as picks.
+    require_season: only count picks that name the season ("s2 r1"), for future-season picks."""
     sides = []  # (receiver, [items])
     for line in content.splitlines():
         if not line.strip():
@@ -151,12 +152,17 @@ def parse_message(content, role_names=None, season=1, order=None):
     for recv, items in sides:
         others = [t for t in teams_in_trade if t != recv]
         listed_season = None  # "season 2 2nd and 3rd round picks": the season carries on to the rest of the list
+        # "2nd and 3rd round picks": a bare ordinal takes the "round" from a later item in the same list
+        items = [it + " round" if re.search(r"\b[1-5](?:st|nd|rd|th)\s*$", it, re.I) and not re.search(r"round|\brd\b|pick", it, re.I)
+                 and any(re.search(r"round", later, re.I) for later in items[i + 1:]) else it for i, it in enumerate(items)]
         for item in items:
             s = find_season(item)
             if s is not None:
                 listed_season = s
             elif listed_season is not None and listed_season != season:
                 notes.append(f"skipped (season {listed_season}): {item.strip()}")
+                continue
+            if require_season and (s if s is not None else listed_season) != season:
                 continue
             num = overall_number(item)
             if num and order and num in order:  # "7", "29th", "pick #26 from X": overall pick number
