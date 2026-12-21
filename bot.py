@@ -9,9 +9,11 @@ picked up automatically.
 """
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 
 from parse_trades import parse_message
@@ -94,8 +96,8 @@ def read_channel(ch, after, tok, soft=False):
         if len(page) < 100:
             break
     msgs.sort(key=lambda m: int(m["id"]))
-    global RAW
-    RAW = msgs
+    global RAW, CHANNEL, GUILD
+    RAW, CHANNEL, GUILD = msgs, ch, info["guild_id"]
     slim = [{"id": m["id"], "time": m["timestamp"], "author": m["author"].get("global_name") or m["author"]["username"],
              "content": m.get("content", ""),
              "embeds": [" ".join(filter(None, [e.get("title"), e.get("description")] +
@@ -104,7 +106,57 @@ def read_channel(ch, after, tok, soft=False):
     return slim, roles
 
 
-RAW = []
+RAW, CHANNEL, GUILD = [], None, None
+ROSTER_KINDS = {"signing", "release", "trade"}
+
+
+def check_approvals(entries, roles, tok, cfg):
+    """Roster moves (players signed, dropped or traded) posted after approval_since_message_id only count once
+    someone with an MLCS Staff role has reacted with the MLCS logo. Marks each one "approved" or "pending"."""
+    since = int(cfg.get("approval_since_message_id") or 0)
+    if not since or not GUILD:
+        return
+    emoji_rx = re.compile(cfg.get("approval_emoji", "mlcs"), re.I)
+    staff_rx = re.compile(cfg.get("approval_role", "staff"), re.I)
+    raw = {m["id"]: m for m in RAW}
+    members = {}
+
+    def staff_name(uid, user):
+        if uid not in members:
+            try:
+                members[uid] = api(f"/guilds/{GUILD}/members/{uid}", tok, soft=True)
+            except NoAccess:
+                members[uid] = {}
+        mem = members[uid]
+        if any(staff_rx.search(roles.get(r, "")) for r in mem.get("roles", [])):
+            return mem.get("nick") or user.get("global_name") or user["username"]
+        return None
+
+    for e in entries:
+        if int(e["id"]) <= since or not (set(e["kinds"]) & ROSTER_KINDS) or not e["players"]:
+            continue
+        e["approval"] = "pending"
+        for r in (raw.get(e["id"]) or {}).get("reactions", []):
+            em = r.get("emoji") or {}
+            if not emoji_rx.search(em.get("name") or ""):
+                continue
+            key = f"{em['name']}:{em['id']}" if em.get("id") else em["name"]
+            try:
+                users = api(f"/channels/{CHANNEL}/messages/{e['id']}/reactions/{urllib.parse.quote(key)}?limit=100", tok, soft=True)
+            except NoAccess:
+                continue
+            for u in users:
+                who = staff_name(u["id"], u)
+                if who:
+                    e["approval"], e["approved_by"] = "approved", who
+                    break
+            if e["approval"] == "approved":
+                break
+    pend = [e for e in entries if e.get("approval") == "pending"]
+    if pend:
+        print(f"{len(pend)} roster move(s) waiting for an MLCS Staff logo reaction:")
+        for e in pend:
+            print(f"  {e['date']}  {e['text'][:90]!r}")
 
 
 def hub_names():
@@ -222,7 +274,8 @@ def main():
         cache = json.load(open(path("messages.json"), encoding="utf-8"))
         msgs, roles = cache["messages"], cache["roles"]
     else:
-        msgs, roles = fetch_messages(cfg, token())
+        tok = token()
+        msgs, roles = fetch_messages(cfg, tok)
         json.dump({"messages": msgs, "roles": roles}, open(path("messages.json"), "w", encoding="utf-8"), indent=1)
     owner, log, warnings = apply_trades(msgs, roles, base)
     os.makedirs(path("out"), exist_ok=True)
@@ -256,7 +309,9 @@ def main():
     # 6) transfer history for the website's Transactions page (kept from older runs / the channel export)
     if RAW:
         old = json.load(open(path("out/transactions.json"), encoding="utf-8")) if os.path.exists(path("out/transactions.json")) else []
-        hist = transactions.merge(old, transactions.from_api(RAW, roles, hub_names()))
+        new = transactions.from_api(RAW, roles, hub_names())
+        check_approvals(new, roles, tok, cfg)
+        hist = transactions.merge(old, new)
         write_if_changed("out/transactions.json", json.dumps(hist, indent=1, ensure_ascii=False) + "\n")
     # once-a-day heartbeat so GitHub keeps the schedule switched on even when nobody trades
     write_if_changed("out/last_checked.txt", time.strftime("%Y-%m-%d", time.gmtime()) + "\n")

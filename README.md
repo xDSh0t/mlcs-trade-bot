@@ -26,3 +26,9 @@ From then on every 15 minutes it updates, with nobody touching anything:
 - `out/transactions.json`: the website's Transactions page, transfer history and roster move counts
 - `out/s2_picks.json`: Season 2 pick owners (`base_s2.json` + every newer "s2 r1"-style trade)
 - `out/youtube.json`: latest YouTube uploads (`media.py`)
+
+## Staff approval for roster moves
+Player signings, drops and trades posted after `approval_since_message_id` (Dec 21 2026) only count toward the
+10 roster moves once someone whose Discord role name contains "staff" (`approval_role`) reacts with the MLCS logo
+emoji (any custom emoji whose name contains "mlcs", `approval_emoji`). Until then the website tags the post
+"Waiting for MLCS Staff approval" and doesn't count it. The bot re-checks every run, so a late reaction still counts.

@@ -2,5 +2,8 @@
   "channel_id": "1502469570215022632",
   "start_after_message_id": "1584433867840819250",
   "fallback_channel_id": "1578692209757130852",
-  "fallback_start_after_message_id": ""
+  "fallback_start_after_message_id": "",
+  "approval_since_message_id": "1584663378113069056",
+  "approval_emoji": "mlcs",
+  "approval_role": "staff"
 }
