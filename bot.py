@@ -159,6 +159,36 @@ def check_approvals(entries, roles, tok, cfg):
             print(f"  {e['date']}  {e['text'][:90]!r}")
 
 
+def free_agents(cfg, tok, hub):
+    """Everyone holding the Free Agent S1 role (needs the Server Members Intent switched on in the Developer Portal).
+    Returns None when the member list can't be read, so the website falls back to the hub sheet."""
+    role_rx = re.compile(cfg.get("free_agent_role", "^free agent s1$"), re.I)
+    rid = next((r["id"] for r in api(f"/guilds/{GUILD}/roles", tok) if role_rx.search(r["name"].strip())), None)
+    if not rid:
+        print("No Free Agent S1 role found.")
+        return None
+    members, after = [], "0"
+    try:
+        while True:
+            page = api(f"/guilds/{GUILD}/members?limit=1000&after={after}", tok, soft=True)
+            members += page
+            if len(page) < 1000:
+                break
+            after = page[-1]["user"]["id"]
+    except NoAccess:
+        print("Can't read the member list: switch on Server Members Intent (Developer Portal > Bot).")
+        return None
+    out = []
+    for m in members:
+        if rid not in m.get("roles", []) or m["user"].get("bot"):
+            continue
+        u = m["user"]
+        shown = m.get("nick") or u.get("global_name") or u["username"]
+        out.append({"discord": u["username"], "name": hub.get(u["username"].lower()) or transactions.clean_name(shown)})
+    print(f"{len(out)} member(s) have the Free Agent S1 role.")
+    return sorted(out, key=lambda f: f["name"].lower())
+
+
 def hub_names():
     import csv
     import io
@@ -309,10 +339,15 @@ def main():
     # 6) transfer history for the website's Transactions page (kept from older runs / the channel export)
     if RAW:
         old = json.load(open(path("out/transactions.json"), encoding="utf-8")) if os.path.exists(path("out/transactions.json")) else []
-        new = transactions.from_api(RAW, roles, hub_names())
+        hub = hub_names()
+        new = transactions.from_api(RAW, roles, hub)
         check_approvals(new, roles, tok, cfg)
         hist = transactions.merge(old, new)
         write_if_changed("out/transactions.json", json.dumps(hist, indent=1, ensure_ascii=False) + "\n")
+        # 7) free agents = everyone with the Free Agent S1 role (the website compares it with the hub sheet + rosters)
+        fa = free_agents(cfg, tok, hub)
+        if fa is not None:
+            write_if_changed("out/free_agents.json", json.dumps(fa, indent=1, ensure_ascii=False) + "\n")
     # once-a-day heartbeat so GitHub keeps the schedule switched on even when nobody trades
     write_if_changed("out/last_checked.txt", time.strftime("%Y-%m-%d", time.gmtime()) + "\n")
 
