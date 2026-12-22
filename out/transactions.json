@@ -3344,5 +3344,30 @@
    "staff"
   ],
   "text": "@San Diego Sol make @Cjayy captain"
+ },
+ {
+  "id": "1584755665539440734",
+  "date": "2026-12-22",
+  "season": "Season 1",
+  "author": "Fluffball",
+  "teams": [
+   "Las Vegas Lights"
+  ],
+  "players": [
+   {
+    "name": "Cay",
+    "discord": "cayjem"
+   },
+   {
+    "name": "fondu",
+    "discord": "fonduh"
+   }
+  ],
+  "kinds": [
+   "signing",
+   "release"
+  ],
+  "text": "@Las Vegas Lights drops @fondu and picks up @Cay",
+  "approval": "pending"
  }
 ]
