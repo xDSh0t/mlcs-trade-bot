@@ -129,7 +129,7 @@ def check_approvals(entries, roles, tok, cfg):
                 members[uid] = {}
         mem = members[uid]
         if any(staff_rx.search(roles.get(r, "")) for r in mem.get("roles", [])):
-            return mem.get("nick") or user.get("global_name") or user["username"]
+            return transactions.clean_name(mem.get("nick") or user.get("global_name") or user["username"])
         return None
 
     for e in entries:
