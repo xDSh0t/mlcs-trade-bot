@@ -132,26 +132,33 @@ def check_approvals(entries, roles, tok, cfg):
             return transactions.clean_name(mem.get("nick") or user.get("global_name") or user["username"])
         return None
 
+    exc_rx = re.compile(cfg.get("exception_emoji", "^🆓$"))
+
+    def staff_reactor(e, em):
+        key = f"{em['name']}:{em['id']}" if em.get("id") else em["name"]
+        try:
+            users = api(f"/channels/{CHANNEL}/messages/{e['id']}/reactions/{urllib.parse.quote(key)}?limit=100", tok, soft=True)
+        except NoAccess:
+            return None
+        return next((w for w in (staff_name(u["id"], u) for u in users) if w), None)
+
     for e in entries:
         if int(e["id"]) <= since or not (set(e["kinds"]) & ROSTER_KINDS) or not e["players"]:
             continue
         e["approval"] = "pending"
         for r in (raw.get(e["id"]) or {}).get("reactions", []):
             em = r.get("emoji") or {}
-            if not emoji_rx.search(em.get("name") or ""):
-                continue
-            key = f"{em['name']}:{em['id']}" if em.get("id") else em["name"]
-            try:
-                users = api(f"/channels/{CHANNEL}/messages/{e['id']}/reactions/{urllib.parse.quote(key)}?limit=100", tok, soft=True)
-            except NoAccess:
-                continue
-            for u in users:
-                who = staff_name(u["id"], u)
+            name = em.get("name") or ""
+            if e["approval"] != "approved" and emoji_rx.search(name):
+                who = staff_reactor(e, em)
                 if who:
                     e["approval"], e["approved_by"] = "approved", who
-                    break
-            if e["approval"] == "approved":
-                break
+            # 🆓 from MLCS Staff: an exception (e.g. a player left the server) - allowed outside a window and doesn't use a move
+            if not e.get("exception") and exc_rx.search(name):
+                who = staff_reactor(e, em)
+                if who:
+                    e["exception"], e["exception_by"] = True, who
+                    e["approval"], e["approved_by"] = "approved", e.get("approved_by") or who
     pend = [e for e in entries if e.get("approval") == "pending"]
     if pend:
         print(f"{len(pend)} roster move(s) waiting for an MLCS Staff logo reaction:")
@@ -343,6 +350,11 @@ def main():
         new = transactions.from_api(RAW, roles, hub)
         check_approvals(new, roles, tok, cfg)
         hist = transactions.merge(old, new)
+        # exceptions listed in config.json by message id: {"<message id>": "reason"}
+        for e in hist:
+            reason = (cfg.get("exceptions") or {}).get(e["id"])
+            if reason:
+                e["exception"], e["exception_note"] = True, reason
         write_if_changed("out/transactions.json", json.dumps(hist, indent=1, ensure_ascii=False) + "\n")
         # 7) free agents = everyone with the Free Agent S1 role (the website compares it with the hub sheet + rosters)
         fa = free_agents(cfg, tok, hub)
