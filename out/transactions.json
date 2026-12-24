@@ -3370,5 +3370,19 @@
   "text": "@Las Vegas Lights drops @fondu and picks up @Cay",
   "approval": "approved",
   "approved_by": "buscracker"
+ },
+ {
+  "id": "1585490204314046597",
+  "date": "2026-12-24",
+  "season": "Season 1",
+  "author": "bus",
+  "teams": [
+   "New Orleans Krewe"
+  ],
+  "players": [],
+  "kinds": [
+   "release"
+  ],
+  "text": "@New Orleans Krewe drops jkn as a player (left the server)"
  }
 ]
