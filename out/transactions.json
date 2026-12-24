@@ -163,7 +163,9 @@
   "kinds": [
    "release"
   ],
-  "text": "@Las Vegas Lights Drops @tomzz (left the league)"
+  "text": "@Las Vegas Lights Drops @tomzz (left the league)",
+  "exception": true,
+  "exception_note": "Player left the server"
  },
  {
   "id": "1518044306265608242",
@@ -949,7 +951,9 @@
   "kinds": [
    "release"
   ],
-  "text": "@Destin Hurricanes drop @lily 1555 left server mid scrim"
+  "text": "@Destin Hurricanes drop @lily 1555 left server mid scrim",
+  "exception": true,
+  "exception_note": "Player left the server"
  },
  {
   "id": "1523168651153379500",
@@ -3383,7 +3387,9 @@
   "kinds": [
    "release"
   ],
-  "text": "@New Orleans Krewe drops jkn as a player (left the server)"
+  "text": "@New Orleans Krewe drops jkn as a player (left the server)",
+  "exception": true,
+  "exception_note": "Player left the server"
  },
  {
   "id": "1585493292861104189",
@@ -3397,6 +3403,8 @@
   "kinds": [
    "release"
   ],
-  "text": "@Toronto Tempest drops speedykoops as a player (left the server)"
+  "text": "@Toronto Tempest drops speedykoops as a player (left the server)",
+  "exception": true,
+  "exception_note": "Player left the server"
  }
 ]
