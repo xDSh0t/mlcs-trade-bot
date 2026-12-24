@@ -3406,5 +3406,24 @@
   "text": "@Toronto Tempest drops speedykoops as a player (left the server)",
   "exception": true,
   "exception_note": "Player left the server"
+ },
+ {
+  "id": "1585502820314910775",
+  "date": "2026-12-24",
+  "season": "Season 1",
+  "author": "popayes5",
+  "teams": [
+   "Destin Hurricanes"
+  ],
+  "players": [
+   {
+    "name": "SBC Nez",
+    "discord": "nez_._"
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "@Destin Hurricanes appoint @SBC Nez as captian"
  }
 ]
