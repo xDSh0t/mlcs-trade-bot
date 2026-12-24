@@ -89,7 +89,7 @@ def post_result(key, channel, tok, roles):
     (pw, rw), (pl, rl) = team_ping(w, roles), team_ping(l, roles)
     mvp = f" · MVP: **{m['mvp']['name']}**" if m.get("mvp") else ""
     head = "🏆" if m.get("final") else "🏁"
-    text = f"{head} **Final · {m['label']}**\n{pw} beat {pl} **{hi}-{lo}**{mvp}\n<{SITE}#series/{key}>"
+    text = f"{head} **Final · {m['label']}**\n{pw} **{hi}-{lo}** {pl}{mvp}\n<{SITE}#series/{key}>"
     png = os.path.join(tempfile.gettempdir(), f"mlcs-{key}.png")
     screenshot(key, png)
     try:
