@@ -127,7 +127,7 @@ def run(cfg, tok, api, NoAccess, guild, path):
                         break
             good = bool(payload) and fits(payload, kind)
             u, mem = m["author"], member(m["author"]["id"])
-            entries.append({"id": m["id"], "kind": kind, "att": sig, "time": m["timestamp"], "user": u["id"],
+            entries.append({"id": m["id"], "kind": kind, "channel": ch, "guild": guild, "att": sig, "time": m["timestamp"], "user": u["id"],
                             "name": mem.get("nick") or u.get("global_name") or u["username"], "username": u["username"],
                             "avatar": avatar_url(u, mem) if mem else avatar_url(u, {}), "payload": payload if good else None})
             react(ch, m, OK if good else BAD)
