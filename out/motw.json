@@ -1,0 +1,145 @@
+{
+ "weeks": {
+  "S1G1": {
+   "pre": "S1G1",
+   "label": "Split 1 · Groups week 1",
+   "channel": "1585593480170963045",
+   "guild": "1172949731530526810",
+   "message": "1585610943113732169",
+   "answers": {
+    "1": {
+     "key": "S1G1-S1",
+     "a": "Cleveland Steel",
+     "b": "Cincinnati Aces",
+     "ab": "CLE",
+     "bb": "CIN",
+     "slot": "Group A",
+     "tab": "S1 Groups W1",
+     "bo": 5,
+     "chance": 0.839,
+     "h2h": "CLE and CIN have never played",
+     "h2hGames": "",
+     "when": "Week of Mon, Jan 11"
+    },
+    "2": {
+     "key": "S1G1-S2",
+     "a": "Philadelphia Phantoms",
+     "b": "Jacksonville Kings",
+     "ab": "PHI",
+     "bb": "JAX",
+     "slot": "Group A",
+     "tab": "S1 Groups W1",
+     "bo": 5,
+     "chance": 0.165,
+     "h2h": "JAX leads 1-0 in series",
+     "h2hGames": "2-4",
+     "when": "Week of Mon, Jan 11"
+    },
+    "3": {
+     "key": "S1G1-S3",
+     "a": "New York Knights",
+     "b": "Toronto Tempest",
+     "ab": "NY",
+     "bb": "TOR",
+     "slot": "Group B",
+     "tab": "S1 Groups W1",
+     "bo": 5,
+     "chance": 0.126,
+     "h2h": "NY and TOR have never played",
+     "h2hGames": "",
+     "when": "Week of Mon, Jan 11"
+    },
+    "4": {
+     "key": "S1G1-S4",
+     "a": "Sedona Sentinels",
+     "b": "Las Vegas Lights",
+     "ab": "SED",
+     "bb": "LV",
+     "slot": "Group B",
+     "tab": "S1 Groups W1",
+     "bo": 5,
+     "chance": 0.899,
+     "h2h": "SED leads 1-0 in series",
+     "h2hGames": "4-3",
+     "when": "Week of Mon, Jan 11"
+    },
+    "5": {
+     "key": "S1G1-S5",
+     "a": "Vancouver Ravens",
+     "b": "San Diego Sol",
+     "ab": "VAN",
+     "bb": "SD",
+     "slot": "Group C",
+     "tab": "S1 Groups W1",
+     "bo": 5,
+     "chance": 0.816,
+     "h2h": "VAN leads 1-0 in series",
+     "h2hGames": "3-0",
+     "when": "Week of Mon, Jan 11"
+    },
+    "6": {
+     "key": "S1G1-S6",
+     "a": "Los Angeles Devils",
+     "b": "New Orleans Krewe",
+     "ab": "LA",
+     "bb": "NO",
+     "slot": "Group C",
+     "tab": "S1 Groups W1",
+     "bo": 5,
+     "chance": 0.372,
+     "h2h": "NO leads 2-0 in series",
+     "h2hGames": "3-7",
+     "when": "Week of Mon, Jan 11"
+    },
+    "7": {
+     "key": "S1G1-S7",
+     "a": "Destin Hurricanes",
+     "b": "Oklahoma City Bison",
+     "ab": "DES",
+     "bb": "OKC",
+     "slot": "Group D",
+     "tab": "S1 Groups W1",
+     "bo": 5,
+     "chance": 0.923,
+     "h2h": "DES leads 1-0 in series",
+     "h2hGames": "3-0",
+     "when": "Week of Mon, Jan 11"
+    },
+    "8": {
+     "key": "S1G1-S8",
+     "a": "Houston Havoc",
+     "b": "Chicago Union",
+     "ab": "HOU",
+     "bb": "CHC",
+     "slot": "Group D",
+     "tab": "S1 Groups W1",
+     "bo": 5,
+     "chance": 0.048,
+     "h2h": "HOU and CHC have never played",
+     "h2hGames": "",
+     "when": "Week of Mon, Jan 11"
+    }
+   },
+   "ends": "2026-12-24T11:51:48.062122+00:00",
+   "done": false,
+   "mock": true
+  }
+ },
+ "threads": {
+  "S1G1": {
+   "pre": "S1G1",
+   "channel": "1585593480170963045",
+   "threads": {
+    "S1G1-S1": "1585610954807189686",
+    "S1G1-S2": "1585610957890257099",
+    "S1G1-S3": "1585610960054386688",
+    "S1G1-S4": "1585610962285760614",
+    "S1G1-S5": "1585610964085117052",
+    "S1G1-S6": "1585610966668681219",
+    "S1G1-S7": "1585610969676259439",
+    "S1G1-S8": "1585610971765022821"
+   },
+   "mock": true
+  }
+ }
+}

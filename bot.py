@@ -384,7 +384,13 @@ def main():
             scores.run(cfg, tok, api, NoAccess, GUILD, path)
         except Exception as e:
             print(f"(score reports skipped: {e})")
-        # 11) result graphics for finished series (only once config.json has "results_channel")
+        # 11) Match of the Week poll + match threads when a week starts; the poll is counted (own-team votes left out) when it ends
+        try:
+            import motw
+            motw.run(cfg, tok, api, NoAccess, GUILD, path)
+        except Exception as e:
+            print(f"(match of the week skipped: {e})")
+        # 12) result graphics for finished series (only once config.json has "results_channel")
         try:
             import results
             results.run(cfg, tok, api, NoAccess, GUILD, path)
