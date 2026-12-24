@@ -30,5 +30,5 @@ From then on every 15 minutes it updates, with nobody touching anything:
 ## Staff approval for roster moves
 Player signings, drops and trades posted after `approval_since_message_id` (Dec 21 2026) only count toward the
 10 roster moves once someone whose Discord role name contains "staff" (`approval_role`) reacts with the MLCS logo
-emoji (:MLCSLogo:, `approval_emoji`). Until then the website tags the post
+emoji (:MLCSLogoS1:, or the old :MLCSLogo: for moves approved before the switch; `approval_emoji`). Until then the website tags the post
 "Waiting for MLCS Staff approval" and doesn't count it. The bot re-checks every run, so a late reaction still counts.
