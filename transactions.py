@@ -41,6 +41,18 @@ def clean_name(s):
     return s or "?"
 
 
+
+def et_date(msg_id):
+    """The date a Discord message was posted, in US Eastern time (EDT from the 2nd Sunday of March to the 1st Sunday of November)."""
+    import datetime as dt
+    utc = dt.datetime(1970, 1, 1) + dt.timedelta(milliseconds=(int(msg_id) >> 22) + 1420070400000)
+    def nth_sunday(y, m, n):
+        d = dt.datetime(y, m, 1)
+        return d + dt.timedelta(days=(6 - d.weekday()) % 7 + 7 * (n - 1))
+    y = utc.year
+    dst = nth_sunday(y, 3, 2) + dt.timedelta(hours=7) <= utc < nth_sunday(y, 11, 1) + dt.timedelta(hours=6)   # 2 AM local, in UTC
+    return (utc - dt.timedelta(hours=4 if dst else 5)).strftime("%Y-%m-%d")
+
 def entry(msg_id, time, author, content, mentions, roles=(), names=None):
     """mentions: [{'username', 'display'}] for users mentioned in the post; content already has '@display'."""
     names = names or {}
@@ -95,7 +107,7 @@ def entry(msg_id, time, author, content, mentions, roles=(), names=None):
                 kinds.append("staff")
     if not kinds:
         kinds = ["other"]
-    date = time[:10]
+    date = et_date(msg_id)
     return {"id": msg_id, "date": date, "season": "Season 1" if date >= S1_OPEN else "Season 0", "author": author,
             "teams": teams, "players": players, "kinds": kinds, "text": text}
 

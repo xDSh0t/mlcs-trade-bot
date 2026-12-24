@@ -229,7 +229,7 @@ def apply_trades(msgs, roles, base):
                 warnings.append(f"[{m['time'][:10]} msg {m['id']}] {key[0]} RD{key[1]} was owned by {before}, "
                                 f"not {mv['giver']} - applied anyway")
             owner[key] = mv["receiver"]
-            log.append({"message_id": m["id"], "date": m["time"][:10], "pick": f"{key[0]} RD{key[1]}",
+            log.append({"message_id": m["id"], "date": transactions.et_date(m["id"]), "pick": f"{key[0]} RD{key[1]}",
                         "from": before, "to": mv["receiver"], "text": mv["text"]})
     return owner, log, warnings
 
@@ -255,7 +255,7 @@ def apply_s2(msgs, roles, owner, after="0"):
             key = f"{mv['original']} {mv['round']}"
             if key not in owner or owner[key] == mv["receiver"]:
                 continue
-            log.append({"message_id": m["id"], "date": m["time"][:10], "pick": f"{mv['original']} RD{mv['round']}",
+            log.append({"message_id": m["id"], "date": transactions.et_date(m["id"]), "pick": f"{mv['original']} RD{mv['round']}",
                         "from": owner[key], "to": mv["receiver"], "text": mv["text"]})
             owner[key] = mv["receiver"]
     return owner, log
@@ -350,6 +350,8 @@ def main():
         new = transactions.from_api(RAW, roles, hub)
         check_approvals(new, roles, tok, cfg)
         hist = transactions.merge(old, new)
+        for e in hist:   # dates in US Eastern time (older entries were saved with the UTC date)
+            e["date"] = transactions.et_date(e["id"])
         # a drop because the player left the server is an exception on its own (no roster move used, allowed outside a window)
         for e in hist:
             if not e.get("exception") and "release" in e["kinds"] and re.search(r"\bleft (the )?(server|discord|league)\b", e["text"], re.I):
