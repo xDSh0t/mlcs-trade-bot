@@ -121,8 +121,23 @@
     }
    },
    "ends": "2026-12-24T11:51:48.062122+00:00",
-   "done": false,
-   "mock": true
+   "done": true,
+   "mock": true,
+   "key": "S1G1-S6",
+   "a": "Los Angeles Devils",
+   "b": "New Orleans Krewe",
+   "votes": {
+    "S1G1-S1": 0,
+    "S1G1-S2": 0,
+    "S1G1-S3": 0,
+    "S1G1-S4": 0,
+    "S1G1-S5": 0,
+    "S1G1-S6": 0,
+    "S1G1-S7": 0,
+    "S1G1-S8": 0
+   },
+   "ignored": 0,
+   "total": 0
   }
  },
  "threads": {
