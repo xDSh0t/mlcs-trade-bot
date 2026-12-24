@@ -372,6 +372,12 @@ def main():
             community.run(cfg, tok, api, NoAccess, GUILD, path)
         except ImportError as e:
             print(f"(community channels skipped: {e})")
+        # 9) announcements + game day posts (the website's Announcements page and stream schedule)
+        try:
+            import announcements
+            announcements.run(cfg, tok, api, NoAccess, GUILD, path)
+        except Exception as e:   # never let this stop the transactions update
+            print(f"(announcements skipped: {e})")
     # once-a-day heartbeat so GitHub keeps the schedule switched on even when nobody trades
     write_if_changed("out/last_checked.txt", time.strftime("%Y-%m-%d", time.gmtime()) + "\n")
 

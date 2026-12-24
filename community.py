@@ -14,7 +14,7 @@ import urllib.parse
 import urllib.request
 import zlib
 
-KINDS = {"pickems_s1": ("pe", "s1"), "pickems_s2": ("pe", "s2"), "pickems_finals": ("pe", "finals"), "power_rankings": ("pr", None)}
+KINDS = {"pickems_s1": ("pe", "s1"), "pickems_s2": ("pe", "s2"), "pickems_finals": ("pe", "finals"), "power_rankings": ("pr", None), "fantasy": ("fa", None)}
 OK, BAD = "✅", "❌"
 
 

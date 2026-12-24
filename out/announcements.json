@@ -1,0 +1,2167 @@
+{
+ "guild": "1486451046053183621",
+ "channels": {
+  "announcements": "1498758599084609607",
+  "gameday": "1534590694482641118",
+  "schedule": "1523906513763307663",
+  "vods": "1524307499325325334"
+ },
+ "users": {
+  "1006013749716590652": "xDSh0t",
+  "530098941451173921": "hydrosin",
+  "913970410754818050": "Killua✞",
+  "553624695270932484": "JDS",
+  "1221799776253644872": "lemon",
+  "664979535925870601": "𝐿𝒾𝓁𝒟𝒶𝑒",
+  "1253522987529932881": "Vxdqa",
+  "755684921087099002": "pyrrhic.",
+  "1019751537414766592": "Tankohh",
+  "731592722984730674": "Coal Dwllr (Shadow)",
+  "817552084076724244": "Mystiyz",
+  "1061049690747056258": "OKC | Az3 Christmas Tree",
+  "676133591087841295": "Aspect",
+  "1042636885924778064": "bus",
+  "348631542626779137": "StumblingEnd",
+  "386927952904060950": "PrepaidClaw",
+  "804834501578326047": "Yuki",
+  "201119886057930753": "Aidan xo",
+  "247152671713263617": "Honjo Kaede",
+  "1421592864768393259": "Meri Xmas",
+  "672370003290488889": "𝒞𝓇𝓊𝒹ℴ𝓁𝓅𝒽 ♡",
+  "961724228669939752": "Oceyn",
+  "883044725312065598": "jkn",
+  "312078884390830081": "WaTesla",
+  "697610845836017674": "Chaos.",
+  "326846829507641354": "Shawarma",
+  "850164807168426014": "Visque.",
+  "1048527100690321448": "Christmas Spiritz"
+ },
+ "roles": {
+  "1584326210886967416": "Crest Carriers",
+  "1498034913243566140": "Free Agent S1",
+  "1498035554434941008": "Franchise Owner",
+  "1498353872740290683": "Las Vegas Lights",
+  "1551373830147014706": "S1 Lookout",
+  "1498353862212583606": "Vancouver Ravens",
+  "1498353877823525124": "New Orleans Krewe",
+  "1486451940148641822": "MLCS Founders",
+  "1498352920587014344": "New York Knights",
+  "1498352095408160778": "Jacksonville Kings",
+  "1498353875432898772": "Toronto Tempest",
+  "1498350305052594332": "Philadelphia Phantoms",
+  "1498353859570045058": "Sedona Sentinels",
+  "1498353101021778030": "Los Angeles Devils",
+  "1498353734000836850": "Chicago Union",
+  "1498350063234318508": "San Diego Sol",
+  "1498353867245617192": "Oklahoma City Bison",
+  "1498353870080839760": "Cleveland Steel",
+  "1498353832453738649": "Houston Havoc",
+  "1498353864880029696": "Cincinnati Aces",
+  "1498351814809092116": "Destin Hurricanes"
+ },
+ "chans": {
+  "1498202105326866552": "mlcs-official-rulebook",
+  "1503438621745746160": "select-your-roles",
+  "1498202867159269437": "community-game-night",
+  "1585448361954381854": "split1-submissions",
+  "1585453324709269524": "power-rankings-submissions",
+  "1498205007223455814": "s1-sheet-hub",
+  "1578603726015307896": "s1-website",
+  "1498209008249602108": "ticket-center",
+  "1498034687288017088": "registration",
+  "1499805376483430583": "apply-to-own",
+  "1570955598814773328": "tournament-signup",
+  "1570989574258430033": "tournament-help"
+ },
+ "posts": [
+  {
+   "id": "1585500048311984299",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-12-24T03:31:08.684000+00:00",
+   "edited": "2026-12-24T03:37:31.560000+00:00",
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "*More to come regarding mid-season signups tomorrow*",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1585499662067175525",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-12-24T03:29:36.596000+00:00",
+   "edited": null,
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "# Double Ping Night\n\n📖 The rulebook has been updated\nPlease read it, even if you've read it before. Everyone is expected to know the rules.\n👉 <#1498202105326866552> · https://docs.google.com/document/d/1a2cOX9htVo156ePB6kceP6pwdeFdTK1_iX26_lLmJdc/edit?usp=sharing\n\n🦓 Officials wanted for Season 1\nOfficials spectate matches, make sure the rulebook is followed, and handle issues like rule breaks. If you know the rulebook and can spectate regularly, handle map rotation & lobby creation, apply here:\n👉 https://forms.gle/LgVrFfucSKpzr2Wn7\n\n🎭 Grab your roles + Game Night\nPick up your roles in <#1503438621745746160> so you get the pings you care about (and check them again if you grabbed them before).\n🎮 New: Game Night role! Get pinged every week when the Game Night poll goes up. Vote for the game, and we'll announce the winner in <#1498202867159269437>.\n\n🎯 Community Pick'Ems & Power Rankings are LIVE\nCompete against the whole community on the MLCS website: https://mlcs-website.pages.dev/\nPick'Ems: type the score of every series, press Share as image and post it in <#1585448361954381854>, ⁠split 2 submissions and finals submissions will open as the season progresses. The bot puts you on the Leaderboard with your Discord name and picture.\nRight winner = 1 pt · exact score = 3 pts · Split 1 locks Sun, Jan 10 @ 11:59 PM EST\n\n🏅 The top Pick'Ems scorer for Split 1, Split 2 and the Finals each gets a custom role!\n\nPower Rankings: Make your own → rank the 16 teams → Share as image → post in <#1585453324709269524> for the weekly Community rankings.\n⚠️ Use the Share as image button: normal screenshots can't be read by the bot. Full instructions are in the Community Pick'Ems category.\n\n🌐 New website link\nThe website has moved to https://mlcs-website.pages.dev/\n\n@everyone <@&1584326210886967416>",
+   "images": [],
+   "embeds": [
+    {
+     "type": "link",
+     "title": "MLCS S1 Rulebook",
+     "url": "https://docs.google.com/document/d/1a2cOX9htVo156ePB6kceP6pwdeFdTK1_iX26_lLmJdc/edit?usp=sharing",
+     "desc": "MLCS OFFICIAL S1 RULEBOOK    Carry The Crest Casters: Please read section 7 carefully, as it contains valuable information and rules about casting that WILL be enforced   Rulebook Exploitation: Just because every rule has not yet been listed, it does not mean you can get away with intentionally ...",
+     "provider": "Google Docs",
+     "image": "https://lh7-us.googleusercontent.com/docs/AHkbwyLy3mquxkXjqD5y0dSjAoSwm_6JB38FgW5c6Adfx5Yg40onQeMKI2tg7lIm7kVMGw97v4gC1VigsN5heYe1iDRkv6No4vxD-fdTO6UGN7o57IoWSnpK=w1200-h630-p"
+    },
+    {
+     "type": "link",
+     "title": "MLCS Mod Application Sheet S1",
+     "url": "https://forms.gle/LgVrFfucSKpzr2Wn7",
+     "desc": "An Application for the Mod Position for MLCS S1",
+     "provider": "Google Docs",
+     "image": "https://lh3.googleusercontent.com/6ko_j_XdUt963UnMR0SqLEis5GUyelCcanxIIYcqAB9RetYokcsxpsLVqRaXrLLN2MNMLeXXqqRRNO4=w1200-h630-p"
+    }
+   ]
+  },
+  {
+   "id": "1585491509224935548",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-12-24T02:57:12.807000+00:00",
+   "edited": "2026-12-24T03:01:00.572000+00:00",
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "# 📢 MLCS Announcement\n\n## 🤝 New partnership: KRLS\nWe're excited to announce that MLCS is now partnered with **KRLS**!\n\n# 🏆 KRLS – Kyohaku Rocket League Series\n**KRLS (Kyohaku Rocket League Series)** is a competitive Rocket League league dedicated to creating an organized and engaging environment where teams and players of all skill levels can compete, improve, and make a name for themselves within the Rocket League community.\n\n🎮 **What KRLS Offers**\n- 🥇 **Multiple Divisions:** Competitive divisions designed to accommodate teams of different skill levels, ensuring balanced and exciting competition.\n- 📅 **League Seasons:** Structured seasons featuring regular matchups, standings, and opportunities for teams to prove themselves.\n- 🏆 **Playoffs & Championships:** Competitive playoff brackets where teams battle for division titles, championship recognition, and prize pools.\n- 🤝 **Community & Partnerships:** Opportunities to connect with players, teams, esports organizations, and partners while building relationships and growing together.\n\nKRLS is about more than just hosting Rocket League matches. It's about building a competitive \necosystem where teams can establish their identities, players can develop their skills, can gain exposure, and communities can come together through competition.\n\n\n🚀 **Kyohaku Rocket League Series — A competitive home for Rocket League teams looking to compete, grow, and make their mark.**\n\n@everyone <@&1584326210886967416> \nhttps://discord.gg/CVXyzmw5",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1584800305093156948",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-12-22T05:10:36.900000+00:00",
+   "edited": null,
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "*All roles for draft and awards have been pushed out*",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1584785388319412255",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-12-22T04:11:20.464000+00:00",
+   "edited": "2026-12-23T04:50:15.897000+00:00",
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "# BIG S1 NEWS 🚨 \n\nSeason 1 will start on Monday January 11th, giving the 4th-10th an official week of preseason matchups/showmatches (not required). Split 1 groups are finalized (**CHECK GRAPHIC BELOW**) and schedules are also out and can be found in either <#1498205007223455814>, or on the website in <#1578603726015307896>. \n\n*Season starts on January 11th to allow the next 2 or so weeks for holiday exclusions. We understand that most will be busy during these times therefore we have decided that the season will start in the beginning of 2027.*\n\nWe have a new thing regarding rosters this season, Transfer Windows! **EACH TEAM WILL HAVE 10 ROSTER MOVES PER TRANSFER WINDOW AND EACH PLAYER ADDED/REMOVED COUNTS AS A ROSTER MOVE!!!**\n\n*EX - Cleveland Steel ends split 1 with 3 moves left. Cleveland Steel would still start the split 2 transfer window with the full 10 moves. Each add and/or drop counts as 1 move. Adding and dropping a player in 1 message is 2 moves. Picks don’t count as a move.*\n\n<@1006013749716590652> has worked very very hard to generate us a user-friendly Season 1 Stats website! This can be found in <#1578603726015307896>. Be sure to check this out, it has all the information you could ever need regarding season 1.\n\n**WEBSITE** -> https://chipper-panda-5aad3a.netlify.app/\n\nWe also need at least 2 (could be more) more members to be on the power rankings team, fill this form out and we will decide the special two who get on the PR team! https://docs.google.com/forms/d/e/1FAIpQLSdlb9XP0PaZl9JYW31ViaaVxNnmrO3Y5A1qY1FvkPnCN6OE_A/viewform#\n\n(More to come  🙂‍↔️) \n@everyone <@&1584326210886967416>",
+   "images": [
+    {
+     "id": "1584785387396796569",
+     "url": "https://cdn.discordapp.com/attachments/1498758599084609607/1584785387396796569/image.png?ex=6b2dece8&is=6b2c9b68&hm=8f4922c25668621e264ed07e31c0db1c6812a22900933a7f632f39243efbbf89&",
+     "w": 1920,
+     "h": 1080
+    }
+   ],
+   "embeds": [
+    {
+     "type": "link",
+     "title": "MLCS Power Rankings Application S1",
+     "url": "https://docs.google.com/forms/d/e/1FAIpQLSdlb9XP0PaZl9JYW31ViaaVxNnmrO3Y5A1qY1FvkPnCN6OE_A/viewform",
+     "desc": "An application to join the MLCS Power Rankings team for Season 1. Power rankers rank all 16 teams every week, from the pre-season through the Finals.",
+     "provider": "Google Docs",
+     "image": "https://lh3.googleusercontent.com/oZ3F6NO94uqrX5KQ-OYODioBXBN6J5SdEQ9RB9bStwFJwBecb8mwWDP0dAhrYB1f8naYNfZMpxEWeDs=w1200-h630-p"
+    }
+   ]
+  },
+  {
+   "id": "1584423770360123573",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-12-21T04:14:24.024000+00:00",
+   "edited": null,
+   "author": "OKC | Az3 Christmas Tree",
+   "avatar": "https://cdn.discordapp.com/avatars/1061049690747056258/c8c975f23285ba08a3871e6f8d9c7a13.png?size=64",
+   "content": "Spreadsheet will be updated in the coming hours",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1584400639285534730",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-12-21T02:42:29.146000+00:00",
+   "edited": null,
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "",
+   "images": [
+    {
+     "id": "1584400638488608778",
+     "url": "https://cdn.discordapp.com/attachments/1498758599084609607/1584400638488608778/MLCS_Modern.png?ex=6b2dd814&is=6b2c8694&hm=9853d16962b24d32cc776f7f6699bc7db4c46723a6043ed7f0f3cf5ca9bac421&",
+     "w": 2000,
+     "h": 2000
+    },
+    {
+     "id": "1584400638912237578",
+     "url": "https://cdn.discordapp.com/attachments/1498758599084609607/1584400638912237578/Chicago_Union.png?ex=6b2dd815&is=6b2c8695&hm=6e66fb83461d28d8e2b807802d0d23367cd23dee5a982c741f5662823ab6940a&",
+     "w": 2050,
+     "h": 480
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "id": "1584400543856595165",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-12-21T02:42:06.394000+00:00",
+   "edited": null,
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "# S0 AWARDS ARE HERE 🏅 \n\nThe long awaited S0 awards are here! *Roles will be out by tomorrow.*\n\nS0 MVP: <@553624695270932484> \n\nS0 Visionary: <@913970410754818050> \n\nS0 Brick Wall: <@530098941451173921> \n\nS0 Golden Striker: <@553624695270932484> \n\nS0 Unsung Hero: <@755684921087099002> \n\nS0 Caster of the Season: <@664979535925870601> \n\nAlong with these awards, we are proud to announce our new graphic designer, <@1253522987529932881>. He will assist <@1221799776253644872> in making designs for us over here at MLCS, focusing on modernizing and making out brand a lot more flexible as a whole. His works will start to show up all across the league, and I will link some below for you all to see!\n\nGroups will roll out tomorrow as well as the roles for all of you award winners. \n\n**BE SURE TO CHECK OUT THE RULEBOOK IN** <#1498202105326866552>. This has crucial information regarding the whole season as well as roster moves and formatting, the sheets and rulebook will be you all's best friend throughout the season! Best of luck to you all and thank you for an amazing draft night!!\n\n@everyone <@&1584326210886967416>",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1584378959171166211",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-12-21T01:16:20.204000+00:00",
+   "edited": null,
+   "author": "Aspect",
+   "avatar": "https://cdn.discordapp.com/avatars/676133591087841295/19e845a5d926f05514c81f0c60f2c4d6.png?size=64",
+   "content": "Everybody should have updated nicknames and roles!\n\nIf you spot any issues, please make a ticket in <#1498209008249602108> to let us know!",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1584378138857709610",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-12-21T01:13:04.626000+00:00",
+   "edited": null,
+   "author": "Coal Dwllr (Shadow)",
+   "avatar": "https://cdn.discordapp.com/avatars/731592722984730674/0202e3b08edc2192bad25c332708c415.png?size=64",
+   "content": "We will have some more news coming out later tonight and over the next few days so please keep an eye out",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1584378029960994867",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-12-21T01:12:38.663000+00:00",
+   "edited": null,
+   "author": "Coal Dwllr (Shadow)",
+   "avatar": "https://cdn.discordapp.com/avatars/731592722984730674/0202e3b08edc2192bad25c332708c415.png?size=64",
+   "content": "# SEASON 1 DRAFT HAS BEEN COMPLETED!!\n\nCongratulations to all members who were drafted. To those who weren't, rosters will change, so keep an eye out for tryouts and free agent pings. \n\nLadies and gentlemen, it is time to carry your crest and prove why you should be the name called out from the top of the mountain in MLCS. Returning players looking to relive past glory, new comers trying to prove why they are the new era, and many players whose passion burns hotter than any furnace. There is a lot of talk, good, bad, and everything in between, but ultimately everything is settled on the pitch. \n\n<@&1584326210886967416> is so we can ping @everyone without it pinging people (at everyone is broken), It is named after our new motto Carry The Crest. \n\nWe are finalizing groups but the season will start January 4th. The first 2 weeks will be pre-season. You will have 2 weeks to play your 2 matches from January 4th to January 17th. We will release the matchups soon. \n\nRoles are also all done. We are updating the sheets and seeding teams for the season based on a system. \n\nIf you have any questions, comments, concerns please submit a ticket in <#1498209008249602108>. \n\nShoutout to the staff members behind the scenes and the franchise owners who did the draft work!",
+   "images": [
+    {
+     "id": "1584378029545754725",
+     "url": "https://cdn.discordapp.com/attachments/1498758599084609607/1584378029545754725/image.png?ex=6b2dc306&is=6b2c7186&hm=f1ff04821a919e37a7a48a8ddc0404e4dc2a37f0abba26933e7a6e9ee9fe3c7b&",
+     "w": 1200,
+     "h": 611
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "id": "1584357737708388373",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-12-20T23:52:00.613000+00:00",
+   "edited": null,
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "# 4675 SAL CAP",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1584357573149196409",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-12-20T23:51:21.379000+00:00",
+   "edited": null,
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "# 🚨 ITS TIMEEEE 🚨 \n\n@everyone <@&1584326210886967416> \n\nDraft night is officially upon us. We wish the best of luck to you all, with that being said, <@731592722984730674> and <@1019751537414766592> are you're casters for tonight's draft over on the main stream. We have **MUCH MUCH more** to announce post draft including the long awaited s0 awards. Best of luck, happy drafting! (I'll explain the <@&1584326210886967416> role post draft!)\n\nhttps://www.twitch.tv/mlcsofficial",
+   "images": [],
+   "embeds": [
+    {
+     "type": "link",
+     "title": "MLCSOfficial - Twitch",
+     "url": "https://www.twitch.tv/mlcsofficial",
+     "desc": "Why join?🏆 Competitive draft with mixed-rank teams🎓 Great way to improve through teamwork and higher-level playWho they want:🎮 Players who are passionate and want to compete🤝 Team-oriented people📅 Reliable players who can show up for scrims, events, and seasons — MLCSOfficial streams live on Twitch! Check out their videos, sign ...",
+     "provider": "Twitch",
+     "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/577614df-2d20-4753-8d5c-82b913eec163-profile_image-300x300.png"
+    }
+   ]
+  },
+  {
+   "id": "1584319481696755864",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-12-20T21:19:59.669000+00:00",
+   "edited": null,
+   "author": "Honjo Kaede",
+   "avatar": "https://cdn.discordapp.com/avatars/247152671713263617/a_b7f44ff3df6e988386b808380ed2a45b.png?size=64",
+   "content": "@everyone  The rulebook as been updated for S1. Not to many changes have occurred so most rules should be the same! Go take a look if you are curious on it. https://discord.com/channels/1486451046053183621/1498202105326866552",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1584228048386138152",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-12-20T15:16:40.269000+00:00",
+   "edited": null,
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "# ITS DRAFT DAY 🚨\n\nGooooooooood Morning MLCS! The day has finally come, S1 begins tonight! The draft will be held tonight at 7pm EST. The new salary cap is 4675, and all player ratings will be **FINAL** on the sheet at the time of draft (unless looked at during the season as an extreme case). \n\nIf you have any further questions before the draft, open a ticket in <#1498209008249602108> \n\nGood luck to all <@&1498034913243566140> and we will see you tonight! \n\n@everyone \nhttps://www.twitch.tv/mlcsofficial",
+   "images": [],
+   "embeds": [
+    {
+     "type": "link",
+     "title": "MLCSOfficial - Twitch",
+     "url": "https://www.twitch.tv/mlcsofficial",
+     "desc": "Why join?🏆 Competitive draft with mixed-rank teams🎓 Great way to improve through teamwork and higher-level playWho they want:🎮 Players who are passionate and want to compete🤝 Team-oriented people📅 Reliable players who can show up for scrims, events, and seasons — MLCSOfficial streams live on Twitch! Check out their videos, sign ...",
+     "provider": "Twitch",
+     "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/577614df-2d20-4753-8d5c-82b913eec163-profile_image-300x300.png"
+    }
+   ]
+  },
+  {
+   "id": "1583738272146784317",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-12-19T06:50:28.514000+00:00",
+   "edited": null,
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "https://www.twitch.tv/mlcsofficial \n\n*New Twitch Link*",
+   "images": [],
+   "embeds": [
+    {
+     "type": "link",
+     "title": "MLCSOfficial - Twitch",
+     "url": "https://www.twitch.tv/mlcsofficial",
+     "desc": "Why join?🏆 Competitive draft with mixed-rank teams🎓 Great way to improve through teamwork and higher-level playWho they want:🎮 Players who are passionate and want to compete🤝 Team-oriented people📅 Reliable players who can show up for scrims, events, and seasons — MLCSOfficial streams live on Twitch! Check out their videos, sign ...",
+     "provider": "Twitch",
+     "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/577614df-2d20-4753-8d5c-82b913eec163-profile_image-300x300.png"
+    }
+   ]
+  },
+  {
+   "id": "1583383623195824239",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-12-18T07:21:13.615000+00:00",
+   "edited": "2026-12-18T07:31:39.869000+00:00",
+   "author": "OKC | Az3 Christmas Tree",
+   "avatar": "https://cdn.discordapp.com/avatars/1061049690747056258/c8c975f23285ba08a3871e6f8d9c7a13.png?size=64",
+   "content": "# Spreadsheet Updates!\n1. Season 1 draft tab ready to go!\n2. Season 2 draft picks is now updated on the rosters sheet as of tonight\n3. Salary is now automated on the rosters tab/sheet\n4. All free agents marked on salary sheet released by shadow dweller, are all on the hub, filtered by salary, with a list of FOs and Tagged players. Players tagged are filtered out of the FA list automatically \n5. Rebranded teams (Cincy, Cleveland, Chicago, San Diego, etc) are all updated with logos and banners\n6. A bit of information updated on the info tab on the hub (last sheet)\n7. Draft information also added to Season Format tab on hub",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1583227787089809589",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-12-17T21:01:59.392000+00:00",
+   "edited": null,
+   "author": "Mystiyz",
+   "avatar": "https://cdn.discordapp.com/avatars/817552084076724244/d957b4e46f03f0c3c52052298bcd3f60.png?size=64",
+   "content": "https://www.twitch.tv/ml_carsoccer",
+   "images": [],
+   "embeds": [
+    {
+     "type": "link",
+     "title": "ML_CarSoccer - Twitch",
+     "url": "https://www.twitch.tv/ml_carsoccer",
+     "desc": "Why join?🏆 Competitive draft with mixed-rank teams🎓 Great way to improve through teamwork and higher-level playWho they want:🎮 Players who are passionate and want to compete🤝 Team-oriented people📅 Reliable players who can show up for scrims, events, and seasons — ML_CarSoccer streams live on Twitch! Check out their videos, sign ...",
+     "provider": "Twitch",
+     "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/577614df-2d20-4753-8d5c-82b913eec163-profile_image-300x300.png"
+    }
+   ]
+  },
+  {
+   "id": "1583227733511766027",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-12-17T21:01:46.618000+00:00",
+   "edited": null,
+   "author": "Mystiyz",
+   "avatar": "https://cdn.discordapp.com/avatars/817552084076724244/d957b4e46f03f0c3c52052298bcd3f60.png?size=64",
+   "content": "Hello @everyone, we are excited to finally announce that the official date and time for the MLCS Draft have been finalized! The draft will take place this Sunday, December 20th, at 7:00 PM EST, and will be streamed live on the MLCS Twitch channel by <@1019751537414766592>  and <@731592722984730674>!",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1581594235021295758",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-12-13T08:50:50.229000+00:00",
+   "edited": null,
+   "author": "Coal Dwllr (Shadow)",
+   "avatar": "https://cdn.discordapp.com/avatars/731592722984730674/0202e3b08edc2192bad25c332708c415.png?size=64",
+   "content": "Salary cap will be decided in the morning amongst staff and with the help of franchise owners",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1581591549987262569",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-12-13T08:40:10.067000+00:00",
+   "edited": null,
+   "author": "Honjo Kaede",
+   "avatar": "https://cdn.discordapp.com/avatars/247152671713263617/a_b7f44ff3df6e988386b808380ed2a45b.png?size=64",
+   "content": "To follow up on this! Remember that applications for Officials are still live! If you want to be one please go to https://discordapp.com/channels/1486451046053183621/1507838838926610667 @everyone",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1581590839312781412",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-12-13T08:37:20.629000+00:00",
+   "edited": null,
+   "author": "Coal Dwllr (Shadow)",
+   "avatar": "https://cdn.discordapp.com/avatars/731592722984730674/0202e3b08edc2192bad25c332708c415.png?size=64",
+   "content": "# Updated Ratings and Announcements\n\nRatings, come get your ratings!\nhttps://docs.google.com/spreadsheets/d/1vYCIsJgyYlTKLPr4emeq48hxB8ZbIJubY92ODpODCTY/edit?gid=1561537669#gid=1561537669\n\nIf you are marked in red please submit your tracker with <#1498209008249602108>, you have till the the 14th at 11:59pm EST to be eligible for draft.\n\n**Signups have reopened until Sunday the 13th at 11:59pm EST** fill out your application in <#1498034687288017088>.\n\nIf you need the <@&1498034913243566140> role or need it taken away please submit a ticket in <#1498209008249602108>.\n\nIf a player has left the league and needs to be taken off the list please submit a ticket in <#1498209008249602108>.\n\nIf you have a dispute on your rating or someone else's please submit a ticket in <#1498209008249602108>.\n\n\n**Draft will likely be Sunday the 20th. <@&1498035554434941008> are currently voting on the date then will vote on the time!**\n \n@everyone",
+   "images": [],
+   "embeds": [
+    {
+     "type": "link",
+     "title": "MLCS Ratings",
+     "url": "https://docs.google.com/spreadsheets/d/1vYCIsJgyYlTKLPr4emeq48hxB8ZbIJubY92ODpODCTY/edit?gid=1561537669",
+     "provider": "Google Docs",
+     "image": "https://lh7-us.googleusercontent.com/docs/AHkbwyIIDGDjJAIRNc5ugHTbJhasIt-aUwEo0ZkNhT3rbkqhhw3gLMUj6lPKjAEHPTEBR64lifu4VNtqhg0CcTtOnwYejlHfPTA0SkbX3q1Cu4kIzJuUhHUy=w1200-h630-p"
+    }
+   ]
+  },
+  {
+   "id": "1581585182392193055",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-12-13T08:14:51.914000+00:00",
+   "edited": "2026-12-13T08:21:44.886000+00:00",
+   "author": "OKC | Az3 Christmas Tree",
+   "avatar": "https://cdn.discordapp.com/avatars/1061049690747056258/c8c975f23285ba08a3871e6f8d9c7a13.png?size=64",
+   "content": "# Draft Picks Update \n\nSeason 1 Draft order SHOULD be up to date on the S1 Hub Sheet\nTab is titled \"Season 1 Draft.\"\n\nIf anything here is wrong, ping me in gen, or dm me. But it should be good to go 🫡 \n\nSeason 2 Draft picks are also up to date on our temporary sheet (will be posted rn in <#1498205007223455814> )\n\nStay tuned, more announcements to come as we near closer to the season! 😍\n\n-# JDS brought it to my attention, the S1 draft order sheet is OUT OF DATE rn, use the hub for now until we have the draft sheet updated as well",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1581404503075459228",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-12-12T20:16:54.608000+00:00",
+   "edited": null,
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "# BTW DRAFT WILL NOT BE TONIGHT",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1580598687145394322",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-12-10T14:54:53.119000+00:00",
+   "edited": null,
+   "author": "Coal Dwllr (Shadow)",
+   "avatar": "https://cdn.discordapp.com/avatars/731592722984730674/0202e3b08edc2192bad25c332708c415.png?size=64",
+   "content": "Also, to those who question why push back again. \n\nWe’d rather give you guys a more complete/better system for the league now. Rather than go into draft with a scuffed season and basically throw away 4-5 months while saying “hey next season will be better” because that isn’t healthy for the league, the staff, or the players who dedicate their time",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1580596624248279163",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-12-10T14:46:41.286000+00:00",
+   "edited": null,
+   "author": "Coal Dwllr (Shadow)",
+   "avatar": "https://cdn.discordapp.com/avatars/731592722984730674/0202e3b08edc2192bad25c332708c415.png?size=64",
+   "content": "Under the new system salaries are expected to go down!",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1580503798042853418",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-12-10T08:37:49.794000+00:00",
+   "edited": null,
+   "author": "Coal Dwllr (Shadow)",
+   "avatar": "https://cdn.discordapp.com/avatars/731592722984730674/0202e3b08edc2192bad25c332708c415.png?size=64",
+   "content": "Also, a big reminder, when you disagree with the league or how it's run, please submit a complaint in <#1498209008249602108>. \n\nI can assure you all we are working on building a league that is fun, competitive, and fair for all players involved. We want to hear your thoughts, we want to hear your feedback, but there are better ways to do it than attacking people. Us staff are happy to explain any and all systems / how things work that you may need to hear as long as it cannot give you a competitive advantage.\n\nWe thank you for your patience and trust in this league, and thank you to those that submitted constructive criticism.",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1580502045604192298",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-12-10T08:30:51.980000+00:00",
+   "edited": null,
+   "author": "Coal Dwllr (Shadow)",
+   "avatar": "https://cdn.discordapp.com/avatars/731592722984730674/0202e3b08edc2192bad25c332708c415.png?size=64",
+   "content": "# **BIG SEASON 1 ANNOUNCEMENT**\n\nAfter long and detailed talks with multiple <@&1498035554434941008> and multiple players, we have as staff and franchise owners have come to an agreement to change the salary system. \n\n-We WILL be releasing the new salary system to <@&1498035554434941008>. \n-We will take 1-3 days to re-rate everyone with the new system. Salary cap will also move.\n-The draft will be moved back by 1-2 weeks (<@&1498035554434941008> will vote on it. Yes it'd be before christmas. Like 20th)\n\nTo be transparent about the old system:\nIt was .75 (4 month high) + .25 (4 month low) \n-# with some exemptions and asteriks in order to account for sandbagging and season reset\nThis system was given from a league member as feedback and unfortunately it did not fully work, as higher end players were punished much more heavily for higher peaks compared to lower ranked players. \n\nThe new system will be more ensured to give high ranks and low ranks more fair ratings. \nWe will ping when the new salaries are out and draft date are set. \n\n**Transparency Time**\n\nWe apologize for the draft push backs. We initially strived for goals that were a bit overambitious. Then some problems of GMs quitting pushed it back a little. \n\nBecause the feedback we heard from around the league from players, franchise owners, and non-players was all negative towards salary cap and how people turned out. We, along with a number of franchise owners, believe this new system is a lot healthier for the league. \n\n**Why have updates and announcements been slower?**\n\nUnfortunately with high school and college finals a lot of the staff have had to step away due to dealing with life. We are working as hard as we can to keep things moving. Once finals is done, we will have more staff back in action (along with some new staff members) and bring more good updates for the leagues. \n\n\nIf you have any thoughts, comments, or concerns, please use <#1498209008249602108> about the league and how it works\n@everyone",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1578838173180498104",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-12-05T18:19:13.881000+00:00",
+   "edited": null,
+   "author": "lemon",
+   "avatar": "https://cdn.discordapp.com/avatars/1221799776253644872/bb6d6cab3e2ccfcee360fec0c87cfe38.png?size=64",
+   "content": "hmmmmm",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1578837817717432431",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-12-05T18:17:49.132000+00:00",
+   "edited": null,
+   "author": "Coal Dwllr (Shadow)",
+   "avatar": "https://cdn.discordapp.com/avatars/731592722984730674/0202e3b08edc2192bad25c332708c415.png?size=64",
+   "content": "**GM Needed**\n\nWe had the GM of <@&1498353872740290683> unexpectedly leave the league. We are looking for a replacement franchise owner ASAP. If you are interested please apply in <#1499805376483430583>.\n\nBeing a GM lets you:\n-Guarantee yourself a roster spot if you want to play\n-Manage a roster and build the team \n\n@everyone",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1578812088095350825",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-12-05T16:35:34.712000+00:00",
+   "edited": null,
+   "author": "agniso",
+   "avatar": "https://cdn.discordapp.com/avatars/530412467701022732/09dd7a3d3546e4c4bb85d652028723d2.png?size=64",
+   "content": "Yeah good comms the ONE night I’m busy",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1578778694477021236",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-12-05T14:22:53.053000+00:00",
+   "edited": null,
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "Hello @everyone, <@817552084076724244> and <@553624695270932484> came up with the idea to have a massive league tryout tonight at 9:00 PM EST with multiple franchise owners in attendance. If you’re looking to showcase your skills and earn a spot on a franchise roster this season, this is the place to be. Pull up, ball out, and claim your spot!\nhttps://discord.gg/attdmt4aH\n\nQuick reminder that **ALL** registration closes tonight at 11:59pm EST. Go to <#1498034687288017088> to register. If you see “Awaiting Information” next to your name on the salary sheet in <#1498205007223455814> open a ticket and we will see what we need from you. \n\nSalaries we plan to have finalized by Monday night. Good luck to everyone who attends this tryout/combine!",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1578243311099973764",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-12-04T02:55:27.709000+00:00",
+   "edited": null,
+   "author": "OKC | Az3 Christmas Tree",
+   "avatar": "https://cdn.discordapp.com/avatars/1061049690747056258/c8c975f23285ba08a3871e6f8d9c7a13.png?size=64",
+   "content": "# Season 2 Draft Picks",
+   "images": [
+    {
+     "id": "1578243310676607129",
+     "url": "https://cdn.discordapp.com/attachments/1498758599084609607/1578243310676607129/image.png?ex=6b2ddb1f&is=6b2c899f&hm=07652b6f3993b2ed9b208bbbaa67454af9a7ad5c297cc52154541d616d631756&",
+     "w": 1123,
+     "h": 548
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "id": "1578238412580978750",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-12-04T02:35:59.811000+00:00",
+   "edited": null,
+   "author": "OKC | Az3 Christmas Tree",
+   "avatar": "https://cdn.discordapp.com/avatars/1061049690747056258/c8c975f23285ba08a3871e6f8d9c7a13.png?size=64",
+   "content": "Updated from bus, groups on the sheet are NOT up to date, they are fillers for now. Official groups will be announced at a later date",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1578237569647378453",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-12-04T02:32:38.840000+00:00",
+   "edited": null,
+   "author": "OKC | Az3 Christmas Tree",
+   "avatar": "https://cdn.discordapp.com/avatars/1061049690747056258/c8c975f23285ba08a3871e6f8d9c7a13.png?size=64",
+   "content": "I will put up an updated picks soon, it will be a temporary fix since creating automation for it will take a bit. give it abt an hour, ill have a temp draft pick update out",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1578237375627272213",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-12-04T02:31:52.582000+00:00",
+   "edited": null,
+   "author": "OKC | Az3 Christmas Tree",
+   "avatar": "https://cdn.discordapp.com/avatars/1061049690747056258/c8c975f23285ba08a3871e6f8d9c7a13.png?size=64",
+   "content": "@everyone",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1578237297600634931",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-12-04T02:31:33.979000+00:00",
+   "edited": null,
+   "author": "OKC | Az3 Christmas Tree",
+   "avatar": "https://cdn.discordapp.com/avatars/1061049690747056258/c8c975f23285ba08a3871e6f8d9c7a13.png?size=64",
+   "content": "# Spreadsheet Progress!\n1. Free Agents Tab, complete\n2. List of FO's, complete\n3. Up to date player list, complete\n4. Tagged players list, in progress\n5. Draft pick automation and updation (if thats a word, blah blah you get it), in progress\n6. High Div/Low Div wording confusion, completed\n7. Banners, im lazy ill do it soon. maybe tmrw",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1578164699177029767",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-12-03T21:43:05.166000+00:00",
+   "edited": null,
+   "author": "OKC | Az3 Christmas Tree",
+   "avatar": "https://cdn.discordapp.com/avatars/1061049690747056258/c8c975f23285ba08a3871e6f8d9c7a13.png?size=64",
+   "content": "Next season picks will be updated by tn. Sheet will undergo major construction tn for updated purposes. Will ping when aspects are completed \n🫡",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1578159074418233405",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-12-03T21:20:44.119000+00:00",
+   "edited": null,
+   "author": "Honjo Kaede",
+   "avatar": "https://cdn.discordapp.com/avatars/247152671713263617/a_b7f44ff3df6e988386b808380ed2a45b.png?size=64",
+   "content": "https://discordapp.com/channels/1486451046053183621/1507838838926610667",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1578159004251595013",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-12-03T21:20:27.390000+00:00",
+   "edited": null,
+   "author": "Honjo Kaede",
+   "avatar": "https://cdn.discordapp.com/avatars/247152671713263617/a_b7f44ff3df6e988386b808380ed2a45b.png?size=64",
+   "content": "Good Afternoon! @everyone \n\n This announcement is to let everyone know that MLCS S1 Officials are now open! If you are interested in this position please go to the Officiate tab!\n\nGood luck to everyone and have a great season.",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1577516237867712585",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-12-02T02:46:19.942000+00:00",
+   "edited": "2026-12-03T01:37:58.435000+00:00",
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "# Good Evening MLCS! <:stonks_up:1514218729158738091> \n\nWe have some exciting news to share to start out December! All of this news is confirmed and **FINALIZED**. \n\nFirst off, the salary cap has officially been raised to a **FINAL** of 4725 (Previously 4650). Rosters will be 5 players per team.\n\nSecond off, the draft will take place on **Saturday, December 12th, at 8pm EST** (Owner vote). This is due to the two new owners of Toronto and Los Angeles. \n\nThe last major thing for today, **ALL SIGNUPS** will close on December 5th at 11:59 EST. This means that by the end of this weekend, all salaries will be **FINAL** for the draft. Players are subject to change mid season under MAJOR circumstances which will be case specific and workforce voted. Salaries are up to date in <#1498205007223455814>, if you see that your name has \"Awaiting Information\" next to it, open a ticket and we will tell you what we need!\n\nAll picks are up to date in <#1498205007223455814>, rulebook will be finalized and put out in a separate announcement in the following week or so. \n\nThank you all for the support and for anyone unregistered, head to <#1498034687288017088> to sign up! Any questions? Feel free to open a ticket in <#1498209008249602108> anytime!\n\n||@everyone||",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1575672474257989813",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-11-27T00:39:52.442000+00:00",
+   "edited": "2026-11-27T01:04:52.549000+00:00",
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "# Happy Thanksgiving to You All! 🦃\n\nI hope you guys have had a wonderful Thanksgiving for those who celebrate. A day of feasting and caring for others is something we can always look forward to! Value these times and go enjoy your family while you can! \n\nAlong with it being a holiday, we have some league announcements as well! We are excited to announce that we will remain at 1 division per franchise this season. We didn’t meet the signup threshold for two divisions so it will remain 1 big division. This will come with some changes, first off, the maximum salary allowed will be moved from 1875 -> 1900. Along with that, the overall team salary cap will be increased from 4550 -> 4650. Also now you cannot have two players above 1750 on the same playing field at a time. Moved from 1715 -> 1750. \n\nMore details to come as we finalize the rulebook in the upcoming weeks, and we hope you all had a wonderful Thanksgiving Day! \n\n@everyone",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1571673009662464024",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-11-15T23:47:25.776000+00:00",
+   "edited": null,
+   "author": "Tankohh",
+   "avatar": "https://cdn.discordapp.com/avatars/1019751537414766592/51175de7e0c7750ad0bdc12a85ff91b3.png?size=64",
+   "content": "@everyone \n\n🔥 **OFFSEASON 2v2 TOURNAMENT IS LIVE! JOIN THE MAIN STREAM TO FIND A WINNER!!!**🔥 \n\n**FIRST MATCH AT 7PM EST**\n\nhttps://www.twitch.tv/ml_carsoccer",
+   "images": [],
+   "embeds": [
+    {
+     "type": "link",
+     "title": "ML_CarSoccer - Live on Twitch",
+     "url": "https://www.twitch.tv/ml_carsoccer",
+     "desc": "MLCS - Season 1 News | Streaming rocket league.",
+     "provider": "Twitch",
+     "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/577614df-2d20-4753-8d5c-82b913eec163-profile_image-300x300.png"
+    }
+   ]
+  },
+  {
+   "id": "1570992107215126682",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-11-14T02:41:45.982000+00:00",
+   "edited": "2026-11-14T02:43:40.264000+00:00",
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "**2v2 Off Season Tournament**\n\nWith the draft quickly approaching it is time for players to take the pitch a bit early and show off their skills. We have a no restrictions 2v2 tournament this weekend on Sunday, 11/15/26, at 7pm EST! Tournament is expected to last 1-2 hours based on signups.\n\nGeneral Rules:\n-Players must be signed up for MLCS S1 (sign up here <#1498034687288017088>)\n-Highest rating allowed is 1900\n-You can sign up with ANYONE!\n-You can only be registered for 1 team\n\nTo sign up for the tournament:\nGo to <#1570955598814773328> and follow this format:\n\nTeam Name\n(Player 1 Name) (salary)\n(Player 2 Name) (salary)\n\nPlease note admins have the right to change your team name. Make it appropriate. \n\nMatch Rules: \n-Round 1 begins at 7pm EST. Teams will have a 15 minute DQ timer to show up for round 1. \n-Players may call in dms or channels in MLCS, please request a vc in <#1570989574258430033> \n-Match channels will be used in the MLCS server, you must post lobby info in there, do not dm to communicate lobby info. (Admins need to monitor things and need lobby info in case an issue arises)\n-After you finish your game, you wait until admins announce the next round has begun to conduct your next series (we will finish the entire round before the next one begins)\n-Round 2 and beyond have a 10 minute DQ timer (players should be ready and paying attention)\n\n\nThere will be a main broadcast, if the main broadcast selects your match to stream, let them make the match. Please do not start until broadcast says ready. \n\nToxicity rules will remain the same as found in the season 0 rulebook.\n\nPlease invite your friends, the only requirement is they need to be signed up for the league and in this discord. The point of this is to provide fun, entertainment, and help grow the player base! Winners will get a tournament specific role, same for finalists. \n\nStay tuned for more tournaments over the upcoming weekends!\n\n||@everyone ||\nLink to invite friends: https://discord.gg/988DakEvpH",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1568455946991050763",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-11-07T02:43:58.265000+00:00",
+   "edited": null,
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "Examples of teams to fit in each salary cap:",
+   "images": [
+    {
+     "id": "1568455946328342538",
+     "url": "https://cdn.discordapp.com/attachments/1498758599084609607/1568455946328342538/image.png?ex=6b2dd86e&is=6b2c86ee&hm=1657b9ac919112b936eadf46935e56996b74c56465a1927e2bdca375b0d4271f&",
+     "w": 483,
+     "h": 288
+    },
+    {
+     "id": "1568455946693382174",
+     "url": "https://cdn.discordapp.com/attachments/1498758599084609607/1568455946693382174/image.png?ex=6b2dd86e&is=6b2c86ee&hm=ef2a6ee29f20b8cb21c41b615fe17257f795b9690c8e25b45612c6e411fe2e43&",
+     "w": 485,
+     "h": 289
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "id": "1568449078252019813",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-11-07T02:16:40.630000+00:00",
+   "edited": "2026-11-07T02:17:27.775000+00:00",
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "# SALS ARE HERE 🚨 \n\nHello and good evening MLCS! I am finally here to release all of the salaries of the people that are signed up! Along with this, the salary cap numbers will be released as well! I do want to point out that these are **NOT FINAL**, but also do not have a high chance of changing.\n\n# Low Div Salary Cap: 4000\n\n# High Div Salary Cap: 5000\n\n# 1 Div Salary Cap: 4550\n\nThe 1 Div Salary Cap is there in case we just do one big pool like we had in season 0.\n\nAlong with this information, the proposed draft date if signups permit is **Saturday December 5th at 8pm EST!** I know this seems like a long time away but this gives teams a chance to run tryouts and let the signup window roll as we get closer to the draft. We do still need *one more owner* so head over to <#1499805376483430583> if you are interested! To register head over to <#1498034687288017088> and fill out the form!\n\nMore to come over the next few weeks, if you have any questions feel free to *open a ticket* and we can discuss there! \n\n||@everyone ||\nhttps://docs.google.com/spreadsheets/d/1Igxmeg-t7XBXxbRj8_9E0t0Qigag82DXh4Pj0BIUT7s/edit?usp=sharing",
+   "images": [],
+   "embeds": [
+    {
+     "type": "link",
+     "title": "MLCS Season 1 Salaries",
+     "url": "https://docs.google.com/spreadsheets/d/1Igxmeg-t7XBXxbRj8_9E0t0Qigag82DXh4Pj0BIUT7s/edit?usp=sharing",
+     "provider": "Google Docs",
+     "image": "https://lh7-us.googleusercontent.com/docs/AHkbwyKcQncqSoJdkPVEunyVLp0qmUbF_tuhIUBq5Pd_c59sIYpeR72hhz1AJzKcWmPQdYXjgSZu4aW_a7DXQ68k9KSnVW_IP59hLb1xKntS4hZy9C_Y76k=w1200-h630-p"
+    }
+   ]
+  },
+  {
+   "id": "1562671016830967910",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-10-22T03:36:43.436000+00:00",
+   "edited": null,
+   "author": "OKC | Az3 Christmas Tree",
+   "avatar": "https://cdn.discordapp.com/avatars/1061049690747056258/c8c975f23285ba08a3871e6f8d9c7a13.png?size=64",
+   "content": "-# not ping worthy",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1562670975139717132",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-10-22T03:36:33.496000+00:00",
+   "edited": null,
+   "author": "OKC | Az3 Christmas Tree",
+   "avatar": "https://cdn.discordapp.com/avatars/1061049690747056258/c8c975f23285ba08a3871e6f8d9c7a13.png?size=64",
+   "content": "spreadsheet will have issues, ive already spotted 3 since release. not sure how its messed up since we tested everything and it was smooth and we havent touched it since, but some stuff is\n\nKnown issues\nStandings\nSplit 2 Groups\nTrade Automation not filling out\n\nWill work on these a bit now, and sunday morning, so bear with us here\n\nIf you spot any issues, reach out asap :D",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1562666620269101187",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-10-22T03:19:15.214000+00:00",
+   "edited": null,
+   "author": "OKC | Az3 Christmas Tree",
+   "avatar": "https://cdn.discordapp.com/avatars/1061049690747056258/c8c975f23285ba08a3871e6f8d9c7a13.png?size=64",
+   "content": ":)",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1562666583921266699",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-10-22T03:19:06.548000+00:00",
+   "edited": "2026-10-22T03:20:12.339000+00:00",
+   "author": "OKC | Az3 Christmas Tree",
+   "avatar": "https://cdn.discordapp.com/avatars/1061049690747056258/c8c975f23285ba08a3871e6f8d9c7a13.png?size=64",
+   "content": "*Draft order and eventual results have been added to the main hub sheet*",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1562555509607759962",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-10-21T19:57:44.368000+00:00",
+   "edited": "2026-10-21T20:00:26.636000+00:00",
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "# S1 Announcement <:peepoHeart:689362282316169217> \n\nSorry for the delay on the announcement! Following the podcast stream that occurred on Sunday, the trading market is now open! This means you can trade your **high div** picks and players! The draft sheet will be linked at the bottom of this announcement that way you can easily find your picks. Following this, the season hub is officially out! This contains all the relevant and big details for season 1, with the main feature being the format! This season we have a season hub, comparatively to last season where we had one big mega sheet. This will contain links to other sheets that way the information is more presentable to you all! *(huge shoutout to <@1061049690747056258>)*\n\nWe still need more signups to get this season going! Remember to head to ⁠registration to sign up for Season 1! The person with the most referrals will receive the <@&1551373830147014706> role! \n\nThank you all for the feedback and support from season 0. It impacted the formation of season 1 in more ways than you all can think of! We hope to continue creating something that you all care for and enjoy here at MLCS.\n\nDraft Sheet: https://docs.google.com/spreadsheets/d/1fnhOyeGG0dyViAeM4tQKZFazhGPQAWYOZu-7b8A6gkE/edit?gid=0#gid=0\n\nSeason Hub: https://docs.google.com/spreadsheets/d/1AFd5d2fF3-lhocMHGi0KzT3dUyV_d077bfhV0XOrNqA/edit?gid=0#gid=0\n\nRegistration Form: https://forms.gle/sdppAUuJsjPoQQxaA\n\n||@everyone ||",
+   "images": [],
+   "embeds": [
+    {
+     "type": "link",
+     "title": "MLCS Season 1 Draft Order",
+     "url": "https://docs.google.com/spreadsheets/d/1fnhOyeGG0dyViAeM4tQKZFazhGPQAWYOZu-7b8A6gkE/edit?gid=0",
+     "provider": "Google Docs",
+     "image": "https://lh7-us.googleusercontent.com/docs/AHkbwyJZSeEZJ5oajYXge6sRdzg84tttzpmkf36XC80NiZwTw9LeNlqM82c7DLf1fGyFY1TyoG-Z1gFc4U5kXfa-Of6LblTTIeAtVqhmFhlONFnHkwMaJr-h=w1200-h630-p"
+    },
+    {
+     "type": "link",
+     "title": "MLCS Season 1 Hub",
+     "url": "https://docs.google.com/spreadsheets/d/1AFd5d2fF3-lhocMHGi0KzT3dUyV_d077bfhV0XOrNqA/edit?gid=0",
+     "provider": "Google Docs",
+     "image": "https://lh7-us.googleusercontent.com/docs/AHkbwyIR5hiYEtUWTUJ-Ev3oMbOwvWLB0BLoyDybfK0AAXKTTufK876u5niVhz9JEa-3gT6sBPur-Moqdi9EneCnjvBeouTE-dJD70FnldPDoskaulGZFRef=w1200-h630-p"
+    },
+    {
+     "type": "link",
+     "title": "Major League Car Soccer S1 Registration",
+     "url": "https://forms.gle/sdppAUuJsjPoQQxaA",
+     "desc": "Registration form to play in MLCS Season 1",
+     "provider": "Google Docs",
+     "image": "https://lh5.googleusercontent.com/I4P2ncuZzCeDOqVQ6aoCTXrqT9E1xjil0Y10Rf0JJaajmhXRtUAjOTh7Z7fYJxsfO8p2AYUvMwRM_2U=w1200-h630-p"
+    }
+   ]
+  },
+  {
+   "id": "1561522351210766377",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-10-18T23:32:20.211000+00:00",
+   "edited": null,
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "# Season 1 Lottery 💸 \n\nHello! That time has come!! Our draft lottery reveal and other Season 1 info will be streamed on the main channel at 8pm EST!! Come join us as we have a mini podcast featuring new information for Season 1! See you there!\n\n||@everyone ||\nhttps://www.twitch.tv/ml_carsoccer",
+   "images": [],
+   "embeds": [
+    {
+     "type": "link",
+     "title": "ML_CarSoccer - Twitch",
+     "url": "https://www.twitch.tv/ml_carsoccer",
+     "desc": "Why join?🏆 Competitive draft with mixed-rank teams🎓 Great way to improve through teamwork and higher-level playWho they want:🎮 Players who are passionate and want to compete🤝 Team-oriented people📅 Reliable players who can show up for scrims, events, and seasons — ML_CarSoccer streams live on Twitch! Check out their videos, sign ...",
+     "provider": "Twitch",
+     "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/577614df-2d20-4753-8d5c-82b913eec163-profile_image-300x300.png"
+    }
+   ]
+  },
+  {
+   "id": "1560836203861778486",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-10-17T02:05:49.935000+00:00",
+   "edited": null,
+   "author": "OKC | Az3 Christmas Tree",
+   "avatar": "https://cdn.discordapp.com/avatars/1061049690747056258/c8c975f23285ba08a3871e6f8d9c7a13.png?size=64",
+   "content": "Bus hates us confirmed",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1560835503006417027",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-10-17T02:03:02.838000+00:00",
+   "edited": null,
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "# Lottery Stream News 🚨\n\nHello! I’m back but with some rather unfortunate news but nothing too bad! We are going to have to postpone the draft lottery reveal and all else that opens at that time by a day. This means that the Lottery will be live-streamed on Sunday (10/18) at 8pm EST!  <@676133591087841295> and I ran into some IRL things that we have to tend to tomorrow, but we will share all of this with you on stream on Sunday! \n\nA quick reminder to sign up in <#1498034687288017088> for those who have not already, we still need more signups to get this season rolling! \n\nSee you on Sunday! @everyone",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1559374742039830629",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-10-13T01:18:30.284000+00:00",
+   "edited": "2026-10-13T01:19:42.526000+00:00",
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "# SEASON 1 NEWS <:MLCSLogo:1500843365321674862> \n\nHello all! First off I just want to apologize for the lack of announcements and updates on how this season is progressing, us founders have been really busy with IRL things and are finally able to start really pushing towards season 1. As being said, I am finally here to let some news out!\n\nI’m more than excited to share that our draft lottery will be revealed this **Saturday, October 17th!** *(Exact time to come)* Along with this, the trade market will officially open up to you all, allowing you to trade draft picks and tagged players. Draft pick trades will be 1 division for 1 division meaning you **CANNOT** trade a low division pick for a high division pick. *(We would like feedback on if you all think this should be changed so feel free to reach out with recommendations)* \n\nMore news to come here in the following days, such as the formats, as we near the date of the draft order reveal. We also have forms that we highly recommend filling out regarding how season 0 went and your team owner evaluations! \n\nAnother **BIG** thing, registration has been open for a few weeks and many of you all have yet to register! Remember to head to <#1498034687288017088> to sign up for Season 1!! The person with the most referrals will receive the <@&1551373830147014706> role! \n\nBig changes are coming in Season 1 and we cannot be more hyped! Hope all of you are ready to go! \n\n**If you have any questions, feel free to open up a ticket and we will be there to answer you!**\n\nhttps://forms.gle/syKZy91WpsEnSJ7P9\n\nhttps://forms.gle/qZJt1ZEwKoDeCgat7\n\n@everyone",
+   "images": [],
+   "embeds": [
+    {
+     "type": "link",
+     "title": "MLCS Franchise Owner Evaluation",
+     "url": "https://forms.gle/syKZy91WpsEnSJ7P9",
+     "provider": "Google Docs",
+     "image": "https://lh4.googleusercontent.com/RL2sWvpuX164vZUoEe0khhTqnVz2dFuOlDwFwa-jKe_HsVL2y5yL02WiBuY2mwoAufF9I08SVmC3has=w1200-h630-p"
+    },
+    {
+     "type": "link",
+     "title": "MLCS Season 0 Feedback",
+     "url": "https://forms.gle/qZJt1ZEwKoDeCgat7",
+     "desc": "Quick little form regarding feedback for season 0",
+     "provider": "Google Docs",
+     "image": "https://lh3.googleusercontent.com/DGDciuFUErbzQMA9c47qVMdh20OCiSq_ufpKW49beShlNIO50RHvAbeCfiscQjjJlcGhXNq7q0wZ1c4=w1200-h630-p"
+    }
+   ]
+  },
+  {
+   "id": "1557406922167165008",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-10-07T14:59:05.466000+00:00",
+   "edited": null,
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "# MLCS <:MLCSLogo:1500843365321674862> x PROJECT V <:ProjectvS4:1510913886927196313> \n\nWe are renewing our partnership with Project V! Go join and see what they're about!!\n\n\n# Project V Information\n\n\n**Welcome to Season 5 of ProV! **\n\n**Introducing:**\n- Draft Based League (20 Teams)\n- FIRST EVER PRIZEPOOL! ($400+)\n- New Format (RLCS X Hybrid)\n- New Rank System\n- And much more!\n\n**See graphics for breakdown.**\n\n**Also Introducing new role to give to new players and current players who bring in at least 1 new person to join the league (referral). Players must put in their registration who referred them to get role. (Flow State)**\n\n**Discord Link to use to join and invite friends:** https://discord.gg/JJpF8wFYZ5\n\n ||@everyone||",
+   "images": [
+    {
+     "id": "1557406919734464622",
+     "url": "https://cdn.discordapp.com/attachments/1498758599084609607/1557406919734464622/image.png?backend=b2&ex=6b2ddbf8&is=6b2c8a78&hm=ede025c97118c21032bf7e3dab0da628bd033ead473af03e5f6d7b9908c7e989&",
+     "w": 1500,
+     "h": 1000
+    },
+    {
+     "id": "1557406921043083384",
+     "url": "https://cdn.discordapp.com/attachments/1498758599084609607/1557406921043083384/image.png?backend=b2&ex=6b2ddbf9&is=6b2c8a79&hm=ba87d136f3a8dbc4076205a219b3e5d673e1285fc957f0d399b2836a0495f22d&",
+     "w": 2000,
+     "h": 1500
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "id": "1553943031533797437",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-09-28T01:34:49.583000+00:00",
+   "edited": null,
+   "author": "Sentra",
+   "avatar": "https://cdn.discordapp.com/avatars/423214444001361933/54d6c3100cc476241b3d6427963c767f.png?size=64",
+   "content": "",
+   "images": [
+    {
+     "id": "1553943031231545484",
+     "url": "https://cdn.discordapp.com/attachments/1498758599084609607/1553943031231545484/MLCSxTORRENT.png?ex=6b2dc839&is=6b2c76b9&hm=c3ece688286cf5c6a5744a3aa468b30c6bc021294a89046f45a403fff4eb7746&",
+     "w": 1280,
+     "h": 720
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "id": "1553942967251898409",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-09-28T01:34:34.257000+00:00",
+   "edited": null,
+   "author": "Sentra",
+   "avatar": "https://cdn.discordapp.com/avatars/423214444001361933/54d6c3100cc476241b3d6427963c767f.png?size=64",
+   "content": "## MLCS <:MLCSLogo:1500843365321674862>  x TORRENT <:TorrentCorp:1361438613820145754> \n\nWe are very happy to announce that Torrent Corp will be partnering with MLCS for the foreseeable future!\n\n# About Torrent\n\nWe are an amateur esports organization based in Florida that compete in many **Bring-Your-Own-Team** leagues such as KRLS, CPL, Rivalry, Full Boost Frontier, etc. \n\nWe have teams ranging from **Champ 1 all the way up to GC3**, with the majority being GC2. Chrono, Omster, TJ and I founded this organization to gives players like ourselves a place to compete and be taken care of. \n\nWe provide coaching, casting, and support all **FOR FREE**. We are an organization founded and ran by players.  \n\nAll we require from our players is dedication and a great mindset. As long players do that, we provide top-tier support in a variety of ways and we can guarantee high-quality teams that will bring you to the playoffs at the bare minimum.\n@everyone\nSupport Torrent by joining their [server](https://discord.gg/jyZm6qvD7Z) today!",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1553431222988832769",
+   "ch": "announcements",
+   "channel": "1498758599084609607",
+   "time": "2026-09-26T15:41:04.917000+00:00",
+   "edited": null,
+   "author": "Aspect",
+   "avatar": "https://cdn.discordapp.com/avatars/676133591087841295/19e845a5d926f05514c81f0c60f2c4d6.png?size=64",
+   "content": "Quick little announcement that isn't related to the whole \"this guy doesn't actually exist\" drama\n-# Which we are investigating to find everyone involved\n\nWe need **4 franchise owners** to fill the spots of S0 owners who did not wish to return for S1. Franchises without owners include: Chicago, Las Vegas, Los Angeles, and Seattle.\nApplications are open in <#1499805376483430583>\n\n\nOn top of the 4 owners, we also need **~120-150 total players** signed up before we can do a draft for S1. We need quite a few more players registered to reach that goal.\nRegistration is open in <#1498034687288017088>\n(yes you have to sign up again if you played in S0)\n\nThe sooner we get these spots filled, the sooner we can start Season 1.\nWe have lots of upcoming plans that will make S1 amazing! So make sure to sign up so you don't miss it!\n\n||@everyone||",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1551367438778769451",
+   "ch": "gameday",
+   "channel": "1534590694482641118",
+   "time": "2026-09-20T23:00:20.418000+00:00",
+   "edited": null,
+   "author": "Aspect",
+   "avatar": "https://cdn.discordapp.com/avatars/676133591087841295/19e845a5d926f05514c81f0c60f2c4d6.png?size=64",
+   "content": "# GRAND FINAL IS LIVE NOWWWWW @everyone",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1551361088673681418",
+   "ch": "gameday",
+   "channel": "1534590694482641118",
+   "time": "2026-09-20T22:35:06.435000+00:00",
+   "edited": "2026-09-20T22:45:35.541000+00:00",
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "# Our Season 0 Grand Final is TONIGHT!!!\n\n<@&1498353862212583606> are taking on <@&1498353877823525124> in our first ever Grand Final! One team will be crowned the Season 0 Champions! \n\n**GAME TIME 7PM EST**\n\nThe casting booth for tonight will include <@1019751537414766592> and <@664979535925870601> as our casters, as well as the <@&1486451940148641822> to talk about the future of our league!\nAll streamed from the main channel https://www.twitch.tv/ml_carsoccer\n\nMore to come later!\n||@everyone||",
+   "images": [],
+   "embeds": [
+    {
+     "type": "link",
+     "title": "ML_CarSoccer - Twitch",
+     "url": "https://www.twitch.tv/ml_carsoccer",
+     "desc": "Why join?🏆 Competitive draft with mixed-rank teams🎓 Great way to improve through teamwork and higher-level playWho they want:🎮 Players who are passionate and want to compete🤝 Team-oriented people📅 Reliable players who can show up for scrims, events, and seasons — ML_CarSoccer streams live on Twitch! Check out their videos, sign ...",
+     "provider": "Twitch",
+     "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/577614df-2d20-4753-8d5c-82b913eec163-profile_image-300x300.png"
+    }
+   ]
+  },
+  {
+   "id": "1551035094972637286",
+   "ch": "gameday",
+   "channel": "1534590694482641118",
+   "time": "2026-09-20T00:59:43.480000+00:00",
+   "edited": "2026-09-20T00:59:58.342000+00:00",
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "# ITS GAME TIME\n\n@everyone",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1551022661616935052",
+   "ch": "gameday",
+   "channel": "1534590694482641118",
+   "time": "2026-09-20T00:10:19.137000+00:00",
+   "edited": null,
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "# Who will face New Orleans in the Grand Finals???\n\n<:SeattleSonicsMLCS:1518064607640551597> <@&1498353862212583606> take on <@&1498352920587014344> <:NewYorkKnightsMLCS:1518062927800832131> @ 9pm EST\n\nCaster: <@348631542626779137> \n\n@everyone \n\nhttps://www.twitch.tv/ml_carsoccer",
+   "images": [],
+   "embeds": [
+    {
+     "type": "link",
+     "title": "ML_CarSoccer - Twitch",
+     "url": "https://www.twitch.tv/ml_carsoccer",
+     "desc": "Why join?🏆 Competitive draft with mixed-rank teams🎓 Great way to improve through teamwork and higher-level playWho they want:🎮 Players who are passionate and want to compete🤝 Team-oriented people📅 Reliable players who can show up for scrims, events, and seasons — ML_CarSoccer streams live on Twitch! Check out their videos, sign ...",
+     "provider": "Twitch",
+     "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/577614df-2d20-4753-8d5c-82b913eec163-profile_image-300x300.png"
+    }
+   ]
+  },
+  {
+   "id": "1550685244598919189",
+   "ch": "gameday",
+   "channel": "1534590694482641118",
+   "time": "2026-09-19T01:49:32.651000+00:00",
+   "edited": null,
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "@everyone stream with a cast is up!",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1550674050001666129",
+   "ch": "gameday",
+   "channel": "1534590694482641118",
+   "time": "2026-09-19T01:05:03.651000+00:00",
+   "edited": "2026-09-19T01:48:52.160000+00:00",
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "# GAME OF THE SEASON SO FAR DECIDES WHO MAKES GRAND FINALS\n\n<:JacksonvilleKingsMLCS:1518063322224791733> <@&1498352095408160778> vs <@&1498353877823525124> <:NewOrleansKreweMLCS:1518064273098543204> @ 9:30pm EST\n\nCaster: <@1042636885924778064> \n\n||@everyone ||\n\nhttps://www.twitch.tv/rlbus",
+   "images": [],
+   "embeds": [
+    {
+     "type": "link",
+     "title": "rlbus - Live on Twitch",
+     "url": "https://www.twitch.tv/rlbus",
+     "desc": "MLCS Season 0 Swiss Round 3 Philadelphia vs Las Vegas | Streaming rocket league.",
+     "provider": "Twitch",
+     "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/2066e7d3-9a44-4110-88e5-77aa6dde4fa4-profile_image-300x300.png"
+    }
+   ]
+  },
+  {
+   "id": "1550310670954926100",
+   "ch": "gameday",
+   "channel": "1534590694482641118",
+   "time": "2026-09-18T01:01:07.335000+00:00",
+   "edited": null,
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "# LAST GAME OF ROUND 1 \n\n<:TorontoTempestMLCS:1518063312498065418> <@&1498353875432898772> face <@&1498353862212583606> <:SeattleSonicsMLCS:1518064607640551597> @ 9:30pm EST\n\nCaster: <@1019751537414766592> \n\n||@everyone ||\nhttps://www.twitch.tv/tankohhh//",
+   "images": [],
+   "embeds": [
+    {
+     "type": "link",
+     "title": "Tankohhh - Twitch",
+     "url": "https://www.twitch.tv/tankohhh//",
+     "desc": "idk bruh alot of things atp. — Tankohhh streams live on Twitch! Check out their videos, sign up to chat, and join their community.",
+     "provider": "Twitch",
+     "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/e5a78f22-cb10-480c-a654-41a2616138bb-profile_image-300x300.png"
+    }
+   ]
+  },
+  {
+   "id": "1548805488932683909",
+   "ch": "gameday",
+   "channel": "1534590694482641118",
+   "time": "2026-09-13T21:20:03.976000+00:00",
+   "edited": null,
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "# PLAYOFFS GAME 3!! 🚨 \n\nWho will keep their win streak alive???\n\n<:JacksonvilleKingsMLCS:1518063322224791733> <@&1498352095408160778> take on <@&1498350305052594332> <:PhiladelphiaPhantomsMLCS:1518063323948650527> @ 6pm EST\n\nOfficial and Caster: <@1019751537414766592> \n\n||@everyone ||\nhttps://www.twitch.tv/tankohhh//",
+   "images": [],
+   "embeds": [
+    {
+     "type": "link",
+     "title": "Tankohhh - Twitch",
+     "url": "https://www.twitch.tv/tankohhh//",
+     "desc": "idk bruh alot of things atp. — Tankohhh streams live on Twitch! Check out their videos, sign up to chat, and join their community.",
+     "provider": "Twitch",
+     "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/e5a78f22-cb10-480c-a654-41a2616138bb-profile_image-300x300.png"
+    }
+   ]
+  },
+  {
+   "id": "1547756500741783582",
+   "ch": "gameday",
+   "channel": "1534590694482641118",
+   "time": "2026-09-10T23:51:45.702000+00:00",
+   "edited": "2026-09-11T00:01:11.157000+00:00",
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "# <:NewYorkKnightsMLCS:1518062927800832131> <:SedonaSentinelsMLCS:1518063539762237561> ANOTHER TEAM MUST GO\n\n<:NewYorkKnightsMLCS:1518062927800832131> <@&1498352920587014344> take on  <@&1498353859570045058> <:SedonaSentinelsMLCS:1518063539762237561> @ 8pm EST\n\nCaster/Streamer: <@804834501578326047> and <@386927952904060950> \nOfficial: <@1042636885924778064> \n\n||@everyone ||\nhttps://www.twitch.tv/uhhhyuuki",
+   "images": [],
+   "embeds": [
+    {
+     "type": "link",
+     "title": "Uhhhyuuki - Twitch",
+     "url": "https://www.twitch.tv/uhhhyuuki",
+     "desc": "Tiktok @uhhhyuuki — Uhhhyuuki streams live on Twitch! Check out their videos, sign up to chat, and join their community.",
+     "provider": "Twitch",
+     "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/5a881df3-c1e7-4140-bf4f-0c69dc0e2545-profile_image-300x300.png"
+    }
+   ]
+  },
+  {
+   "id": "1547412132621189250",
+   "ch": "gameday",
+   "channel": "1534590694482641118",
+   "time": "2026-09-10T01:03:21.944000+00:00",
+   "edited": null,
+   "author": "Tankohh",
+   "avatar": "https://cdn.discordapp.com/avatars/1019751537414766592/51175de7e0c7750ad0bdc12a85ff91b3.png?size=64",
+   "content": "<a:Alert_siren_light_warning_red:1359000431044595753> **ONE TEAM MUST GO**<a:Alert_siren_light_warning_red:1359000431044595753> \n\nWE START OFF WITH A HEATER AT GAME OF THE WEEK!!!\n\n<:LosAngelesPulseMLCS:1518063311088783471> <@&1498353101021778030>  vs. <@&1498353877823525124> <:NewOrleansKreweMLCS:1518064273098543204> \n\nTO THE MAIN STREAM WE GO BOYS... SEE YALL THERE 9:30PM EST\n\nhttps://www.twitch.tv/ml_carsoccer\n\n@everyone",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "ML_CarSoccer - Twitch",
+     "url": "https://www.twitch.tv/ml_carsoccer",
+     "desc": "Why join?🏆 Competitive draft with mixed-rank teams🎓 Great way to improve through teamwork and higher-level playWho they want:🎮 Players who are passionate and want to compete🤝 Team-oriented people📅 Reliable players who can show up for scrims, events, and seasons — ML_CarSoccer streams live on Twitch! Check out their videos, sign ...",
+     "provider": "Twitch",
+     "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/577614df-2d20-4753-8d5c-82b913eec163-profile_image-300x300.png"
+    }
+   ]
+  },
+  {
+   "id": "1545942433756479611",
+   "ch": "gameday",
+   "channel": "1534590694482641118",
+   "time": "2026-09-05T23:43:18.429000+00:00",
+   "edited": "2026-09-05T23:43:39.105000+00:00",
+   "author": "Tankohh",
+   "avatar": "https://cdn.discordapp.com/avatars/1019751537414766592/51175de7e0c7750ad0bdc12a85ff91b3.png?size=64",
+   "content": "<a:9082kirbyparty:1090571752918224957> **ONLY ONE SPOT REMAINS OPEN IN PLAYOFFS**<a:9082kirbyparty:1090571752918224957> \n\nWE ARE DOWN TO OUR FINAL TWO TEAMS LEFT IN THE MLCS SWISS BRACKET!\n\n<:PhiladelphiaPhantomsMLCS:1518063323948650527> <@&1498350305052594332>  vs. <@&1498353734000836850> <:ChicagoFlamesMLCS:1518062833496101076> \n\nWHICH TEAM WILL CONTINUE TO PLAYOFFS AND WHICH TEAM WILL GO BACK TO THE DRAWING BOARD FOR NEXT SEASON?\n\nJOIN UP AT 8PM EST ON THE MAIN STREAM!!!!\n\nhttps://www.twitch.tv/ml_carsoccer\n\n@everyone",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "ML_CarSoccer - Twitch",
+     "url": "https://www.twitch.tv/ml_carsoccer",
+     "desc": "Why join?🏆 Competitive draft with mixed-rank teams🎓 Great way to improve through teamwork and higher-level playWho they want:🎮 Players who are passionate and want to compete🤝 Team-oriented people📅 Reliable players who can show up for scrims, events, and seasons — ML_CarSoccer streams live on Twitch! Check out their videos, sign ...",
+     "provider": "Twitch",
+     "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/577614df-2d20-4753-8d5c-82b913eec163-profile_image-300x300.png"
+    }
+   ]
+  },
+  {
+   "id": "1545584610673434736",
+   "ch": "gameday",
+   "channel": "1534590694482641118",
+   "time": "2026-09-05T00:01:26.758000+00:00",
+   "edited": "2026-09-05T00:57:52.797000+00:00",
+   "author": "𝐿𝒾𝓁𝒟𝒶𝑒",
+   "avatar": "https://cdn.discordapp.com/avatars/664979535925870601/0ab8398f1efa3dbc3d9d3e390eb1bd2c.png?size=64",
+   "content": "🔥 ANOTHER TEAM FALLS TONIGHT🔥 \n\nJOIN ME FOR A HEAVILY ANTICIPATED ELIMINATION GAME AND THE FIRST 2-2 WIN AND IN, LOSE AND OUT GAME OF THE SEASON.\n\n<:SedonaSentinelsMLCS:1518063539762237561> <@&1498353859570045058> vs <@&1498350063234318508> <:SanDiegoDinosaursMLCS:1518063541582692372> \n\nMatch starting at 8pm EST\n\nLETS GET HYPE!!!!\n\n@everyone \nhttps://www.twitch.tv/lildae_rl",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "lildae_rl - Live on Twitch",
+     "url": "https://www.twitch.tv/lildae_rl",
+     "desc": "MLCS Season 0 / Round 5 Swiss (2-2 Elimination) /  Sedona Sentinels Vs. San Diego Dinosaurs | Streaming rocket league.",
+     "provider": "Twitch",
+     "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/6b6eeb2b-54b8-42ab-b0e6-4910ad2d190b-profile_image-300x300.png"
+    }
+   ]
+  },
+  {
+   "id": "1543776444570927114",
+   "ch": "gameday",
+   "channel": "1534590694482641118",
+   "time": "2026-08-31T00:16:26.365000+00:00",
+   "edited": null,
+   "author": "Tankohh",
+   "avatar": "https://cdn.discordapp.com/avatars/1019751537414766592/51175de7e0c7750ad0bdc12a85ff91b3.png?size=64",
+   "content": "🔥 **ONE TEAM IS OUT TONIGHT**🔥 \n\nJOIN ME FOR A MUCH AWAITED ELIMINATION GAME AND THE FINAL 1-2 GAME OF THE SEASON\n\n<:PhiladelphiaPhantomsMLCS:1518063323948650527> <@&1498350305052594332> vs. <@&1498353867245617192> <:OKCBisonMLCS:1518063329279479969> \n\nMatch starting at 8:30pm EST but starting stream now\n\nSEE YALL THERE!!!!!\n\n@everyone \nhttps://www.twitch.tv/tankohhh//",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "Tankohhh - Twitch",
+     "url": "https://www.twitch.tv/tankohhh//",
+     "desc": "idk bruh alot of things atp. — Tankohhh streams live on Twitch! Check out their videos, sign up to chat, and join their community.",
+     "provider": "Twitch",
+     "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/e5a78f22-cb10-480c-a654-41a2616138bb-profile_image-300x300.png"
+    }
+   ]
+  },
+  {
+   "id": "1543431602183348385",
+   "ch": "gameday",
+   "channel": "1534590694482641118",
+   "time": "2026-08-30T01:26:09.533000+00:00",
+   "edited": null,
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "# ELIMINATION GAMEEEE\n\n<:MalibuBreezeMLCS:1518063320534355990> <@&1498353870080839760> vs. <@&1498353875432898772> <:TorontoTempestMLCS:1518063312498065418> @10pm EST \n\nCaster: @tankohhh \n\n@everyone \nhttps://www.twitch.tv/tankohhh//",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "Tankohhh - Twitch",
+     "url": "https://www.twitch.tv/tankohhh//",
+     "desc": "idk bruh alot of things atp. — Tankohhh streams live on Twitch! Check out their videos, sign up to chat, and join their community.",
+     "provider": "Twitch",
+     "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/e5a78f22-cb10-480c-a654-41a2616138bb-profile_image-300x300.png"
+    }
+   ]
+  },
+  {
+   "id": "1543033161695625326",
+   "ch": "gameday",
+   "channel": "1534590694482641118",
+   "time": "2026-08-28T23:02:53.918000+00:00",
+   "edited": null,
+   "author": "Honjo Kaede",
+   "avatar": "https://cdn.discordapp.com/avatars/247152671713263617/a_b7f44ff3df6e988386b808380ed2a45b.png?size=64",
+   "content": "@everyone We got a game going on rn! <@&1498353859570045058> take on <@&1498353832453738649> ! Casted by <@201119886057930753>  https://www.twitch.tv/aidanexo",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "AidanEXO - Live on Twitch",
+     "url": "https://www.twitch.tv/aidanexo",
+     "desc": "MLCS Swiss Stage Round 4 (1-2) | 9. Sedona Sentinels vs 11. Houston Havoc | Streaming rocket league.",
+     "provider": "Twitch",
+     "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/6eb2d5d2-0ac1-49b1-8d02-2fe8cea76b6f-profile_image-300x300.png"
+    }
+   ]
+  },
+  {
+   "id": "1542698961763041342",
+   "ch": "gameday",
+   "channel": "1534590694482641118",
+   "time": "2026-08-28T00:54:54.445000+00:00",
+   "edited": null,
+   "author": "OKC | Az3 Christmas Tree",
+   "avatar": "https://cdn.discordapp.com/avatars/1061049690747056258/c8c975f23285ba08a3871e6f8d9c7a13.png?size=64",
+   "content": "@everyone We got a game tonight! San Diego Dinos vs New Orleans Krewe in the 2-1 Swiss, winner moves on and clinches a spot in playoffs!\n\nWe got LilDae in the casting booth tonight, gonna be a great series, make sure to tune in 😜 \n\n🔗- https://www.twitch.tv/lildae_rl",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "lildae_rl - Live on Twitch",
+     "url": "https://www.twitch.tv/lildae_rl",
+     "desc": "MLCS Season 0 / Round 4 Swiss (2-1 High) / New Orleans Krewe Vs. San Diego Dinosaurs | Streaming rocket league.",
+     "provider": "Twitch",
+     "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/6b6eeb2b-54b8-42ab-b0e6-4910ad2d190b-profile_image-300x300.png"
+    }
+   ]
+  },
+  {
+   "id": "1542332704060739614",
+   "ch": "gameday",
+   "channel": "1534590694482641118",
+   "time": "2026-08-27T00:39:31.804000+00:00",
+   "edited": "2026-08-27T01:07:07.610000+00:00",
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "# GAMEDAYYYY\n\n<:ChicagoFlamesMLCS:1518062833496101076> <@&1498353734000836850> vs <@&1498352920587014344> <:NewYorkKnightsMLCS:1518062927800832131> @9pm EST \n\nOfficial: <@247152671713263617> \nCaster: <@664979535925870601> \n\n@everyone \n\nhttps://www.twitch.tv/lildae_rl",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "lildae_rl - Twitch",
+     "url": "https://www.twitch.tv/lildae_rl",
+     "desc": "I mainly play but also cast Rocket League content. — lildae_rl streams live on Twitch! Check out their videos, sign up to chat, and join their community.",
+     "provider": "Twitch",
+     "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/6b6eeb2b-54b8-42ab-b0e6-4910ad2d190b-profile_image-300x300.png"
+    }
+   ]
+  },
+  {
+   "id": "1541225706506166332",
+   "ch": "gameday",
+   "channel": "1534590694482641118",
+   "time": "2026-08-23T23:20:43.020000+00:00",
+   "edited": "2026-08-24T00:04:27.420000+00:00",
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "# WE HAVE TWO ELIMINATION GAMES TONIGHTTTT\n\n<:LasVegasLightsMLCS:1518063325110599691> <@&1498353872740290683> vs <@&1498350305052594332> <:PhiladelphiaPhantomsMLCS:1518063323948650527> @ 7:30pm EST\n\nOfficial: <@1421592864768393259> \nCaster: <@672370003290488889> and production by <@1042636885924778064>  \n\n<:AtlantaArchangelsMLCS:1518063020901798038> <@&1498353864880029696> vs <@&1498353867245617192> <:OKCBisonMLCS:1518063329279479969> @ 10pm EST\n\nOfficial: <@1019751537414766592> \nCaster: <@664979535925870601> and co caster <@1019751537414766592> \n\n||@everyone ||\nhttps://www.twitch.tv/rlbus\nhttps://www.twitch.tv/lildae_rl",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "rlbus - Live on Twitch",
+     "url": "https://www.twitch.tv/rlbus",
+     "desc": "MLCS Season 0 Swiss Round 3 Philadelphia vs Las Vegas | Streaming rocket league.",
+     "provider": "Twitch",
+     "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/2066e7d3-9a44-4110-88e5-77aa6dde4fa4-profile_image-300x300.png"
+    },
+    {
+     "type": "video",
+     "title": "lildae_rl - Twitch",
+     "url": "https://www.twitch.tv/lildae_rl",
+     "desc": "I mainly play but also cast Rocket League content. — lildae_rl streams live on Twitch! Check out their videos, sign up to chat, and join their community.",
+     "provider": "Twitch",
+     "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/6b6eeb2b-54b8-42ab-b0e6-4910ad2d190b-profile_image-300x300.png"
+    }
+   ]
+  },
+  {
+   "id": "1540494270123741344",
+   "ch": "gameday",
+   "channel": "1534590694482641118",
+   "time": "2026-08-21T22:54:14.997000+00:00",
+   "edited": "2026-08-21T23:12:29.369000+00:00",
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "# THREE GAMES OF SWISS ACTION TONIGHTTT\n\n<:DestinHurricanesMLCS:1518063331020242995> <@&1498351814809092116> vs. <@&1498353832453738649> <:HoustonHavocMLCS:1518063327375261706> @ 7pm EST\n\nOfficial: <@1061049690747056258> \nCaster: <@1042636885924778064> \n\n<:JacksonvilleKingsMLCS:1518063322224791733> <@&1498352095408160778> vs. <@&1498353734000836850> <:ChicagoFlamesMLCS:1518062833496101076> @ 8pm EST\n\nOfficial: <@1061049690747056258> \nCaster: <@1019751537414766592> \n\n<:MalibuBreezeMLCS:1518063320534355990> <@&1498353870080839760> vs. <@&1498352920587014344> <:NewYorkKnightsMLCS:1518062927800832131> @ 9pm EST\n\nOfficial: <@1061049690747056258> \nCaster: <@961724228669939752> \n\n||@everyone ||\nhttps://www.twitch.tv/rlbus\nhttps://www.twitch.tv/ml_carsoccer\nhttps://www.twitch.tv/oceynrl",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "rlbus - Live on Twitch",
+     "url": "https://www.twitch.tv/rlbus",
+     "desc": "MLCS Season 0 Swiss Round 3 Houston vs Destin | Streaming rocket league.",
+     "provider": "Twitch",
+     "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/2066e7d3-9a44-4110-88e5-77aa6dde4fa4-profile_image-300x300.png"
+    },
+    {
+     "type": "video",
+     "title": "ML_CarSoccer - Twitch",
+     "url": "https://www.twitch.tv/ml_carsoccer",
+     "desc": "Why join?🏆 Competitive draft with mixed-rank teams🎓 Great way to improve through teamwork and higher-level playWho they want:🎮 Players who are passionate and want to compete🤝 Team-oriented people📅 Reliable players who can show up for scrims, events, and seasons — ML_CarSoccer streams live on Twitch! Check out their videos, sign ...",
+     "provider": "Twitch",
+     "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/577614df-2d20-4753-8d5c-82b913eec163-profile_image-300x300.png"
+    },
+    {
+     "type": "video",
+     "title": "Oceynrl - Twitch",
+     "url": "https://www.twitch.tv/oceynrl",
+     "desc": "/ᐠ - ˕ -マ. I stream DBD, RL, Minecraft, Roblox, Apex and PVZGW2. — Oceynrl streams live on Twitch! Check out their videos, sign up to chat, and join their community.",
+     "provider": "Twitch",
+     "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/d4b3daa9-bc9f-4b83-b1c7-c8413a4f2696-profile_image-300x300.png"
+    }
+   ]
+  },
+  {
+   "id": "1539800130994315284",
+   "ch": "gameday",
+   "channel": "1534590694482641118",
+   "time": "2026-08-20T00:55:59.332000+00:00",
+   "edited": null,
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "@everyone game number 2 about to start!",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1539783800706302023",
+   "ch": "gameday",
+   "channel": "1534590694482641118",
+   "time": "2026-08-19T23:51:05.888000+00:00",
+   "edited": "2026-08-19T23:53:34.544000+00:00",
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "# WE HAVE TWO GAMES TONIGHTTTT\n\n<:LosAngelesPulseMLCS:1518063311088783471> <@&1498353101021778030> vs <@&1498353859570045058> <:SedonaSentinelsMLCS:1518063539762237561> @ 8pm EST OR 10pm EST\n\nCaster: <@312078884390830081> \n\n<:SanDiegoDinosaursMLCS:1518063541582692372> <@&1498350063234318508> vs <@&1498353875432898772> <:TorontoTempestMLCS:1518063312498065418> @ 9pm EST\n\nOfficial: <@247152671713263617> \nCaster: <@664979535925870601> and <@883044725312065598> co caster\n\n||@everyone ||\nhttps://www.twitch.tv/watesla\nhttps://www.twitch.tv/lildae_rl",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "WaTesla - Twitch",
+     "url": "https://www.twitch.tv/watesla",
+     "desc": "Veteran. Gamer. D3 Car Soccar Player/Caster. SSL Electrician/Fire Alarm Tech. Governor of Erangel and Alderman of Miramar. Vienna player — WaTesla streams live on Twitch! Check out their videos, sign up to chat, and join their community.",
+     "provider": "Twitch",
+     "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/32a8e871-e20a-4aeb-9592-f5c6303cb2ac-profile_image-300x300.png"
+    },
+    {
+     "type": "video",
+     "title": "lildae_rl - Twitch",
+     "url": "https://www.twitch.tv/lildae_rl",
+     "desc": "I mainly play but also cast Rocket League content. — lildae_rl streams live on Twitch! Check out their videos, sign up to chat, and join their community.",
+     "provider": "Twitch",
+     "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/6b6eeb2b-54b8-42ab-b0e6-4910ad2d190b-profile_image-300x300.png"
+    }
+   ]
+  },
+  {
+   "id": "1539423077837053952",
+   "ch": "gameday",
+   "channel": "1534590694482641118",
+   "time": "2026-08-18T23:57:42.854000+00:00",
+   "edited": null,
+   "author": "Tankohh",
+   "avatar": "https://cdn.discordapp.com/avatars/1019751537414766592/51175de7e0c7750ad0bdc12a85ff91b3.png?size=64",
+   "content": "@everyone **WINNER QUALIFIES, LOSER CONTINUES IN SWISS!!!**\n\n<@&1498353862212583606> <:SeattleSonicsMLCS:1518064607640551597> VS <:NewOrleansKreweMLCS:1518064273098543204> <@&1498353877823525124> \n\n8PM EST\n\nSEE YALL THERE\n\nhttps://www.twitch.tv/tankohhh/\\",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "Tankohhh - Live on Twitch",
+     "url": "https://www.twitch.tv/tankohhh//",
+     "desc": "Seattle Sonics vs New Orleans Krewe - MLCS Swiss Stage 3 | Streaming rocket league.",
+     "provider": "Twitch",
+     "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/e5a78f22-cb10-480c-a654-41a2616138bb-profile_image-300x300.png"
+    }
+   ]
+  },
+  {
+   "id": "1538691206341591060",
+   "ch": "gameday",
+   "channel": "1534590694482641118",
+   "time": "2026-08-16T23:29:31.092000+00:00",
+   "edited": null,
+   "author": "agniso",
+   "avatar": "https://cdn.discordapp.com/avatars/530412467701022732/09dd7a3d3546e4c4bb85d652028723d2.png?size=64",
+   "content": "@everyone",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1538691178566914058",
+   "ch": "gameday",
+   "channel": "1534590694482641118",
+   "time": "2026-08-16T23:29:24.470000+00:00",
+   "edited": null,
+   "author": "agniso",
+   "avatar": "https://cdn.discordapp.com/avatars/530412467701022732/09dd7a3d3546e4c4bb85d652028723d2.png?size=64",
+   "content": "<@&1498353832453738649> vs <@&1498353867245617192> LIVE NOW AT https://www.twitch.tv/agn1so",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "agn1so - Twitch",
+     "url": "https://www.twitch.tv/agn1so",
+     "desc": "agn1so streams live on Twitch! Check out their videos, sign up to chat, and join their community.",
+     "provider": "Twitch",
+     "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/39064728-4561-4c56-a72d-b6c995941025-profile_image-300x300.png"
+    }
+   ]
+  },
+  {
+   "id": "1538689089354604565",
+   "ch": "gameday",
+   "channel": "1534590694482641118",
+   "time": "2026-08-16T23:21:06.363000+00:00",
+   "edited": "2026-08-16T23:31:40.498000+00:00",
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "# SWISS GOTW ROUND 2 IS HEREEEE\n\n<:NewOrleansKreweMLCS:1518064273098543204> <@&1498353877823525124> vs. <@&1498351814809092116> <:DestinHurricanesMLCS:1518063331020242995> @ 7:30pm EST Tonight (8/16)\n\nOfficial: <@1019751537414766592> \nCaster: <@961724228669939752> and a co caster of <@697610845836017674> \n\n||@everyone ||\nhttps://www.twitch.tv/ml_carsoccer",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "ML_CarSoccer - Live on Twitch",
+     "url": "https://www.twitch.tv/ml_carsoccer",
+     "desc": "Season 0 Swiss Round 1 | Sedona VS New Orleans | Match of The Week | Streaming rocket league.",
+     "provider": "Twitch",
+     "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/577614df-2d20-4753-8d5c-82b913eec163-profile_image-300x300.png"
+    }
+   ]
+  },
+  {
+   "id": "1538305416922927136",
+   "ch": "gameday",
+   "channel": "1534590694482641118",
+   "time": "2026-08-15T21:56:31.727000+00:00",
+   "edited": null,
+   "author": "Tankohh",
+   "avatar": "https://cdn.discordapp.com/avatars/1019751537414766592/51175de7e0c7750ad0bdc12a85ff91b3.png?size=64",
+   "content": "<a:SquirtleBop:909026447216230413> SWISS ROUND 2 CONTINUES TONIGHT <a:SquirtleBop:909026447216230413> \n\n <@&1498350305052594332> <:PhiladelphiaPhantomsMLCS:1518063323948650527>  VS. <@&1498353875432898772> <:TorontoTempestMLCS:1518063312498065418> \n\nJOIN ME IN TONIGHT'S INTENSE MATCHUP @ 6PM EST\n\n@everyone \n\nhttps://www.twitch.tv/tankohhh/",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "Tankohhh - Live on Twitch",
+     "url": "https://www.twitch.tv/tankohhh/",
+     "desc": "Philadelphia Phantoms vs. Toronto Tempest - MLCS Swiss Stage 2 | Streaming rocket league.",
+     "provider": "Twitch",
+     "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/e5a78f22-cb10-480c-a654-41a2616138bb-profile_image-300x300.png"
+    }
+   ]
+  },
+  {
+   "id": "1537989416918720622",
+   "ch": "gameday",
+   "channel": "1534590694482641118",
+   "time": "2026-08-15T01:00:51.455000+00:00",
+   "edited": null,
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "# WE GOT TWO SWISS GAMES TONIGHTTT\n\n<:SanDiegoDinosaursMLCS:1518063541582692372> <@&1498350063234318508> vs. <@&1498353734000836850> <:ChicagoFlamesMLCS:1518062833496101076> @ 9pm EST\n\nOfficial: <@1042636885924778064> \nCaster: <@731592722984730674> \n\n<:AtlantaArchangelsMLCS:1518063020901798038> <@&1498353864880029696> vs. <@&1498352920587014344> <:NewYorkKnightsMLCS:1518062927800832131> @ 10:30pm EST\n\nOfficial: <@1019751537414766592> \nCaster: <@731592722984730674> \n\n||@everyone|| \nhttps://www.twitch.tv/shadow_dwllr",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "Shadow_Dwllr - Twitch",
+     "url": "https://www.twitch.tv/shadow_dwllr",
+     "desc": "18+ I dwell in the shadows. She/her 🏳️‍⚧️. I stream Dead By Daylight, Phasmophobia, Rocket League, Rainbow Six Siege, Marvel rivals, and others. Credit to PixelJellyFish for being the backbone of this stream",
+     "provider": "Twitch",
+     "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/e84e088d-deed-4c7a-8a56-d8e2e1637cc4-profile_image-300x300.png"
+    }
+   ]
+  },
+  {
+   "id": "1537608748586115212",
+   "ch": "gameday",
+   "channel": "1534590694482641118",
+   "time": "2026-08-13T23:48:13.052000+00:00",
+   "edited": null,
+   "author": "Tankohh",
+   "avatar": "https://cdn.discordapp.com/avatars/1019751537414766592/51175de7e0c7750ad0bdc12a85ff91b3.png?size=64",
+   "content": "🔥 **SWISS ROUND 2 CONTINUES TONIGHT**🔥 \n\n<:MalibuBreezeMLCS:1518063320534355990> <@&1498353870080839760>  VS. <@&1498352095408160778> <:JacksonvilleKingsMLCS:1518063322224791733> \n\nJOIN ME AND <@326846829507641354> IN TONIGHT'S INTENSE MATCHUP @ 8PM EST\n\n@everyone \n\nhttps://www.twitch.tv/tankohhh/",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "Tankohhh - Live on Twitch",
+     "url": "https://www.twitch.tv/tankohhh/",
+     "desc": "Jacksonville Kings vs. Malibu Breeze - MLCS Swiss Stage 2 | Streaming rocket league.",
+     "provider": "Twitch",
+     "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/e5a78f22-cb10-480c-a654-41a2616138bb-profile_image-300x300.png"
+    }
+   ]
+  },
+  {
+   "id": "1536911538349412452",
+   "ch": "gameday",
+   "channel": "1534590694482641118",
+   "time": "2026-08-12T01:37:45.178000+00:00",
+   "edited": null,
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "# SWISS RD 2 IS HERE\n\n<@&1498353862212583606> are amidst a game vs <@&1498353101021778030> RIGHT NOWWWW\n\n(sorry for late ping i had work) \n\n@everyone \nhttps://www.twitch.tv/aidanexo",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "AidanEXO - Live on Twitch",
+     "url": "https://www.twitch.tv/aidanexo",
+     "desc": "MLCS Swiss Stage | Upper (1-0) Round 2: 1. Seattle Sonics vs 12. Los Angeles Pulse | Streaming rocket league.",
+     "provider": "Twitch",
+     "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/6eb2d5d2-0ac1-49b1-8d02-2fe8cea76b6f-profile_image-300x300.png"
+    }
+   ]
+  },
+  {
+   "id": "1536176980863492096",
+   "ch": "gameday",
+   "channel": "1534590694482641118",
+   "time": "2026-08-10T00:58:53.026000+00:00",
+   "edited": null,
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "# Last Game of Swiss Rd 1!!\n\n<@&1498353864880029696> (16) take on <@&1498353862212583606>(1) RIGHT NOWWWW\n\nOfficial: <@1061049690747056258> \nCaster: <@664979535925870601> \n\n||@everyone|| \nhttps://www.twitch.tv/lildae_rl",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "lildae_rl - Live on Twitch",
+     "url": "https://www.twitch.tv/lildae_rl",
+     "desc": "MLCS Season 0 / Round 1 Swiss (0-0) / Seattle Sonics Vs. Atlanta Archangels | Streaming rocket league.",
+     "provider": "Twitch",
+     "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/6b6eeb2b-54b8-42ab-b0e6-4910ad2d190b-profile_image-300x300.png"
+    }
+   ]
+  },
+  {
+   "id": "1534726197320224879",
+   "ch": "gameday",
+   "channel": "1534590694482641118",
+   "time": "2026-08-06T00:53:59.275000+00:00",
+   "edited": null,
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "# First Swiss GOTW Now!!\n\nWe have <@&1498353877823525124> taking on <@&1498353859570045058> in our Community Voted GOTW for swiss stage round 1!! \n\nOfficial: @az3nxnn \nCaster: @aidanxo \nTime: 9pm EST Tonight (8/5) \n\n@everyone \nhttps://www.twitch.tv/ml_carsoccer",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "ML_CarSoccer - Live on Twitch",
+     "url": "https://www.twitch.tv/ml_carsoccer",
+     "desc": "Season 0 Week 4 | Jacksonville Vs Sedona | Match of The Week | Streaming rocket league.",
+     "provider": "Twitch",
+     "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/577614df-2d20-4753-8d5c-82b913eec163-profile_image-300x300.png"
+    }
+   ]
+  },
+  {
+   "id": "1533708460167004242",
+   "ch": "vods",
+   "channel": "1524307499325325334",
+   "time": "2026-08-03T05:29:51.829000+00:00",
+   "edited": null,
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "https://www.youtube.com/watch?v=wbvdzclZePo&pp=0gcJCaMLAYcqIYzv",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "MLCS Season 0 Week 4 GOTW (Rivalry) - Sedona vs Jacksonville",
+     "url": "https://www.youtube.com/watch?v=wbvdzclZePo",
+     "provider": "YouTube",
+     "image": "https://i.ytimg.com/vi/wbvdzclZePo/maxresdefault.jpg"
+    }
+   ]
+  },
+  {
+   "id": "1533707161245454456",
+   "ch": "vods",
+   "channel": "1524307499325325334",
+   "time": "2026-08-03T05:24:42.142000+00:00",
+   "edited": null,
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "https://www.youtube.com/watch?v=yZP_oYWv8v8",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "MLCS Season 0 Week 4 (Rivalry) - Malibu vs Toronto",
+     "url": "https://www.youtube.com/watch?v=yZP_oYWv8v8",
+     "provider": "YouTube",
+     "image": "https://i.ytimg.com/vi/yZP_oYWv8v8/maxresdefault.jpg"
+    }
+   ]
+  },
+  {
+   "id": "1533707134389321778",
+   "ch": "vods",
+   "channel": "1524307499325325334",
+   "time": "2026-08-03T05:24:35.739000+00:00",
+   "edited": null,
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "https://www.youtube.com/watch?v=RFaHIfTYR1o",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "MLCS Season 0 Week 4 (Rivalry) - Seattle vs San Diego",
+     "url": "https://www.youtube.com/watch?v=RFaHIfTYR1o",
+     "provider": "YouTube",
+     "image": "https://i.ytimg.com/vi/RFaHIfTYR1o/maxresdefault.jpg"
+    }
+   ]
+  },
+  {
+   "id": "1533276351019090050",
+   "ch": "schedule",
+   "channel": "1523906513763307663",
+   "time": "2026-08-02T00:52:48.980000+00:00",
+   "edited": null,
+   "author": "𝐿𝒾𝓁𝒟𝒶𝑒",
+   "avatar": "https://cdn.discordapp.com/avatars/664979535925870601/0ab8398f1efa3dbc3d9d3e390eb1bd2c.png?size=64",
+   "content": "https://www.twitch.tv/lildae_rl\n\n<@&1498352920587014344> vs <@&1498353877823525124> \n\n9PM est TN RIGHT NOW!!!!\n\nCaster: <@664979535925870601> \nOfficial: <@1421592864768393259>",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "lildae_rl - Live on Twitch",
+     "url": "https://www.twitch.tv/lildae_rl",
+     "desc": "MLCS Season 0 / Week 4 Rivalry Week / New York Knights Vs. New Orleans Krewe | Streaming rocket league.",
+     "provider": "Twitch",
+     "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/6b6eeb2b-54b8-42ab-b0e6-4910ad2d190b-profile_image-300x300.png"
+    }
+   ]
+  },
+  {
+   "id": "1532417516775936010",
+   "ch": "vods",
+   "channel": "1524307499325325334",
+   "time": "2026-07-30T16:00:06.940000+00:00",
+   "edited": null,
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "https://youtu.be/HOMBX7pYp94?is=0pAhk88RSjd7tKje",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "MLCS Season 0 Week 3 GOTW - Sedona Sentinels vs Toronto Tempest",
+     "url": "https://www.youtube.com/watch?v=HOMBX7pYp94",
+     "provider": "YouTube",
+     "image": "https://i.ytimg.com/vi/HOMBX7pYp94/maxresdefault.jpg"
+    }
+   ]
+  },
+  {
+   "id": "1532417468868329514",
+   "ch": "vods",
+   "channel": "1524307499325325334",
+   "time": "2026-07-30T15:59:55.518000+00:00",
+   "edited": null,
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "https://youtu.be/t7J35k6yGn4?is=vKgst5Mnp4iXaQG8",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "MLCS Season 0 Week 3 - Jacksonville vs Destin",
+     "url": "https://www.youtube.com/watch?v=t7J35k6yGn4",
+     "provider": "YouTube",
+     "image": "https://i.ytimg.com/vi/t7J35k6yGn4/maxresdefault.jpg"
+    }
+   ]
+  },
+  {
+   "id": "1532233783204511919",
+   "ch": "vods",
+   "channel": "1524307499325325334",
+   "time": "2026-07-30T03:50:01.443000+00:00",
+   "edited": null,
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "https://www.youtube.com/watch?v=dHAAgDpEQKw",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "MLCS Season 0 Week 3 - Philadelphia vs Houston",
+     "url": "https://www.youtube.com/watch?v=dHAAgDpEQKw",
+     "provider": "YouTube",
+     "image": "https://i.ytimg.com/vi/dHAAgDpEQKw/sddefault.jpg"
+    }
+   ]
+  },
+  {
+   "id": "1532233406119673917",
+   "ch": "vods",
+   "channel": "1524307499325325334",
+   "time": "2026-07-30T03:48:31.539000+00:00",
+   "edited": null,
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "https://www.youtube.com/watch?v=5EVR5U5xbEM",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "MLCS Season 0 Week 3 - New York Knights vs Seattle Sonics",
+     "url": "https://www.youtube.com/watch?v=5EVR5U5xbEM",
+     "provider": "YouTube",
+     "image": "https://i.ytimg.com/vi/5EVR5U5xbEM/maxresdefault.jpg"
+    }
+   ]
+  },
+  {
+   "id": "1532232526276591707",
+   "ch": "vods",
+   "channel": "1524307499325325334",
+   "time": "2026-07-30T03:45:01.768000+00:00",
+   "edited": null,
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "https://www.youtube.com/watch?v=v9iuLFwTxxs",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "MLCS Season 0 Week 3 - New Orleans Krewe vs San Diego Dinos",
+     "url": "https://www.youtube.com/watch?v=v9iuLFwTxxs",
+     "provider": "YouTube",
+     "image": "https://i.ytimg.com/vi/v9iuLFwTxxs/maxresdefault.jpg"
+    }
+   ]
+  },
+  {
+   "id": "1532232205680644327",
+   "ch": "vods",
+   "channel": "1524307499325325334",
+   "time": "2026-07-30T03:43:45.332000+00:00",
+   "edited": null,
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "https://www.youtube.com/watch?v=3j1PZjkGryI",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "MLCS Season 0 Week 3 - Chicago Flames vs OKC Bison",
+     "url": "https://www.youtube.com/watch?v=3j1PZjkGryI",
+     "provider": "YouTube",
+     "image": "https://i.ytimg.com/vi/3j1PZjkGryI/maxresdefault.jpg"
+    }
+   ]
+  },
+  {
+   "id": "1529366084820668558",
+   "ch": "vods",
+   "channel": "1524307499325325334",
+   "time": "2026-07-22T05:54:48.869000+00:00",
+   "edited": null,
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "https://www.youtube.com/watch?v=Gxx8Npu68ho",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "MLCS Season 0 Week 2 - New York vs Philadelphia",
+     "url": "https://www.youtube.com/watch?v=Gxx8Npu68ho",
+     "provider": "YouTube",
+     "image": "https://i.ytimg.com/vi/Gxx8Npu68ho/maxresdefault.jpg"
+    }
+   ]
+  },
+  {
+   "id": "1529363655760543896",
+   "ch": "vods",
+   "channel": "1524307499325325334",
+   "time": "2026-07-22T05:45:09.736000+00:00",
+   "edited": null,
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "https://www.youtube.com/watch?v=QYkWVoa9zcw",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "MLCS Season 0 Week 2 - Seattle vs Houston",
+     "url": "https://www.youtube.com/watch?v=QYkWVoa9zcw",
+     "provider": "YouTube",
+     "image": "https://i.ytimg.com/vi/QYkWVoa9zcw/maxresdefault.jpg"
+    }
+   ]
+  },
+  {
+   "id": "1529363323374800908",
+   "ch": "vods",
+   "channel": "1524307499325325334",
+   "time": "2026-07-22T05:43:50.489000+00:00",
+   "edited": null,
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "https://www.youtube.com/watch?v=i5lN6OmqI28&pp=0gcJCZsLAYcqIYzv",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "MLCS Season 0 Week 2 - New Orleans vs Atlanta",
+     "url": "https://www.youtube.com/watch?v=i5lN6OmqI28",
+     "provider": "YouTube",
+     "image": "https://i.ytimg.com/vi/i5lN6OmqI28/maxresdefault.jpg"
+    }
+   ]
+  },
+  {
+   "id": "1529363067635368029",
+   "ch": "vods",
+   "channel": "1524307499325325334",
+   "time": "2026-07-22T05:42:49.516000+00:00",
+   "edited": null,
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "https://www.youtube.com/watch?v=maSWkU3N-hE&pp=0gcJCZsLAYcqIYzv",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "MLCS Season 0 Week 2 - Los Angeles vs San Diego",
+     "url": "https://www.youtube.com/watch?v=maSWkU3N-hE",
+     "provider": "YouTube",
+     "image": "https://i.ytimg.com/vi/maSWkU3N-hE/maxresdefault.jpg"
+    }
+   ]
+  },
+  {
+   "id": "1529362603837751298",
+   "ch": "vods",
+   "channel": "1524307499325325334",
+   "time": "2026-07-22T05:40:58.938000+00:00",
+   "edited": null,
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "https://www.youtube.com/watch?v=oimQMFJz2MQ",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "MLCS Season 0 Week 2 - Sedona vs OKC",
+     "url": "https://www.youtube.com/watch?v=oimQMFJz2MQ",
+     "provider": "YouTube",
+     "image": "https://i.ytimg.com/vi/oimQMFJz2MQ/maxresdefault.jpg"
+    }
+   ]
+  },
+  {
+   "id": "1529361260762759208",
+   "ch": "vods",
+   "channel": "1524307499325325334",
+   "time": "2026-07-22T05:35:38.724000+00:00",
+   "edited": null,
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "https://www.youtube.com/watch?v=eIzLgWnL0xM",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "MLCS Season 0 Week 2 - Toronto vs Chicago",
+     "url": "https://www.youtube.com/watch?v=eIzLgWnL0xM",
+     "provider": "YouTube",
+     "image": "https://i.ytimg.com/vi/eIzLgWnL0xM/maxresdefault.jpg"
+    }
+   ]
+  },
+  {
+   "id": "1529351072504614942",
+   "ch": "vods",
+   "channel": "1524307499325325334",
+   "time": "2026-07-22T04:55:09.654000+00:00",
+   "edited": null,
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "# MATCH VODS CAN BE POSTED UPON REQUEST",
+   "images": [],
+   "embeds": []
+  },
+  {
+   "id": "1527842242839052318",
+   "ch": "schedule",
+   "channel": "1523906513763307663",
+   "time": "2026-07-18T00:59:36.629000+00:00",
+   "edited": null,
+   "author": "Visque.",
+   "avatar": "https://cdn.discordapp.com/avatars/850164807168426014/c158ce8f121ba00222ae0fac8166f6b4.png?size=64",
+   "content": "https://www.twitch.tv/ml_carsoccer\n\nMatch of the week: <@&1498353859570045058> vs <@&1498353867245617192> \n\nOfficial <@247152671713263617> \nCaster: <@850164807168426014>",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "ML_CarSoccer - Twitch",
+     "url": "https://www.twitch.tv/ml_carsoccer",
+     "desc": "Why join?🏆 Competitive draft with mixed-rank teams🎓 Great way to improve through teamwork and higher-level playWho they want:🎮 Players who are passionate and want to compete🤝 Team-oriented people📅 Reliable players who can show up for scrims, events, and seasons",
+     "provider": "Twitch",
+     "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/577614df-2d20-4753-8d5c-82b913eec163-profile_image-300x300.png"
+    }
+   ]
+  },
+  {
+   "id": "1527077623581249879",
+   "ch": "schedule",
+   "channel": "1523906513763307663",
+   "time": "2026-07-15T22:21:17.192000+00:00",
+   "edited": "2026-07-15T23:00:22.230000+00:00",
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "<@&1498352095408160778> vs <@&1498353872740290683> 10:30 EST TN\n\nOfficial: <@1061049690747056258> \nCaster: <@1042636885924778064> \n\nhttps://www.twitch.tv/rlbus",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "rlbus - Twitch",
+     "url": "https://www.twitch.tv/rlbus",
+     "desc": "rlbus streams live on Twitch! Check out their videos, sign up to chat, and join their community.",
+     "provider": "Twitch",
+     "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/2066e7d3-9a44-4110-88e5-77aa6dde4fa4-profile_image-300x300.png"
+    }
+   ]
+  },
+  {
+   "id": "1525530774248493097",
+   "ch": "vods",
+   "channel": "1524307499325325334",
+   "time": "2026-07-11T15:54:39.572000+00:00",
+   "edited": null,
+   "author": "Aspect",
+   "avatar": "https://cdn.discordapp.com/avatars/676133591087841295/19e845a5d926f05514c81f0c60f2c4d6.png?size=64",
+   "content": "[Toronto VS Oklahoma City Season 0 Week 1](https://youtu.be/JgA1Zic6jKQ)",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "MLCS Season 0 Week 1 - Toronto VS Oklahoma City",
+     "url": "https://www.youtube.com/watch?v=JgA1Zic6jKQ",
+     "provider": "YouTube",
+     "image": "https://i.ytimg.com/vi/JgA1Zic6jKQ/maxresdefault.jpg"
+    }
+   ]
+  },
+  {
+   "id": "1525530046742138942",
+   "ch": "vods",
+   "channel": "1524307499325325334",
+   "time": "2026-07-11T15:51:46.121000+00:00",
+   "edited": null,
+   "author": "Aspect",
+   "avatar": "https://cdn.discordapp.com/avatars/676133591087841295/19e845a5d926f05514c81f0c60f2c4d6.png?size=64",
+   "content": "[Chicago VS Sedona Season 0 Week 1](https://youtu.be/_jACJGAKnZI)",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "MLCS Season 0 Week 1 - Chicago VS Sedona",
+     "url": "https://www.youtube.com/watch?v=_jACJGAKnZI",
+     "provider": "YouTube",
+     "image": "https://i.ytimg.com/vi/_jACJGAKnZI/maxresdefault.jpg"
+    }
+   ]
+  },
+  {
+   "id": "1525068919054929961",
+   "ch": "vods",
+   "channel": "1524307499325325334",
+   "time": "2026-07-10T09:19:24.713000+00:00",
+   "edited": null,
+   "author": "Aspect",
+   "avatar": "https://cdn.discordapp.com/avatars/676133591087841295/19e845a5d926f05514c81f0c60f2c4d6.png?size=64",
+   "content": "[Atlanta VS San Diego Season 0 Week 1](https://youtu.be/uSGonYusmcA?si=yeq9vH9DVZGHpl7E)",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "MLCS Season 0 Week 1 - Atlanta vs San Diego | VOD",
+     "url": "https://www.youtube.com/watch?v=uSGonYusmcA",
+     "desc": "Atlanta takes on San Diego in week 1 of our first season!\n\n#rocketleague  #twitch  #vod #rl #season #gameday",
+     "provider": "YouTube",
+     "image": "https://i.ytimg.com/vi/uSGonYusmcA/maxresdefault.jpg"
+    }
+   ]
+  },
+  {
+   "id": "1524614644856258712",
+   "ch": "vods",
+   "channel": "1524307499325325334",
+   "time": "2026-07-09T03:14:17.304000+00:00",
+   "edited": "2026-07-10T09:19:48.857000+00:00",
+   "author": "Aspect",
+   "avatar": "https://cdn.discordapp.com/avatars/676133591087841295/19e845a5d926f05514c81f0c60f2c4d6.png?size=64",
+   "content": "[Philadelphia VS Seattle Season 0 Week 1](https://www.youtube.com/watch?v=LGrbaItCH_M)",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "MLCS Season 0 Week 1 - Philadelphia vs Seattle | VOD",
+     "url": "https://www.youtube.com/watch?v=LGrbaItCH_M",
+     "desc": "Philadelphia takes on Seattle in the second game of the week!\n\nCredit: VisqueOnRL on twitch",
+     "provider": "YouTube",
+     "image": "https://i.ytimg.com/vi/LGrbaItCH_M/maxresdefault.jpg"
+    }
+   ]
+  },
+  {
+   "id": "1524544528646672485",
+   "ch": "schedule",
+   "channel": "1523906513763307663",
+   "time": "2026-07-08T22:35:40.297000+00:00",
+   "edited": null,
+   "author": "Aspect",
+   "avatar": "https://cdn.discordapp.com/avatars/676133591087841295/19e845a5d926f05514c81f0c60f2c4d6.png?size=64",
+   "content": "<@&1498353862212583606> vs <@&1498350305052594332>  8pm EST Tonight 7/8/26\n\n<@676133591087841295>: Official\n<@850164807168426014>: Caster\n\nhttps://www.twitch.tv/visqueonrl",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "VisqueOnRL - Twitch",
+     "url": "https://www.twitch.tv/visqueonrl",
+     "desc": "VisqueOnRL streams live on Twitch! Check out their videos, sign up to chat, and join their community.",
+     "provider": "Twitch",
+     "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/0f68c028-029d-4396-bcea-5ca43e2f55c5-profile_image-300x300.png"
+    }
+   ]
+  },
+  {
+   "id": "1524524504900960407",
+   "ch": "schedule",
+   "channel": "1523906513763307663",
+   "time": "2026-07-08T21:16:06.264000+00:00",
+   "edited": null,
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "<@&1498353864880029696> vs <@&1498350063234318508> 11pm EST Tonight 7/8/26\n\n<@1061049690747056258>: Official\n<@1042636885924778064>: Caster\n\nhttps://www.twitch.tv/rlbus",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "rlbus - Twitch",
+     "url": "https://www.twitch.tv/rlbus",
+     "desc": "rlbus streams live on Twitch! Check out their videos, sign up to chat, and join their community.",
+     "provider": "Twitch",
+     "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/2066e7d3-9a44-4110-88e5-77aa6dde4fa4-profile_image-300x300.png"
+    }
+   ]
+  },
+  {
+   "id": "1524320297946316863",
+   "ch": "vods",
+   "channel": "1524307499325325334",
+   "time": "2026-07-08T07:44:39.532000+00:00",
+   "edited": null,
+   "author": "Aspect",
+   "avatar": "https://cdn.discordapp.com/avatars/676133591087841295/19e845a5d926f05514c81f0c60f2c4d6.png?size=64",
+   "content": "[Malibu VS Jacksonville Season 0 Week 1](https://youtu.be/vfXGqkSLr3E)",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "MLCS Season 0 Week 1 - Jacksonville vs Malibu | VOD",
+     "url": "https://www.youtube.com/watch?v=vfXGqkSLr3E",
+     "desc": "Jacksonville takes on Malibu in the inaugural match of MLCS!\n\n#rocketleague #twitch #vod #rl #season #gameday",
+     "provider": "YouTube",
+     "image": "https://i.ytimg.com/vi/vfXGqkSLr3E/maxresdefault.jpg"
+    }
+   ]
+  },
+  {
+   "id": "1524088474838499449",
+   "ch": "schedule",
+   "channel": "1523906513763307663",
+   "time": "2026-07-07T16:23:28.596000+00:00",
+   "edited": "2026-07-07T19:33:53.943000+00:00",
+   "author": "bus",
+   "avatar": "https://cdn.discordapp.com/avatars/1042636885924778064/32932b9251d6ac4962161b234bc175d2.png?size=64",
+   "content": "# GOTW Week 1\n\n<@&1498353870080839760> vs <@&1498352095408160778> 8pm EST Tonight 7/7/26 \n\n<@1061049690747056258>: Official\n<@1048527100690321448>: Caster\n\nhttps://www.twitch.tv/ml_carsoccer",
+   "images": [],
+   "embeds": [
+    {
+     "type": "video",
+     "title": "ML_CarSoccer - Twitch",
+     "url": "https://www.twitch.tv/ml_carsoccer",
+     "desc": "Why join?🏆 Competitive draft with mixed-rank teams🎓 Great way to improve through teamwork and higher-level playWho they want:🎮 Players who are passionate and want to compete🤝 Team-oriented people📅 Reliable players who can show up for scrims, events, and seasons",
+     "provider": "Twitch",
+     "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/577614df-2d20-4753-8d5c-82b913eec163-profile_image-300x300.png"
+    }
+   ]
+  }
+ ]
+}
