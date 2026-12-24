@@ -25,8 +25,9 @@ KINDS = [
     ("notice", r"rosters are now locked|transactions are now open"),
     ("trade", r"\btrades?\b|\brec[ie]+ve?s?\b|\brecive\b|\bget\b|\bacquires?\b"),
     ("signing", r"\bpicks? ?up\b|\bpickup\b|\bsigns?\b"),
-    ("release", r"\bdrops?\b|\breleases?\b|\buntags?\b|enters free agency|step downs?"),
-    ("tag", r"\btags?\b"),
+    # an untag is a drop: an owner untagging their tagged player drops them; an owner untagging themselves can't play this season
+    ("release", r"\bdrops?\b|\breleases?\b|\bun-?tag(s|ged)?\b|enters free agency|step downs?"),
+    ("tag", r"(?<!un)(?<!un-)\btags?\b"),
     ("staff", r"capt\w*n|capitan|co[- ]?owner|\bowner(ship)?\b|\bcoach\b|\bagm\b|\bgm\b|caster|app?oints?|designates?|promot|demote"),
     ("lineup", r"active roster|sub roster|\ba sub\b"),
     ("picks", r"\bpicks?\b(?! ?up)|\bround\b|\brd ?\d|\b\d+(st|nd|rd|th)\b|\bs[12] ?r?\d"),
