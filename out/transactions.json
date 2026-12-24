@@ -3425,5 +3425,28 @@
    "staff"
   ],
   "text": "@Destin Hurricanes appoint @SBC Nez as captian"
+ },
+ {
+  "id": "1585506251771613287",
+  "date": "2026-12-24",
+  "season": "Season 1",
+  "author": "Grinch",
+  "teams": [
+   "Philadelphia Phantoms"
+  ],
+  "players": [
+   {
+    "name": "weakpeak_",
+    "discord": "killroach7"
+   },
+   {
+    "name": "Roh",
+    "discord": "rohrog"
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "@Philadelphia Phantoms make @weakpeak_ captain instead of @Roh"
  }
 ]
