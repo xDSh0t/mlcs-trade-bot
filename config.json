@@ -7,5 +7,11 @@
   "approval_emoji": "^MLCSLogo(S1)?$",
   "approval_role": "staff",
   "exception_emoji": "^🆓$",
-  "exceptions": {}
+  "exceptions": {},
+  "community_channels": {
+    "pickems_s1": "1585448361954381854",
+    "pickems_s2": "1585448794273611987",
+    "pickems_finals": "1585449007759622174",
+    "power_rankings": ""
+  }
 }

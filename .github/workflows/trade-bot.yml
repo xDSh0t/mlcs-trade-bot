@@ -20,6 +20,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Install the QR code reader (community Pick'Ems images)
+        run: pip install --quiet opencv-python-headless numpy
       - name: Read the transactions channel
         env:
           DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}

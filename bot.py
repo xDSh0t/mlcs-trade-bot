@@ -360,6 +360,12 @@ def main():
         fa = free_agents(cfg, tok, hub)
         if fa is not None:
             write_if_changed("out/free_agents.json", json.dumps(fa, indent=1, ensure_ascii=False) + "\n")
+        # 8) community Pick'Ems + fan power rankings from the share images posted in the Pick'Ems channels
+        try:
+            import community
+            community.run(cfg, tok, api, NoAccess, GUILD, path)
+        except ImportError as e:
+            print(f"(community channels skipped: {e})")
     # once-a-day heartbeat so GitHub keeps the schedule switched on even when nobody trades
     write_if_changed("out/last_checked.txt", time.strftime("%Y-%m-%d", time.gmtime()) + "\n")
 
