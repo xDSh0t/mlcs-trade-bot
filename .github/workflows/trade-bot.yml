@@ -25,6 +25,7 @@ jobs:
       - name: Read the transactions channel
         env:
           DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          BALLCHASING_TOKEN: ${{ secrets.BALLCHASING_TOKEN }}
         run: python bot.py
       - name: Latest YouTube uploads
         if: always()

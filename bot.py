@@ -378,7 +378,13 @@ def main():
             announcements.run(cfg, tok, api, NoAccess, GUILD, path)
         except Exception as e:   # never let this stop the transactions update
             print(f"(announcements skipped: {e})")
-        # 10) result graphics for finished series (only once config.json has "results_channel")
+        # 10) score reports: ballchasing groups posted in #s1-score-reports -> out/score_reports.json (results + stats for the website)
+        try:
+            import scores
+            scores.run(cfg, tok, api, NoAccess, GUILD, path)
+        except Exception as e:
+            print(f"(score reports skipped: {e})")
+        # 11) result graphics for finished series (only once config.json has "results_channel")
         try:
             import results
             results.run(cfg, tok, api, NoAccess, GUILD, path)
