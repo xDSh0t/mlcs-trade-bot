@@ -30,6 +30,7 @@ import results
 UA = "MLCSTradeBot (local, 1.0)"
 LINKS = "https://mlcs-website.pages.dev/"   # buttons always point at the real website
 MOCK_NOTE = chr(10) + "-# Mock for testing (made-up data)"
+EXAMPLE_NOTE = chr(10) + "-# Example post (made-up league) to show what this channel will look like. The real league starts after the draft."
 BOARD_DELAY = 12 * 3600 * 1000   # leaderboard: 12 h after a fantasy week's last games (score reports usually in by then)
 
 
@@ -110,8 +111,12 @@ def compose(e, ch, cfg, periods):
     """-> (channel, text, graphic spec or None, user ids to ping, button) for one website event."""
     d, only, site = e["data"], cfg.get("prt_ping_only"), LINKS
     def ping(u):   # the member this message is for
+        if cfg.get("prt_no_ping"):
+            return f"**{u.get('name')}**:"
         return (f"<@{only}> (for **{u.get('name')}**)" if only != u["id"] else f"<@{only}>") if only else f"<@{u['id']}>"
     def pid(u):
+        if cfg.get("prt_no_ping"):
+            return []
         return [only] if only else [u["id"]]
     def nm(u):
         return f"**{u.get('name', '?')}**"
@@ -155,8 +160,11 @@ def save(path, state):
         f.write("\n")
 
 
-def run(cfg, tok, api, NoAccess, guild, path, channel_override=None, force_board=False):
+def run(cfg, tok, api, NoAccess, guild, path, channel_override=None, force_board=False, example=False):
     ch = dict(cfg.get("prt_channels") or {})
+    note = EXAMPLE_NOTE if example else MOCK_NOTE if channel_override else ""
+    if example:
+        cfg = dict(cfg, prt_no_ping=True)
     if not ch.get("offers") and not channel_override:
         return
     if channel_override:
@@ -179,7 +187,7 @@ def run(cfg, tok, api, NoAccess, guild, path, channel_override=None, force_board
         try:
             if spec:
                 png, _ = graphic(spec)
-            post(tok, channel, text + MOCK_NOTE * bool(channel_override), png, users, button)
+            post(tok, channel, text + note, png, users, button)
             posted.append(e["id"])
             print(f"PR fantasy: posted {e['type']} #{e['id']}")
         except Exception as ex:
@@ -200,7 +208,7 @@ def run(cfg, tok, api, NoAccess, guild, path, channel_override=None, force_board
         try:
             png, meta = graphic(f"board/{p['key']}")
             lead = f" · **{meta['leader']}** leads with {meta['pts']} pts" if meta.get("leader") else ""
-            post(tok, ch["board"], f"🏆 **Leaderboard after {p['label']}**{lead}" + MOCK_NOTE * bool(channel_override), png, [], ("Full standings on the website", LINKS + "#prteam/home"))
+            post(tok, ch["board"], f"🏆 **Leaderboard after {p['label']}**{lead}" + note, png, [], ("Full standings on the website", LINKS + "#prteam/home"))
             state["boards"].append(p["key"])
             save(path, state)
             print(f"PR fantasy: posted the leaderboard after {p['key']}")
@@ -216,5 +224,5 @@ if __name__ == "__main__":
     args = dict(zip(sys.argv[1::2], sys.argv[2::2]))
     if "--site" in args:
         results.SITE = args["--site"]
-    test_path = (lambda n: os.path.join(tempfile.gettempdir(), "prt-test-" + os.path.basename(n))) if "--channel" in args else bot.path
-    run(bot.load_config(), bot.token(), bot.api, bot.NoAccess, "1486451046053183621", test_path, channel_override=args.get("--channel"), force_board="--force-board" in sys.argv)
+    test_path = (lambda n: os.path.join(tempfile.gettempdir(), "prt-test-" + os.path.basename(n))) if "--channel" in args or "--example" in sys.argv else bot.path
+    run(bot.load_config(), bot.token(), bot.api, bot.NoAccess, "1486451046053183621", test_path, channel_override=args.get("--channel"), force_board="--force-board" in sys.argv, example="--example" in sys.argv)
