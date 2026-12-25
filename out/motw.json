@@ -121,8 +121,23 @@
     }
    },
    "ends": "2026-12-25T04:10:02.021701+00:00",
-   "done": false,
-   "mock": true
+   "done": true,
+   "mock": true,
+   "key": "S1G1-S6",
+   "a": "Los Angeles Devils",
+   "b": "New Orleans Krewe",
+   "votes": {
+    "S1G1-S1": 0,
+    "S1G1-S2": 0,
+    "S1G1-S3": 0,
+    "S1G1-S4": 0,
+    "S1G1-S5": 0,
+    "S1G1-S6": 0,
+    "S1G1-S7": 0,
+    "S1G1-S8": 0
+   },
+   "ignored": 0,
+   "total": 0
   },
   "S1R1": {
    "pre": "S1R1",
@@ -245,8 +260,23 @@
     }
    },
    "ends": "2026-12-25T04:10:14.774866+00:00",
-   "done": false,
-   "mock": true
+   "done": true,
+   "mock": true,
+   "key": "S1R2-S2",
+   "a": "Jacksonville Kings",
+   "b": "New York Knights",
+   "votes": {
+    "S1R1-S1": 0,
+    "S1R1-S2": 0,
+    "S1R1-S3": 0,
+    "S1R1-S4": 0,
+    "S1R2-S1": 0,
+    "S1R2-S2": 0,
+    "S1R2-S3": 0,
+    "S1R2-S4": 0
+   },
+   "ignored": 0,
+   "total": 0
   },
   "F1": {
    "pre": "F1",
@@ -313,8 +343,19 @@
     }
    },
    "ends": "2026-12-25T04:10:27.208851+00:00",
-   "done": false,
-   "mock": true
+   "done": true,
+   "mock": true,
+   "key": "F1-S4",
+   "a": "Jacksonville Kings",
+   "b": "Oklahoma City Bison",
+   "votes": {
+    "F1-S1": 0,
+    "F1-S2": 0,
+    "F1-S3": 0,
+    "F1-S4": 0
+   },
+   "ignored": 0,
+   "total": 0
   }
  },
  "threads": {
