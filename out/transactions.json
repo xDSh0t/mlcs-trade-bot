@@ -3484,5 +3484,28 @@
    "release"
   ],
   "text": "@Toronto Tempest drop @atootuff (banned) (free)"
+ },
+ {
+  "id": "1586097935903629453",
+  "date": "2026-12-25",
+  "season": "Season 1",
+  "author": "Kannura 𓆩♡𓆪",
+  "teams": [
+   "Houston Havoc"
+  ],
+  "players": [
+   {
+    "name": "nybanshee",
+    "discord": "nybanshee"
+   },
+   {
+    "name": "Sunk",
+    "discord": "sunkthebozo"
+   }
+  ],
+  "kinds": [
+   "staff"
+  ],
+  "text": "@Houston Havoc makes @Sunk co-owner and @nybanshee captain"
  }
 ]
