@@ -123,7 +123,7 @@ def compose(e, ch, cfg, periods):
     t = e["type"]
     if t == "offer":
         return (ch["offers"], f"{ping(d['to'])} 📨 {nm(d['from'])} offered you a trade: you get {names(d['give'])}, they get {names(d['get'])}",
-                f"ev/{e['id']}", pid(d["to"]), ("Accept or decline on the website", site + "#prteam/trades"))
+                f"ev/{e['id']}/{e.get('k', '')}", pid(d["to"]), ("Accept or decline on the website", site + "#prteam/trades"))
     if t == "offer_result":
         if d.get("result") == "accepted":
             return (ch["offers"], f"{ping(d['from'])} ✅ {nm(d['to'])} accepted your trade: you get {names(d['get'])}, they get {names(d['give'])}. It's posted in <#{ch['log']}>.",
@@ -131,7 +131,7 @@ def compose(e, ch, cfg, periods):
         return (ch["offers"], f"{ping(d['from'])} ❌ {nm(d['to'])} declined your offer ({names(d['give'])} for {names(d['get'])}).", None, pid(d["from"]),
                 ("Make another offer", site + "#prteam/trades"))
     if t == "trade":
-        return (ch["log"], f"🔁 **Trade** · {nm(d['from'])} ⇄ {nm(d['to'])}: {nm(d['from'])} gets {names(d['get'])}, {nm(d['to'])} gets {names(d['give'])}", f"ev/{e['id']}", [], None)
+        return (ch["log"], f"🔁 **Trade** · {nm(d['from'])} ⇄ {nm(d['to'])}: {nm(d['from'])} gets {names(d['get'])}, {nm(d['to'])} gets {names(d['give'])}", f"ev/{e['id']}/{e.get('k', '')}", [], None)
     if t == "pickup":
         if d.get("add") and d.get("drop"):
             text = f"➕ **Signing** · {nm(d['member'])} signed **{d['add']['name']}** and dropped **{d['drop']['name']}**"
@@ -139,7 +139,7 @@ def compose(e, ch, cfg, periods):
             text = f"➕ **Signing** · {nm(d['member'])} signed **{d['add']['name']}**"
         else:
             text = f"➖ **Release** · {nm(d['member'])} dropped **{d['drop']['name']}**"
-        return (ch["log"], text, f"ev/{e['id']}", [], None)
+        return (ch["log"], text, f"ev/{e['id']}/{e.get('k', '')}", [], None)
     if t == "draft_done":
         return (ch["log"], "📋 **The PR Team draft is done!** Here's every team. Set your starting 3 (under the 4,675 cap) and captain, then confirm your lineup on the website before the deadline.",
                 "draft", [], ("Set your lineup", site + "#prteam/team"))
@@ -175,6 +175,18 @@ def run(cfg, tok, api, NoAccess, guild, path, channel_override=None, force_board
             site_api(tok, "bot", {"members": members})
     except Exception as ex:
         print(f"PR fantasy: couldn't sync members: {ex}")
+    # #pr-announcements -> the website's Power Ranking Team tab (members only; the bot only reads that channel)
+    if cfg.get("prt_announcements") and not channel_override:
+        try:
+            import announcements
+            g = cfg.get("team_guild") or guild
+            roles = {r["id"]: r["name"] for r in api(f"/guilds/{g}/roles", tok)}
+            chan_names = {c["id"]: c["name"] for c in api(f"/guilds/{g}/channels", tok)}
+            posts, users, used_roles, used_chans = announcements.read(api, tok, NoAccess, {"pr": cfg["prt_announcements"]}, {"pr": 50}, roles, chan_names)
+            posts.sort(key=lambda x: int(x["id"]), reverse=True)
+            site_api(tok, "bot", {"pr_announcements": {"guild": g, "users": users, "roles": used_roles, "chans": used_chans, "posts": posts}})
+        except Exception as ex:
+            print(f"PR fantasy: couldn't send #pr-announcements: {ex}")
     got = site_api(tok, "bot")
     periods, posted = got.get("periods", []), []
     for e in got.get("events", []):

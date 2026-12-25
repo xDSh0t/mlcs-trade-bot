@@ -46,12 +46,28 @@ def run(cfg, tok, api, NoAccess, guild, path):
     out_path = path("out/announcements.json")
     old = json.load(open(out_path, encoding="utf-8")) if os.path.exists(out_path) else {}
     old_att = {a["id"]: a["url"] for p in old.get("posts", []) for a in p.get("images", [])}
+    posts, users, used_roles, used_chans = read(api, tok, NoAccess, {k: v for k, v in chans.items() if k in KEEP}, KEEP, roles, chan_names, old_att)
+    if not posts:
+        return
+    posts.sort(key=lambda p: int(p["id"]), reverse=True)
+    data = {"guild": guild, "channels": {k: v for k, v in chans.items() if k in KEEP}, "users": users,
+            "roles": used_roles, "chans": used_chans, "posts": posts}
+    text = json.dumps(data, indent=1, ensure_ascii=False) + "\n"
+    if not os.path.exists(out_path) or open(out_path, encoding="utf-8").read() != text:
+        with open(out_path, "w", encoding="utf-8", newline="\n") as f:
+            f.write(text)
+    print(f"Announcements: {len(posts)} post(s) from {', '.join(k for k in chans if k in KEEP)}.")
+
+
+def read(api, tok, NoAccess, chans, keep, roles, chan_names, old_att=None):
+    """Messages of {key: channel id} (newest `keep[key]` each) -> (posts, users, roles used, channels used)."""
+    old_att = old_att or {}
     posts, users, used_roles, used_chans = [], {}, {}, {}
     for key, ch in chans.items():
-        if key not in KEEP or not ch:
+        if not ch:
             continue
         try:
-            msgs = api(f"/channels/{ch}/messages?limit={KEEP[key]}", tok, soft=True)
+            msgs = api(f"/channels/{ch}/messages?limit={keep[key]}", tok, soft=True)
         except NoAccess as e:
             print(f"Can't read the {key} channel {ch} ({e}): give the bot View Channel + Read Message History there.")
             continue
@@ -86,13 +102,4 @@ def run(cfg, tok, api, NoAccess, guild, path):
             posts.append({"id": m["id"], "ch": key, "channel": ch, "time": m["timestamp"], "edited": m.get("edited_timestamp"),
                           "author": (m.get("member") or {}).get("nick") or a.get("global_name") or a["username"], "avatar": avatar,
                           "content": text, "images": images, "embeds": embeds})
-    if not posts:
-        return
-    posts.sort(key=lambda p: int(p["id"]), reverse=True)
-    data = {"guild": guild, "channels": {k: v for k, v in chans.items() if k in KEEP}, "users": users,
-            "roles": used_roles, "chans": used_chans, "posts": posts}
-    text = json.dumps(data, indent=1, ensure_ascii=False) + "\n"
-    if not os.path.exists(out_path) or open(out_path, encoding="utf-8").read() != text:
-        with open(out_path, "w", encoding="utf-8", newline="\n") as f:
-            f.write(text)
-    print(f"Announcements: {len(posts)} post(s) from {', '.join(k for k in chans if k in KEEP)}.")
+    return posts, users, used_roles, used_chans
