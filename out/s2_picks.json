@@ -172,7 +172,7 @@
    "label": "CIN RD2",
    "round": 2,
    "original": "Cincinnati Aces",
-   "owner": "Cincinnati Aces"
+   "owner": "San Diego Sol"
   },
   {
    "label": "PHI RD2",
@@ -497,6 +497,14 @@
    "from": "Sedona Sentinels",
    "to": "Oklahoma City Bison",
    "text": "S2 4th Round"
+  },
+  {
+   "message_id": "1570826570124230847",
+   "date": "2026-11-13",
+   "pick": "CIN RD2",
+   "from": "Cincinnati Aces",
+   "to": "San Diego Sol",
+   "text": "szn 2 second round"
   },
   {
    "message_id": "1571438697617039381",

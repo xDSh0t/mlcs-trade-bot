@@ -29,7 +29,7 @@
   "JAX 2": "JAX",
   "LA 2": "LA",
   "HOU 2": "HOU",
-  "CIN 2": "CIN",
+  "CIN 2": "SD",
   "PHI 2": "PHI",
   "OKC 2": "OKC",
   "DES 2": "DES",
@@ -98,6 +98,14 @@
    "from": "Sedona Sentinels",
    "to": "Oklahoma City Bison",
    "text": "S2 4th Round"
+  },
+  {
+   "message_id": "1570826570124230847",
+   "date": "2026-11-13",
+   "pick": "CIN RD2",
+   "from": "Cincinnati Aces",
+   "to": "San Diego Sol",
+   "text": "szn 2 second round"
   },
   {
    "message_id": "1571438697617039381",

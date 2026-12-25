@@ -100,7 +100,7 @@ def find_round(text):
 
 
 def find_season(text):
-    m = re.search(r"\bs(?:eason)?\s*\.?\s*(\d+)\b", text, re.I)
+    m = re.search(r"\bs(?:eason|zn|sn)?\s*\.?\s*(\d+)\b", text, re.I)   # "season 2", "s2", "szn 2"
     return int(m.group(1)) if m else None
 
 
