@@ -81,9 +81,9 @@ def create(tok, channel, pre, hours, mock=False):
             "ends": msg["poll"].get("expiry"), "done": False, "mock": mock}
 
 
-def threads(tok, channel, pre, mock=False):
-    """One thread per series of the week, opened with everything the two teams need."""
-    ms = [m for m in matchups(pre) if m.get("a") and m.get("b")]
+def threads(tok, channel, pre, mock=False, have=None):
+    """One thread per series of the week, opened with everything the two teams need (skips series in `have`)."""
+    ms = [m for m in matchups(pre) if m.get("a") and m.get("b") and m["key"] not in (have or {})]
     info = call(tok, "GET", f"/channels/{channel}")
     roles = {}
     try:
@@ -195,13 +195,22 @@ def run(cfg, tok, api, NoAccess, guild, path):
             if e:
                 state["weeks"][pre] = e
                 changed = True
-        tch, ct = cfg.get("thread_channel"), state["threads"].get(pre)
-        if tch and (not ct or ct.get("mock")):
-            try:
-                state["threads"][pre] = threads(tok, tch, pre)
+    # match threads: every series of the current week, including ones whose teams are only known mid-week (lower bracket)
+    tch = cfg.get("thread_channel")
+    for pre, day in WEEK_START.items():
+        start = et_monday_midnight(day)
+        if not (tch and start <= now < start + 7 * 86400):
+            continue
+        ct = state["threads"].get(pre)
+        if ct and ct.get("mock"):
+            ct = None
+        try:
+            new = threads(tok, tch, pre, have=(ct or {}).get("threads"))
+            if new["threads"] or not ct:
+                state["threads"][pre] = {**(ct or new), "threads": {**((ct or {}).get("threads") or {}), **new["threads"]}, "mock": False}
                 changed = True
-            except Exception as ex:
-                print(f"Match threads: couldn't open {pre}: {ex}")
+        except Exception as ex:
+            print(f"Match threads: couldn't open {pre}: {ex}")
     if changed:
         save(path, state)
 

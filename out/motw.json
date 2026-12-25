@@ -5,7 +5,7 @@
    "label": "Split 1 · Groups week 1",
    "channel": "1585593480170963045",
    "guild": "1172949731530526810",
-   "message": "1585610943113732169",
+   "message": "1585857123424796713",
    "answers": {
     "1": {
      "key": "S1G1-S1",
@@ -16,9 +16,9 @@
      "slot": "Group A",
      "tab": "S1 Groups W1",
      "bo": 5,
-     "chance": 0.839,
-     "h2h": "CLE and CIN have never played",
-     "h2hGames": "",
+     "chance": 0.97,
+     "h2h": "CLE leads 1-0 in series",
+     "h2hGames": "3-1",
      "when": "Week of Mon, Jan 11"
     },
     "2": {
@@ -30,9 +30,9 @@
      "slot": "Group A",
      "tab": "S1 Groups W1",
      "bo": 5,
-     "chance": 0.165,
-     "h2h": "JAX leads 1-0 in series",
-     "h2hGames": "2-4",
+     "chance": 0.095,
+     "h2h": "JAX leads 2-0 in series",
+     "h2hGames": "4-7",
      "when": "Week of Mon, Jan 11"
     },
     "3": {
@@ -44,9 +44,9 @@
      "slot": "Group B",
      "tab": "S1 Groups W1",
      "bo": 5,
-     "chance": 0.126,
-     "h2h": "NY and TOR have never played",
-     "h2hGames": "",
+     "chance": 0.225,
+     "h2h": "TOR leads 1-0 in series",
+     "h2hGames": "0-3",
      "when": "Week of Mon, Jan 11"
     },
     "4": {
@@ -58,9 +58,9 @@
      "slot": "Group B",
      "tab": "S1 Groups W1",
      "bo": 5,
-     "chance": 0.899,
-     "h2h": "SED leads 1-0 in series",
-     "h2hGames": "4-3",
+     "chance": 0.933,
+     "h2h": "SED leads 2-0 in series",
+     "h2hGames": "7-3",
      "when": "Week of Mon, Jan 11"
     },
     "5": {
@@ -72,9 +72,9 @@
      "slot": "Group C",
      "tab": "S1 Groups W1",
      "bo": 5,
-     "chance": 0.816,
-     "h2h": "VAN leads 1-0 in series",
-     "h2hGames": "3-0",
+     "chance": 0.836,
+     "h2h": "VAN leads 2-0 in series",
+     "h2hGames": "6-1",
      "when": "Week of Mon, Jan 11"
     },
     "6": {
@@ -86,9 +86,9 @@
      "slot": "Group C",
      "tab": "S1 Groups W1",
      "bo": 5,
-     "chance": 0.372,
-     "h2h": "NO leads 2-0 in series",
-     "h2hGames": "3-7",
+     "chance": 0.513,
+     "h2h": "NO leads 3-0 in series",
+     "h2hGames": "4-10",
      "when": "Week of Mon, Jan 11"
     },
     "7": {
@@ -100,9 +100,9 @@
      "slot": "Group D",
      "tab": "S1 Groups W1",
      "bo": 5,
-     "chance": 0.923,
-     "h2h": "DES leads 1-0 in series",
-     "h2hGames": "3-0",
+     "chance": 0.835,
+     "h2h": "All square at 1-1 in series",
+     "h2hGames": "5-3",
      "when": "Week of Mon, Jan 11"
     },
     "8": {
@@ -114,30 +114,207 @@
      "slot": "Group D",
      "tab": "S1 Groups W1",
      "bo": 5,
-     "chance": 0.048,
-     "h2h": "HOU and CHC have never played",
-     "h2hGames": "",
+     "chance": 0.054,
+     "h2h": "CHC leads 1-0 in series",
+     "h2hGames": "2-3",
      "when": "Week of Mon, Jan 11"
     }
    },
-   "ends": "2026-12-24T11:51:48.062122+00:00",
-   "done": true,
-   "mock": true,
-   "key": "S1G1-S6",
-   "a": "Los Angeles Devils",
-   "b": "New Orleans Krewe",
-   "votes": {
-    "S1G1-S1": 0,
-    "S1G1-S2": 0,
-    "S1G1-S3": 0,
-    "S1G1-S4": 0,
-    "S1G1-S5": 0,
-    "S1G1-S6": 0,
-    "S1G1-S7": 0,
-    "S1G1-S8": 0
+   "ends": "2026-12-25T04:10:02.021701+00:00",
+   "done": false,
+   "mock": true
+  },
+  "S1R1": {
+   "pre": "S1R1",
+   "label": "Split 1 · Regional quarterfinals",
+   "channel": "1585593480170963045",
+   "guild": "1172949731530526810",
+   "message": "1585857176910565519",
+   "answers": {
+    "1": {
+     "key": "S1R1-S1",
+     "a": "Cleveland Steel",
+     "b": "Toronto Tempest",
+     "ab": "CLE",
+     "bb": "TOR",
+     "slot": "A&B UB Quarterfinal #1",
+     "tab": "S1 Regional W1",
+     "bo": 7,
+     "chance": 0.701,
+     "h2h": "CLE leads 2-1 in series",
+     "h2hGames": "10-8",
+     "when": "Week of Mon, Feb 1 · upper bracket early in the week"
+    },
+    "2": {
+     "key": "S1R1-S2",
+     "a": "Sedona Sentinels",
+     "b": "Jacksonville Kings",
+     "ab": "SED",
+     "bb": "JAX",
+     "slot": "A&B UB Quarterfinal #2",
+     "tab": "S1 Regional W1",
+     "bo": 7,
+     "chance": 0.36,
+     "h2h": "All square at 1-1 in series",
+     "h2hGames": "6-6",
+     "when": "Week of Mon, Feb 1 · upper bracket early in the week"
+    },
+    "3": {
+     "key": "S1R1-S3",
+     "a": "Vancouver Ravens",
+     "b": "Oklahoma City Bison",
+     "ab": "VAN",
+     "bb": "OKC",
+     "slot": "C&D UB Quarterfinal #1",
+     "tab": "S1 Regional W1",
+     "bo": 7,
+     "chance": 0.803,
+     "h2h": "VAN leads 1-0 in series",
+     "h2hGames": "4-1",
+     "when": "Week of Mon, Feb 1 · upper bracket early in the week"
+    },
+    "4": {
+     "key": "S1R1-S4",
+     "a": "Chicago Union",
+     "b": "Los Angeles Devils",
+     "ab": "CHC",
+     "bb": "LA",
+     "slot": "C&D UB Quarterfinal #2",
+     "tab": "S1 Regional W1",
+     "bo": 7,
+     "chance": 0.95,
+     "h2h": "LA leads 1-0 in series",
+     "h2hGames": "3-4",
+     "when": "Week of Mon, Feb 1 · upper bracket early in the week"
+    },
+    "5": {
+     "key": "S1R2-S1",
+     "a": "Toronto Tempest",
+     "b": "Cincinnati Aces",
+     "ab": "TOR",
+     "bb": "CIN",
+     "slot": "A&B LB Quarterfinal #1",
+     "tab": "S1 Regional W2",
+     "bo": 7,
+     "chance": 0.958,
+     "h2h": "TOR leads 1-0 in series",
+     "h2hGames": "4-1",
+     "when": "Week of Mon, Feb 1 · lower bracket later in the week"
+    },
+    "6": {
+     "key": "S1R2-S2",
+     "a": "Jacksonville Kings",
+     "b": "New York Knights",
+     "ab": "JAX",
+     "bb": "NY",
+     "slot": "A&B LB Quarterfinal #2",
+     "tab": "S1 Regional W2",
+     "bo": 7,
+     "chance": 0.53,
+     "h2h": "NY leads 1-0 in series",
+     "h2hGames": "2-4",
+     "when": "Week of Mon, Feb 1 · lower bracket later in the week"
+    },
+    "7": {
+     "key": "S1R2-S3",
+     "a": "Oklahoma City Bison",
+     "b": "San Diego Sol",
+     "ab": "OKC",
+     "bb": "SD",
+     "slot": "C&D LB Quarterfinal #1",
+     "tab": "S1 Regional W2",
+     "bo": 7,
+     "chance": 0.617,
+     "h2h": "OKC leads 1-0 in series",
+     "h2hGames": "4-3",
+     "when": "Week of Mon, Feb 1 · lower bracket later in the week"
+    },
+    "8": {
+     "key": "S1R2-S4",
+     "a": "Chicago Union",
+     "b": "Destin Hurricanes",
+     "ab": "CHC",
+     "bb": "DES",
+     "slot": "C&D LB Quarterfinal #2",
+     "tab": "S1 Regional W2",
+     "bo": 7,
+     "chance": 0.388,
+     "h2h": "CHC leads 1-0 in series",
+     "h2hGames": "4-0",
+     "when": "Week of Mon, Feb 1 · lower bracket later in the week"
+    }
    },
-   "ignored": 0,
-   "total": 0
+   "ends": "2026-12-25T04:10:14.774866+00:00",
+   "done": false,
+   "mock": true
+  },
+  "F1": {
+   "pre": "F1",
+   "label": "Finals · Quarterfinals",
+   "channel": "1585593480170963045",
+   "guild": "1172949731530526810",
+   "message": "1585857229066870785",
+   "answers": {
+    "1": {
+     "key": "F1-S1",
+     "a": "Cleveland Steel",
+     "b": "New York Knights",
+     "ab": "CLE",
+     "bb": "NY",
+     "slot": "Quarterfinal #1",
+     "tab": "Finals W1",
+     "bo": 7,
+     "chance": 0.913,
+     "h2h": "All square at 1-1 in series",
+     "h2hGames": "5-5",
+     "when": "Week of Mon, Apr 12"
+    },
+    "2": {
+     "key": "F1-S2",
+     "a": "Vancouver Ravens",
+     "b": "Sedona Sentinels",
+     "ab": "VAN",
+     "bb": "SED",
+     "slot": "Quarterfinal #2",
+     "tab": "Finals W1",
+     "bo": 7,
+     "chance": 0.739,
+     "h2h": "VAN leads 1-0 in series",
+     "h2hGames": "4-3",
+     "when": "Week of Mon, Apr 12"
+    },
+    "3": {
+     "key": "F1-S3",
+     "a": "Los Angeles Devils",
+     "b": "Toronto Tempest",
+     "ab": "LA",
+     "bb": "TOR",
+     "slot": "Quarterfinal #3",
+     "tab": "Finals W1",
+     "bo": 7,
+     "chance": 0.055,
+     "h2h": "TOR leads 1-0 in series",
+     "h2hGames": "2-4",
+     "when": "Week of Mon, Apr 12"
+    },
+    "4": {
+     "key": "F1-S4",
+     "a": "Jacksonville Kings",
+     "b": "Oklahoma City Bison",
+     "ab": "JAX",
+     "bb": "OKC",
+     "slot": "Quarterfinal #4",
+     "tab": "Finals W1",
+     "bo": 7,
+     "chance": 0.629,
+     "h2h": "JAX leads 1-0 in series",
+     "h2hGames": "4-2",
+     "when": "Week of Mon, Apr 12"
+    }
+   },
+   "ends": "2026-12-25T04:10:27.208851+00:00",
+   "done": false,
+   "mock": true
   }
  },
  "threads": {
@@ -145,14 +322,40 @@
    "pre": "S1G1",
    "channel": "1585593480170963045",
    "threads": {
-    "S1G1-S1": "1585610954807189686",
-    "S1G1-S2": "1585610957890257099",
-    "S1G1-S3": "1585610960054386688",
-    "S1G1-S4": "1585610962285760614",
-    "S1G1-S5": "1585610964085117052",
-    "S1G1-S6": "1585610966668681219",
-    "S1G1-S7": "1585610969676259439",
-    "S1G1-S8": "1585610971765022821"
+    "S1G1-S1": "1585857137945481241",
+    "S1G1-S2": "1585857142559088751",
+    "S1G1-S3": "1585857145260220506",
+    "S1G1-S4": "1585857147768406126",
+    "S1G1-S5": "1585857150297579563",
+    "S1G1-S6": "1585857152957022323",
+    "S1G1-S7": "1585857156551540738",
+    "S1G1-S8": "1585857159973961899"
+   },
+   "mock": true
+  },
+  "S1R1": {
+   "pre": "S1R1",
+   "channel": "1585593480170963045",
+   "threads": {
+    "S1R1-S1": "1585857195676016852",
+    "S1R1-S2": "1585857197714309211",
+    "S1R1-S3": "1585857199941615717",
+    "S1R1-S4": "1585857202202214564",
+    "S1R2-S1": "1585857205804994560",
+    "S1R2-S2": "1585857207679852606",
+    "S1R2-S3": "1585857212054503497",
+    "S1R2-S4": "1585857214365827165"
+   },
+   "mock": true
+  },
+  "F1": {
+   "pre": "F1",
+   "channel": "1585593480170963045",
+   "threads": {
+    "F1-S1": "1585857244115894446",
+    "F1-S2": "1585857246531813557",
+    "F1-S3": "1585857249199522035",
+    "F1-S4": "1585857252034879488"
    },
    "mock": true
   }

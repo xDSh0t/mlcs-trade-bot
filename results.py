@@ -34,10 +34,10 @@ def chrome():
     raise RuntimeError("Chrome not found (set CHROME to its path)")
 
 
-def _run(args, url):
+def _run(args, url, height=675):
     prof = tempfile.mkdtemp(prefix="mlcs-card-")
     try:
-        return subprocess.run([chrome(), "--headless=new", "--disable-gpu", "--no-sandbox", "--hide-scrollbars", "--window-size=1200,675",
+        return subprocess.run([chrome(), "--headless=new", "--disable-gpu", "--no-sandbox", "--hide-scrollbars", f"--window-size=1200,{height}",
                                "--virtual-time-budget=30000", f"--user-data-dir={prof}", *args, url],
                               capture_output=True, timeout=180).stdout.decode("utf-8", "replace")
     finally:
@@ -94,6 +94,30 @@ def post_result(key, channel, tok, roles):
     screenshot(key, png)
     try:
         return post(tok, channel, text, png, [r for r in (rw, rl) if r])
+    finally:
+        os.remove(png)
+
+
+def post_recap(pre, channel, tok, roles):
+    """The weekly recap graphic (#recap/<week>), sized to its content, with a short summary line."""
+    m = dom_json("recap/" + pre, "cardmeta")
+    if not m or not m.get("height"):
+        raise RuntimeError(f"the website has no recap for {pre}")
+    png = os.path.join(tempfile.gettempdir(), f"mlcs-recap-{pre}.png")
+    _run([f"--screenshot={png}"], SITE + "#recap/" + pre, height=m["height"])
+    ping = lambda t: team_ping(t, roles)
+    lines = [f"{'🏆' if m.get('champion') else '📰'} **Weekly recap · {m['label']}**"]
+    if m.get("champion"):
+        lines.append(f"**{ping(m['champion'])[0]} are the Season 1 champions!**")
+    if m.get("potw"):
+        lines.append(f"★ {'Finals MVP' if m.get('champion') else 'Player of the week'}: **{m['potw']['name']}** ({m['potw']['team']})")
+    if m.get("upset"):
+        u = m["upset"]
+        lines.append(f"⚡ Biggest upset: {ping(u['winner'])[0]} beat {ping(u['loser'])[0]} ({u['chance']}% win chance)")
+    lines.append(f"<{SITE}#schedule>")
+    rids = [r for t in [m.get("champion"), *(m.get("upset") or {}).values()] if isinstance(t, str) for r in [ping(t)[1]] if r]
+    try:
+        return post(tok, channel, "\n".join(lines), png, rids)
     finally:
         os.remove(png)
 
