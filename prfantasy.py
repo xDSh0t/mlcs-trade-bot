@@ -13,7 +13,7 @@ The league lives on the website (mlcs-website.pages.dev, Power Ranking Team tab;
 config.json:
   "prt_channels": {"offers": id, "log": id, "board": id}, "prt_role": role id,
   "prt_ping_only": user id  -> test mode: nobody else is ever pinged; that user gets the pings that would go to a member.
-Test by hand:  python prfantasy.py --site http://127.0.0.1:8788/ --channel <id for every post>
+Test by hand:  python prfantasy.py --site http://127.0.0.1:8788/ --channel <id for every post> [--force-board  (post leaderboards now)]
 """
 import json
 import os
@@ -22,16 +22,24 @@ import tempfile
 import time
 import urllib.error
 import urllib.request
+import urllib.parse
 import uuid
 
 import results
 
 UA = "MLCSTradeBot (local, 1.0)"
+LINKS = "https://mlcs-website.pages.dev/"   # buttons always point at the real website
+MOCK_NOTE = chr(10) + "-# Mock for testing (made-up data)"
 BOARD_DELAY = 12 * 3600 * 1000   # leaderboard: 12 h after a fantasy week's last games (score reports usually in by then)
 
 
+def origin():
+    u = urllib.parse.urlparse(results.SITE)
+    return f"{u.scheme}://{u.netloc}"
+
+
 def site_api(tok, path, body=None):
-    req = urllib.request.Request(results.SITE.rstrip("/") + "/api/prt/" + path, data=json.dumps(body).encode() if body is not None else None,
+    req = urllib.request.Request(origin() + "/api/prt/" + path, data=json.dumps(body).encode() if body is not None else None,
                                  headers={"Authorization": "Bot " + tok, "User-Agent": UA, "content-type": "application/json"}, method="POST" if body is not None else "GET")
     with urllib.request.urlopen(req, timeout=60) as r:
         return json.load(r)
@@ -100,7 +108,7 @@ def names(ps):
 
 def compose(e, ch, cfg, periods):
     """-> (channel, text, graphic spec or None, user ids to ping, button) for one website event."""
-    d, only, site = e["data"], cfg.get("prt_ping_only"), results.SITE.rstrip("/") + "/"
+    d, only, site = e["data"], cfg.get("prt_ping_only"), LINKS
     def ping(u):   # the member this message is for
         return (f"<@{only}> (for **{u.get('name')}**)" if only != u["id"] else f"<@{only}>") if only else f"<@{u['id']}>"
     def pid(u):
@@ -147,7 +155,7 @@ def save(path, state):
         f.write("\n")
 
 
-def run(cfg, tok, api, NoAccess, guild, path, channel_override=None):
+def run(cfg, tok, api, NoAccess, guild, path, channel_override=None, force_board=False):
     ch = dict(cfg.get("prt_channels") or {})
     if not ch.get("offers") and not channel_override:
         return
@@ -171,7 +179,7 @@ def run(cfg, tok, api, NoAccess, guild, path, channel_override=None):
         try:
             if spec:
                 png, _ = graphic(spec)
-            post(tok, channel, text, png, users, button)
+            post(tok, channel, text + MOCK_NOTE * bool(channel_override), png, users, button)
             posted.append(e["id"])
             print(f"PR fantasy: posted {e['type']} #{e['id']}")
         except Exception as ex:
@@ -184,15 +192,15 @@ def run(cfg, tok, api, NoAccess, guild, path, channel_override=None):
         site_api(tok, "bot", {"ack": posted})
     # weekly leaderboard
     state, now = load(path), time.time() * 1000
-    st = json.load(urllib.request.urlopen(urllib.request.Request(results.SITE.rstrip("/") + "/api/prt/state", headers={"User-Agent": UA}), timeout=60))
+    st = json.load(urllib.request.urlopen(urllib.request.Request(origin() + "/api/prt/state", headers={"User-Agent": UA}), timeout=60))
     for p in st["periods"]:
-        if p["key"] in state["boards"] or not st["lineups"].get(p["key"]) or now < p["endAt"] + BOARD_DELAY:
+        if p["key"] in state["boards"] or not st["lineups"].get(p["key"]) or (now < p["endAt"] + BOARD_DELAY and not force_board):
             continue
         png = None
         try:
             png, meta = graphic(f"board/{p['key']}")
             lead = f" · **{meta['leader']}** leads with {meta['pts']} pts" if meta.get("leader") else ""
-            post(tok, ch["board"], f"🏆 **Leaderboard after {p['label']}**{lead}", png, [], ("Full standings on the website", results.SITE.rstrip("/") + "/#prteam/home"))
+            post(tok, ch["board"], f"🏆 **Leaderboard after {p['label']}**{lead}" + MOCK_NOTE * bool(channel_override), png, [], ("Full standings on the website", LINKS + "#prteam/home"))
             state["boards"].append(p["key"])
             save(path, state)
             print(f"PR fantasy: posted the leaderboard after {p['key']}")
@@ -209,4 +217,4 @@ if __name__ == "__main__":
     if "--site" in args:
         results.SITE = args["--site"]
     test_path = (lambda n: os.path.join(tempfile.gettempdir(), "prt-test-" + os.path.basename(n))) if "--channel" in args else bot.path
-    run(bot.load_config(), bot.token(), bot.api, bot.NoAccess, "1486451046053183621", test_path, channel_override=args.get("--channel"))
+    run(bot.load_config(), bot.token(), bot.api, bot.NoAccess, "1486451046053183621", test_path, channel_override=args.get("--channel"), force_board="--force-board" in sys.argv)
