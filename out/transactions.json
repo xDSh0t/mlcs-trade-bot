@@ -3470,5 +3470,19 @@
   "text": "@Cincinnati Aces un-tags @Mystiyz. ( Still owner )",
   "approval": "approved",
   "approved_by": "buscracker"
+ },
+ {
+  "id": "1585877476062531585",
+  "date": "2026-12-24",
+  "season": "Season 1",
+  "author": "JDS",
+  "teams": [
+   "Toronto Tempest"
+  ],
+  "players": [],
+  "kinds": [
+   "release"
+  ],
+  "text": "@Toronto Tempest drop @atootuff (banned) (free)"
  }
 ]
