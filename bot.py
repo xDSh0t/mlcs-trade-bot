@@ -396,6 +396,12 @@ def main():
             results.run(cfg, tok, api, NoAccess, GUILD, path)
         except Exception as e:
             print(f"(results skipped: {e})")
+        # 13) Power Ranking Team fantasy league: offers, trades, pickups, draft, lineups, leaderboard (from the website)
+        try:
+            import prfantasy
+            prfantasy.run(cfg, tok, api, NoAccess, GUILD, path)
+        except Exception as e:
+            print(f"(PR fantasy skipped: {e})")
     # once-a-day heartbeat so GitHub keeps the schedule switched on even when nobody trades
     write_if_changed("out/last_checked.txt", time.strftime("%Y-%m-%d", time.gmtime()) + "\n")
 

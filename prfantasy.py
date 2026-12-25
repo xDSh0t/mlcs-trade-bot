@@ -1,0 +1,212 @@
+"""Power Ranking Team fantasy league: posts what happens on the website in Discord.
+
+The league lives on the website (mlcs-website.pages.dev, Power Ranking Team tab; server = Cloudflare /api/prt). Every run this:
+  1. sends the website the current list of members with the Power Rankings Team role,
+  2. posts the website's new events, each with a graphic screenshotted from the site (#prg/...):
+       offer          -> #pr-fantasy-offers: pings whoever was offered the trade (+ link button)
+       offer_result   -> #pr-fantasy-offers: pings whoever made the offer (accepted / declined)
+       trade, pickup  -> #pr-fantasy-log, as they happen
+       draft_done     -> #pr-fantasy-log: every team after the draft
+       lineups        -> #pr-fantasy-log: everyone's locked lineup + captain at each deadline
+  3. posts the leaderboard in #pr-fantasy-board 12 hours after each fantasy week's games end.
+
+config.json:
+  "prt_channels": {"offers": id, "log": id, "board": id}, "prt_role": role id,
+  "prt_ping_only": user id  -> test mode: nobody else is ever pinged; that user gets the pings that would go to a member.
+Test by hand:  python prfantasy.py --site http://127.0.0.1:8788/ --channel <id for every post>
+"""
+import json
+import os
+import sys
+import tempfile
+import time
+import urllib.error
+import urllib.request
+import uuid
+
+import results
+
+UA = "MLCSTradeBot (local, 1.0)"
+BOARD_DELAY = 12 * 3600 * 1000   # leaderboard: 12 h after a fantasy week's last games (score reports usually in by then)
+
+
+def site_api(tok, path, body=None):
+    req = urllib.request.Request(results.SITE.rstrip("/") + "/api/prt/" + path, data=json.dumps(body).encode() if body is not None else None,
+                                 headers={"Authorization": "Bot " + tok, "User-Agent": UA, "content-type": "application/json"}, method="POST" if body is not None else "GET")
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return json.load(r)
+
+
+def avatar(u, guild, m=None):
+    if m and m.get("avatar"):
+        return f"https://cdn.discordapp.com/guilds/{guild}/users/{u['id']}/avatars/{m['avatar']}.png?size=128"
+    if u.get("avatar"):
+        return f"https://cdn.discordapp.com/avatars/{u['id']}/{u['avatar']}.png?size=128"
+    return f"https://cdn.discordapp.com/embed/avatars/{(int(u['id']) >> 22) % 6}.png"
+
+
+def role_members(api, tok, guild, role):
+    out, after = [], "0"
+    while True:
+        ms = api(f"/guilds/{guild}/members?limit=1000&after={after}", tok)
+        for m in ms:
+            if role in m.get("roles", []) and not m["user"].get("bot"):
+                u = m["user"]
+                out.append({"id": u["id"], "name": m.get("nick") or u.get("global_name") or u["username"], "avatar": avatar(u, guild, m)})
+        if len(ms) < 1000:
+            return out
+        after = ms[-1]["user"]["id"]
+
+
+def post(tok, channel, content, png, users, button=None):
+    payload = {"content": content, "allowed_mentions": {"parse": [], "users": users}}
+    if png:
+        payload["attachments"] = [{"id": 0, "filename": "prt.png"}]
+    if button:
+        payload["components"] = [{"type": 1, "components": [{"type": 2, "style": 5, "label": button[0], "url": button[1]}]}]
+    boundary = uuid.uuid4().hex
+    body = f"--{boundary}\r\nContent-Disposition: form-data; name=\"payload_json\"\r\nContent-Type: application/json\r\n\r\n{json.dumps(payload)}\r\n".encode()
+    if png:
+        body += (f"--{boundary}\r\nContent-Disposition: form-data; name=\"files[0]\"; filename=\"prt.png\"\r\nContent-Type: image/png\r\n\r\n").encode() + open(png, "rb").read() + b"\r\n"
+    body += f"--{boundary}--\r\n".encode()
+    req = urllib.request.Request(f"https://discord.com/api/v10/channels/{channel}/messages", data=body, method="POST",
+                                 headers={"Authorization": "Bot " + tok, "User-Agent": UA, "Content-Type": f"multipart/form-data; boundary={boundary}"})
+    while True:
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            if e.code == 429:
+                time.sleep(float(json.load(e).get("retry_after", 1)) + 0.2)
+                continue
+            raise RuntimeError(f"Discord {e.code}: {e.read().decode('utf-8', 'replace')[:200]}")
+
+
+def graphic(spec):
+    """Screenshot the website's #prg/<spec> graphic at its real height; returns (png path, meta)."""
+    meta = results.dom_json("prg/" + spec, "cardmeta")
+    if not meta or not meta.get("height"):
+        raise RuntimeError(f"the website didn't draw #prg/{spec}")
+    png = os.path.join(tempfile.gettempdir(), f"mlcs-prt-{uuid.uuid4().hex[:8]}.png")
+    results._run([f"--screenshot={png}"], results.SITE + "#prg/" + spec, height=meta["height"])
+    if not os.path.exists(png) or os.path.getsize(png) < 5000:
+        raise RuntimeError(f"no screenshot for #prg/{spec}")
+    return png, meta
+
+
+def names(ps):
+    return " + ".join(f"**{p['name']}**" for p in ps) or "nobody"
+
+
+def compose(e, ch, cfg, periods):
+    """-> (channel, text, graphic spec or None, user ids to ping, button) for one website event."""
+    d, only, site = e["data"], cfg.get("prt_ping_only"), results.SITE.rstrip("/") + "/"
+    def ping(u):   # the member this message is for
+        return (f"<@{only}> (for **{u.get('name')}**)" if only != u["id"] else f"<@{only}>") if only else f"<@{u['id']}>"
+    def pid(u):
+        return [only] if only else [u["id"]]
+    def nm(u):
+        return f"**{u.get('name', '?')}**"
+    t = e["type"]
+    if t == "offer":
+        return (ch["offers"], f"{ping(d['to'])} 📨 {nm(d['from'])} offered you a trade: you get {names(d['give'])}, they get {names(d['get'])}",
+                f"ev/{e['id']}", pid(d["to"]), ("Accept or decline on the website", site + "#prteam/trades"))
+    if t == "offer_result":
+        if d.get("result") == "accepted":
+            return (ch["offers"], f"{ping(d['from'])} ✅ {nm(d['to'])} accepted your trade: you get {names(d['get'])}, they get {names(d['give'])}. It's posted in <#{ch['log']}>.",
+                    None, pid(d["from"]), None)
+        return (ch["offers"], f"{ping(d['from'])} ❌ {nm(d['to'])} declined your offer ({names(d['give'])} for {names(d['get'])}).", None, pid(d["from"]),
+                ("Make another offer", site + "#prteam/trades"))
+    if t == "trade":
+        return (ch["log"], f"🔁 **Trade** · {nm(d['from'])} ⇄ {nm(d['to'])}: {nm(d['from'])} gets {names(d['get'])}, {nm(d['to'])} gets {names(d['give'])}", f"ev/{e['id']}", [], None)
+    if t == "pickup":
+        if d.get("add") and d.get("drop"):
+            text = f"➕ **Signing** · {nm(d['member'])} signed **{d['add']['name']}** and dropped **{d['drop']['name']}**"
+        elif d.get("add"):
+            text = f"➕ **Signing** · {nm(d['member'])} signed **{d['add']['name']}**"
+        else:
+            text = f"➖ **Release** · {nm(d['member'])} dropped **{d['drop']['name']}**"
+        return (ch["log"], text, f"ev/{e['id']}", [], None)
+    if t == "draft_done":
+        return (ch["log"], "📋 **The PR Team draft is done!** Here's every team. Set your starting 3 (under the 4,675 cap) and captain, then confirm your lineup on the website before the deadline.",
+                "draft", [], ("Set your lineup", site + "#prteam/team"))
+    if t == "lineups":
+        p = next((x for x in periods if x["key"] == d["week"]), {"label": d["week"]})
+        return (ch["log"], f"🔒 **{p['label']} lineups are locked** · captains score ×1.5", f"lineups/{d['week']}", [], ("Full teams on the website", site + "#prteam/home"))
+    return None
+
+
+def load(path):
+    p = path("out/prfantasy.json")
+    return json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {"boards": []}
+
+
+def save(path, state):
+    with open(path("out/prfantasy.json"), "w", encoding="utf-8", newline="\n") as f:
+        json.dump(state, f, indent=1)
+        f.write("\n")
+
+
+def run(cfg, tok, api, NoAccess, guild, path, channel_override=None):
+    ch = dict(cfg.get("prt_channels") or {})
+    if not ch.get("offers") and not channel_override:
+        return
+    if channel_override:
+        ch = {"offers": channel_override, "log": channel_override, "board": channel_override}
+    try:
+        members = role_members(api, tok, cfg.get("team_guild") or guild, cfg["prt_role"])
+        if members:
+            site_api(tok, "bot", {"members": members})
+    except Exception as ex:
+        print(f"PR fantasy: couldn't sync members: {ex}")
+    got = site_api(tok, "bot")
+    periods, posted = got.get("periods", []), []
+    for e in got.get("events", []):
+        c = compose(e, ch, cfg, periods)
+        if not c:
+            posted.append(e["id"])
+            continue
+        channel, text, spec, users, button = c
+        png = None
+        try:
+            if spec:
+                png, _ = graphic(spec)
+            post(tok, channel, text, png, users, button)
+            posted.append(e["id"])
+            print(f"PR fantasy: posted {e['type']} #{e['id']}")
+        except Exception as ex:
+            print(f"PR fantasy: couldn't post {e['type']} #{e['id']}: {ex}")
+            break   # keep the order; try again next run
+        finally:
+            if png and os.path.exists(png):
+                os.remove(png)
+    if posted:
+        site_api(tok, "bot", {"ack": posted})
+    # weekly leaderboard
+    state, now = load(path), time.time() * 1000
+    st = json.load(urllib.request.urlopen(urllib.request.Request(results.SITE.rstrip("/") + "/api/prt/state", headers={"User-Agent": UA}), timeout=60))
+    for p in st["periods"]:
+        if p["key"] in state["boards"] or not st["lineups"].get(p["key"]) or now < p["endAt"] + BOARD_DELAY:
+            continue
+        png = None
+        try:
+            png, meta = graphic(f"board/{p['key']}")
+            lead = f" · **{meta['leader']}** leads with {meta['pts']} pts" if meta.get("leader") else ""
+            post(tok, ch["board"], f"🏆 **Leaderboard after {p['label']}**{lead}", png, [], ("Full standings on the website", results.SITE.rstrip("/") + "/#prteam/home"))
+            state["boards"].append(p["key"])
+            save(path, state)
+            print(f"PR fantasy: posted the leaderboard after {p['key']}")
+        except Exception as ex:
+            print(f"PR fantasy: couldn't post the leaderboard after {p['key']}: {ex}")
+        finally:
+            if png and os.path.exists(png):
+                os.remove(png)
+
+
+if __name__ == "__main__":
+    import bot
+    args = dict(zip(sys.argv[1::2], sys.argv[2::2]))
+    if "--site" in args:
+        results.SITE = args["--site"]
+    test_path = (lambda n: os.path.join(tempfile.gettempdir(), "prt-test-" + os.path.basename(n))) if "--channel" in args else bot.path
+    run(bot.load_config(), bot.token(), bot.api, bot.NoAccess, "1486451046053183621", test_path, channel_override=args.get("--channel"))
