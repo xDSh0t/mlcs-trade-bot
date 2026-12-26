@@ -6,8 +6,8 @@ that series as Match of the Week on the Schedule, Standings, team pages, result 
 
 config.json:  "motw_channel": channel for the polls, "motw_hours": how long a poll runs (default 24),
               "team_guild": server whose team roles say which team a voter is on (default: the MLCS server).
-Match threads: when the week starts the bot also opens a thread per series in "thread_channel" (matchup, week, win chance,
-head-to-head, what to do), pinging both teams' roles when that server has them.
+Match threads: when the week starts the bot also opens a private thread per series in "thread_channel" with the league's
+match thread message, pinging both teams' roles, then edits in MLCS Caster / Officials / Staff so they're added without a ping.
 Mock now:  python motw.py --mock S1G1 <channel id> [poll hours]   (poll + match threads)
 """
 import datetime as dt
@@ -81,30 +81,45 @@ def create(tok, channel, pre, hours, mock=False):
             "ends": msg["poll"].get("expiry"), "done": False, "mock": mock}
 
 
+STAFF_ROLES = ["MLCS Caster", "MLCS Officials", "MLCS Staff"]   # added to every match thread without being pinged
+
+
+def week_title(pre):   # "S1G1" -> "Split 1 Group Stage Week 1"
+    if pre.startswith("F"):
+        return "Finals " + {"1": "Quarterfinals", "2": "Semifinals", "3": "Grand Final"}[pre[1]]
+    split = f"Split {pre[1]}"
+    return f"{split} Group Stage Week {pre[3]}" if pre[2] == "G" else f"{split} Regionals " + {"R1": "Quarterfinals", "R2": "Quarterfinals", "R3": "Semifinals", "R4": "Grand Final"}[pre[2:4]]
+
+
+def thread_text(pre, m, ping, score, staff, mock):
+    return (f"Welcome to MLCS Season 1 {week_title(pre)}\n{ping(m['a'])} Vs. {ping(m['b'])}\n\n"
+            f"This series will be a best of {m['bo']}. Replays must be submitted with a ballchasing link in {score} by the winning team's captain or owner "
+            f"by Sunday at 11:59PM EST. You must use the Team Voice Channels provided in the MLCS Server.\n\n"
+            f"PLEASE ENSURE THAT PLAYER ANONYMIZATION IS DISABLED\n\n"
+            + (staff + "\n\n" if staff else "") + "Best of Luck!" + ("\n-# Mock match thread for testing" if mock else ""))
+
+
 def threads(tok, channel, pre, mock=False, have=None):
-    """One thread per series of the week, opened with everything the two teams need (skips series in `have`)."""
+    """One private thread per series of the week. The message pings both teams (which adds them to the thread), then is
+    edited to add the MLCS Caster / Officials / Staff roles: an edit never notifies anyone, but the mention still adds
+    those roles to the thread so they can see it. Skips series in `have`."""
     ms = [m for m in matchups(pre) if m.get("a") and m.get("b") and m["key"] not in (have or {})]
     info = call(tok, "GET", f"/channels/{channel}")
-    roles = {}
+    roles, score = {}, "s1-score-reports"
     try:
         roles = {r["name"].lower(): r["id"] for r in call(tok, "GET", f"/guilds/{info['guild_id']}/roles")}
+        score = next((f"<#{c['id']}>" for c in call(tok, "GET", f"/guilds/{info['guild_id']}/channels") if c["name"] == "s1-score-reports"), score)
     except Exception:
         pass
+    sids = [roles[r.lower()] for r in STAFF_ROLES if r.lower() in roles]
+    staff = "\n".join(f"<@&{roles[r.lower()]}>" if r.lower() in roles else f"@{r}" for r in STAFF_ROLES)
     out = {}
     for m in ms:
         ping = lambda t: f"<@&{roles[t.lower()]}>" if t.lower() in roles else f"@{t}"
         rids = [roles[t.lower()] for t in (m["a"], m["b"]) if t.lower() in roles]
-        th = call(tok, "POST", f"/channels/{channel}/threads", {"name": f"{m['ab']} vs {m['bb']} · {m['tab']}"[:100], "type": 11, "auto_archive_duration": 10080})
-        c = m.get("chance") or .5
-        hg = f" (games: {m['ab']} {m['h2hGames']})" if m.get("h2hGames") else ""
-        text = (f"## ⚔️ {m['a']} vs {m['b']}\n**{week_label(pre)} · {m['slot']} · Bo{m['bo']}** · {m.get('when', '')}\n{ping(m['a'])} {ping(m['b'])}\n\n"
-                f"📊 **Win chance:** {m['ab']} {round(100 * c)}% · {m['bb']} {round(100 * (1 - c))}%\n"
-                f"🤝 **Head-to-head:** {m['h2h']}{hg}\n\n"
-                f"🗓️ **Captains:** agree on a day and time here.\n"
-                f"🏁 **After the series:** post the score and the ballchasing group in the score reports channel.\n"
-                f"🔗 <https://mlcs-website.pages.dev/#schedule> · <https://mlcs-website.pages.dev/#team/{urllib.parse.quote(m['a'])}> · <https://mlcs-website.pages.dev/#team/{urllib.parse.quote(m['b'])}>"
-                + ("\n-# Mock match thread for testing" if mock else ""))
-        call(tok, "POST", f"/channels/{th['id']}/messages", {"content": text, "allowed_mentions": {"parse": [], "roles": rids}})
+        th = call(tok, "POST", f"/channels/{channel}/threads", {"name": f"{m['ab']} vs {m['bb']} · {m['tab']}"[:100], "type": 12, "invitable": False, "auto_archive_duration": 10080})
+        msg = call(tok, "POST", f"/channels/{th['id']}/messages", {"content": thread_text(pre, m, ping, score, "", mock), "allowed_mentions": {"parse": [], "roles": rids}})
+        call(tok, "PATCH", f"/channels/{th['id']}/messages/{msg['id']}", {"content": thread_text(pre, m, ping, score, staff, mock), "allowed_mentions": {"parse": [], "roles": rids + sids}})
         out[m["key"]] = th["id"]
     print(f"Match threads: {len(out)} opened for {pre}.")
     return {"pre": pre, "channel": channel, "threads": out, "mock": mock}
