@@ -3507,5 +3507,28 @@
    "staff"
   ],
   "text": "@Houston Havoc makes @Sunk co-owner and @nybanshee captain"
+ },
+ {
+  "id": "1586473902555660521",
+  "date": "2026-12-26",
+  "season": "Season 1",
+  "author": "bus",
+  "teams": [
+   "Toronto Tempest"
+  ],
+  "players": [
+   {
+    "name": "Speedkoops",
+    "discord": "speedkoops"
+   }
+  ],
+  "kinds": [
+   "signing"
+  ],
+  "text": "@Toronto Tempest sign @Speedkoops (back in server, staff talked with him)",
+  "approval": "approved",
+  "exception": true,
+  "exception_by": "buscracker",
+  "approved_by": "buscracker"
  }
 ]
