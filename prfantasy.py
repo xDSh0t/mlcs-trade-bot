@@ -29,7 +29,7 @@ import results
 
 UA = "MLCSTradeBot (local, 1.0)"
 LINKS = "https://mlcs-website.pages.dev/"   # buttons always point at the real website
-MOCK_NOTE = chr(10) + "-# Mock for testing (made-up data)"
+MOCK_NOTE = ""   # test posts look exactly like the real ones
 EXAMPLE_NOTE = chr(10) + "-# Example post (made-up league) to show what this channel will look like. The real league starts after the draft."
 BOARD_DELAY = 12 * 3600 * 1000   # leaderboard: 12 h after a fantasy week's last games (score reports usually in by then)
 

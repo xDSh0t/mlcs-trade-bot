@@ -68,8 +68,7 @@ def create(tok, channel, pre, hours, mock=False):
         print(f"MOTW: fewer than 2 matchups known for {pre}, no poll.")
         return None
     q = f"⭐ Match of the Week · {week_label(pre)}: which match are you watching?"
-    body = {"content": f"⭐ **Match of the Week vote · {week_label(pre)}**\nVote for the match you're most hyped for. Votes for a match your own team plays in don't count."
-                       + ("\n-# Mock poll for testing" if mock else ""),
+    body = {"content": f"⭐ **Match of the Week vote · {week_label(pre)}**\nVote for the match you're most hyped for. Votes for a match your own team plays in don't count.",
             "poll": {"question": {"text": q[:300]}, "answers": [{"poll_media": {"text": f"{m['a']} vs {m['b']}"[:55]}} for m in ms],
                      "duration": int(hours), "allow_multiselect": False, "layout_type": 1},
             "allowed_mentions": {"parse": []}}
@@ -96,7 +95,7 @@ def thread_text(pre, m, ping, score, staff, mock):
             f"This series will be a best of {m['bo']}. Replays must be submitted with a ballchasing link in {score} by the winning team's captain or owner "
             f"by Sunday at 11:59PM EST. You must use the Team Voice Channels provided in the MLCS Server.\n\n"
             f"PLEASE ENSURE THAT PLAYER ANONYMIZATION IS DISABLED\n\n"
-            + (staff + "\n\n" if staff else "") + "Best of Luck!" + ("\n-# Mock match thread for testing" if mock else ""))
+            + (staff + "\n\n" if staff else "") + "Best of Luck!")
 
 
 def threads(tok, channel, pre, mock=False, have=None):
@@ -169,7 +168,7 @@ def tally(tok, e, team_guild):
     pings = " ".join(f"@{t}" for t in (best["a"], best["b"]))
     text = (f"⭐ **Match of the Week · {e['label']}**\n**{best['a']} vs {best['b']}** with **{votes.get(best['key'], 0)}** of {e['total']} votes!"
             + (f"\n-# {ignored} vote{'s' if ignored != 1 else ''} for a voter's own team's match didn't count." if ignored else "")
-            + f"\n<https://mlcs-website.pages.dev/#schedule>" + ("\n-# Mock poll for testing" if e.get("mock") else ""))
+            + f"\n<https://mlcs-website.pages.dev/#schedule>")
     call(tok, "POST", f"/channels/{e['channel']}/messages", {"content": text, "allowed_mentions": {"parse": []}, "message_reference": {"message_id": e["message"]}})
     print(f"MOTW: {e['pre']} -> {best['a']} vs {best['b']} ({votes.get(best['key'], 0)}/{e['total']}, {ignored} own-team votes left out)")
     return True
