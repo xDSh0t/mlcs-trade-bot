@@ -3373,7 +3373,7 @@
   ],
   "text": "@Las Vegas Lights drops @fondu and picks up @Cay",
   "approval": "approved",
-  "approved_by": "buscracker"
+  "approved_by": "bus"
  },
  {
   "id": "1585490204314046597",
@@ -3469,7 +3469,7 @@
   ],
   "text": "@Cincinnati Aces un-tags @Mystiyz ( Still owner )",
   "approval": "approved",
-  "approved_by": "buscracker"
+  "approved_by": "bus"
  },
  {
   "id": "1585877476062531585",
@@ -3528,7 +3528,7 @@
   "text": "@Toronto Tempest sign @Speedkoops (back in server, staff talked with him)",
   "approval": "approved",
   "exception": true,
-  "exception_by": "buscracker",
-  "approved_by": "buscracker"
+  "exception_by": "bus",
+  "approved_by": "bus"
  }
 ]
