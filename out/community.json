@@ -1,1 +1,15 @@
-[]
+[
+ {
+  "id": "1586586764435529899",
+  "kind": "power_rankings",
+  "channel": "1585453324709269524",
+  "guild": "1486451046053183621",
+  "att": "1586586764133404752",
+  "time": "2026-12-27T03:29:21.998000+00:00",
+  "user": "1105181330339266581",
+  "name": "JAX | ivy",
+  "username": "ivykillerr",
+  "avatar": "https://cdn.discordapp.com/avatars/1105181330339266581/ebed6c24381cb9e1c98052fbba4396aa.png?size=64",
+  "payload": "pr;POST-DRAFT;DES,TOR,NY,CHC,CLE,VAN,SED,SD,OKC,JAX,PHI,CIN,LA,HOU,NO,LV"
+ }
+]
