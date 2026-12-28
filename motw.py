@@ -102,8 +102,10 @@ def threads(tok, channel, pre, mock=False, have=None):
     """One private thread per series of the week. The message pings both teams (which adds them to the thread), then is
     edited to add the MLCS Caster / Officials / Staff roles: an edit never notifies anyone, but the mention still adds
     those roles to the thread so they can see it. Skips series in `have`."""
+    import results
     ms = [m for m in matchups(pre) if m.get("a") and m.get("b") and m["key"] not in (have or {})]
     info = call(tok, "GET", f"/channels/{channel}")
+    test = str(channel) == str(results._cfg().get("test_channel") or "")
     roles, score = {}, "s1-score-reports"
     try:
         roles = {r["name"].lower(): r["id"] for r in call(tok, "GET", f"/guilds/{info['guild_id']}/roles")}
@@ -114,11 +116,13 @@ def threads(tok, channel, pre, mock=False, have=None):
     staff = "\n".join(f"<@&{roles[r.lower()]}>" if r.lower() in roles else f"@{r}" for r in STAFF_ROLES)
     out = {}
     for m in ms:
-        ping = lambda t: f"<@&{roles[t.lower()]}>" if t.lower() in roles else f"@{t}"
+        ping = lambda t: f"<@&{roles[t.lower()]}>" if t.lower() in roles and not test else f"@{t}"
         rids = [roles[t.lower()] for t in (m["a"], m["b"]) if t.lower() in roles]
         th = call(tok, "POST", f"/channels/{channel}/threads", {"name": f"{m['ab']} vs {m['bb']} · {m['tab']}"[:100], "type": 12, "invitable": False, "auto_archive_duration": 10080})
-        msg = call(tok, "POST", f"/channels/{th['id']}/messages", {"content": thread_text(pre, m, ping, score, "", mock), "allowed_mentions": {"parse": [], "roles": rids}})
-        call(tok, "PATCH", f"/channels/{th['id']}/messages/{msg['id']}", {"content": thread_text(pre, m, ping, score, staff, mock), "allowed_mentions": {"parse": [], "roles": rids + sids}})
+        text, allowed = results.test_safe(channel, thread_text(pre, m, ping, score, "", mock), rids)
+        msg = call(tok, "POST", f"/channels/{th['id']}/messages", {"content": text, "allowed_mentions": allowed})
+        if not test:   # in the test channel only the test people are added, never the staff roles
+            call(tok, "PATCH", f"/channels/{th['id']}/messages/{msg['id']}", {"content": thread_text(pre, m, ping, score, staff, mock), "allowed_mentions": {"parse": [], "roles": rids + sids}})
         out[m["key"]] = th["id"]
     print(f"Match threads: {len(out)} opened for {pre}.")
     return {"pre": pre, "channel": channel, "guild": info.get("guild_id"), "threads": out, "mock": mock}

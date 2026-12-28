@@ -113,6 +113,29 @@ def entry(msg_id, time, author, content, mentions, roles=(), names=None):
             "teams": teams, "players": players, "kinds": kinds, "text": text}
 
 
+# a player written as plain text instead of a ping, because they left the server or were banned and can't be pinged
+PLAIN = re.compile(r"\b(?:drops?|releases?|cuts?|waives?|un-?tags?|signs?|picks? ?up)\s+@?([A-Za-z0-9_.\-]{2,32})", re.I)
+NOT_NAME = {"as", "a", "the", "from", "to", "and", "player", "players", "him", "her", "them", "their", "his", "out", "off", "up"}
+
+
+def plain_players(e, names=None):
+    """Adds the players a roster move names without a ping ("@Team drops speedykoops (left the server)",
+    "drop @atootuff (banned)"), matched to their sheet name when the hub knows them (typos allowed)."""
+    import difflib
+    names = names or {}
+    if e.get("players") or not set(e.get("kinds") or []) & {"release", "signing"}:
+        return e
+    teams = {t.lower() for t in TEAMS + list(ALIASES)}
+    by = {**{k.lower(): v for k, v in names.items()}, **{v.lower(): v for v in names.values()}}
+    for m in PLAIN.finditer(e["text"]):
+        tok = m.group(1).strip(".-")
+        if tok.lower() in NOT_NAME or tok.lower() in teams or any(t.startswith(tok.lower() + " ") for t in teams):
+            continue
+        hit = by.get(tok.lower()) or next(iter(by[k] for k in difflib.get_close_matches(tok.lower(), list(by), 1, 0.85)), None)
+        e["players"].append({"name": hit or tok, "discord": tok, "unpinged": True})
+    return e
+
+
 def from_export(path, names=None):
     d = json.load(open(path, encoding="utf-8"))
     out = []

@@ -363,15 +363,18 @@ def main():
             staff.run(cfg, tok, api, NoAccess, GUILD, path)
         except Exception as e:
             print(f"(staff tools skipped: {e})")
-        new = transactions.from_api(RAW, roles, hub)
+        new = [transactions.plain_players(e, hub) for e in transactions.from_api(RAW, roles, hub)]
         check_approvals(new, roles, tok, cfg)
         hist = transactions.merge(old, new)
         for e in hist:   # dates in US Eastern time (older entries were saved with the UTC date)
             e["date"] = transactions.et_date(e["id"])
         # a drop because the player left the server is an exception on its own (no roster move used, allowed outside a window)
         for e in hist:
+            transactions.plain_players(e, hub)   # players who left / were banned are written without a ping
             if not e.get("exception") and "release" in e["kinds"] and re.search(r"\bleft (the )?(server|discord|league)\b", e["text"], re.I):
                 e["exception"], e["exception_note"] = True, "Player left the server"
+            elif not e.get("exception") and "release" in e["kinds"] and re.search(r"\bbanned\b", e["text"], re.I):
+                e["exception"], e["exception_note"] = True, "Player was banned"
         # exceptions listed in config.json by message id: {"<message id>": "reason"}
         for e in hist:
             reason = (cfg.get("exceptions") or {}).get(e["id"])

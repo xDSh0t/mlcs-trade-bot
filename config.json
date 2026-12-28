@@ -22,8 +22,8 @@
     "vods": "1524307499325325334"
   },
   "score_channel": "1561539552256983110",
-  "motw_channel": "1585593480170963045",
-  "thread_channel": "1585593480170963045",
+  "motw_channel": "1586234207326306445",
+  "thread_channel": "1586234207326306445",
   "motw_hours": 24,
   "team_guild": "1486451046053183621",
   "prt_channels": {
@@ -34,6 +34,11 @@
   "prt_role": "1515125624795299952",
   "prt_ping_only": "1006013749716590652",
   "prt_announcements": "1585807604683382924",
-  "staff_test_channel": "1585593480170963045",
-  "staff_post_channel": ""
+  "staff_test_channel": "1586234207326306445",
+  "staff_post_channel": "",
+  "test_channel": "1586234207326306445",
+  "test_pings": [
+    "1006013749716590652",
+    "1042636885924778064"
+  ]
 }

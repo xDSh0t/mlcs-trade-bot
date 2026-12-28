@@ -61,14 +61,35 @@ def screenshot(key, png):
         raise RuntimeError(f"no screenshot for {key}")
 
 
+def _cfg():
+    try:
+        return json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "config.json"), encoding="utf-8"))
+    except Exception:
+        return {}
+
+
+def test_safe(channel, content, role_ids, names=None):
+    """In the test channel (config "test_channel") nothing but the people in "test_pings" can ever be pinged: role
+    mentions become plain text and those people are mentioned instead (which also adds them to a private thread).
+    Returns (content, allowed_mentions)."""
+    cfg = _cfg()
+    if not channel or str(channel) != str(cfg.get("test_channel") or ""):
+        return content, {"parse": [], "roles": list(role_ids)}
+    users = [str(u) for u in cfg.get("test_pings") or []]
+    content = re.sub(r"<@&(\d+)>", lambda x: "@" + (names or {}).get(x.group(1), "team"), content)
+    content = re.sub(r"<@!?(\d+)>", lambda x: x.group(0) if x.group(1) in users else "@someone", content)
+    return content + "\n-# 🧪 test · " + " ".join(f"<@{u}>" for u in users), {"parse": [], "users": users}
+
+
 def team_ping(team, roles):
     rid = next((i for i, n in roles.items() if n.strip().lower() == team.lower()), None)
     return (f"<@&{rid}>", rid) if rid else (f"@{team}", None)
 
 
-def post(tok, channel, content, png, role_ids):
+def post(tok, channel, content, png, role_ids, names=None):
     boundary = uuid.uuid4().hex
-    payload = json.dumps({"content": content, "allowed_mentions": {"parse": [], "roles": role_ids},
+    content, allowed = test_safe(channel, content, role_ids, names)
+    payload = json.dumps({"content": content, "allowed_mentions": allowed,
                           "attachments": [{"id": 0, "filename": "result.png"}]})
     body = (f"--{boundary}\r\nContent-Disposition: form-data; name=\"payload_json\"\r\nContent-Type: application/json\r\n\r\n{payload}\r\n"
             f"--{boundary}\r\nContent-Disposition: form-data; name=\"files[0]\"; filename=\"result.png\"\r\nContent-Type: image/png\r\n\r\n").encode() \
@@ -93,7 +114,7 @@ def post_result(key, channel, tok, roles, note=None):
     png = os.path.join(tempfile.gettempdir(), f"mlcs-{key}.png")
     screenshot(key, png)
     try:
-        return post(tok, channel, text, png, [r for r in (rw, rl) if r])
+        return post(tok, channel, text, png, [r for r in (rw, rl) if r], roles)
     finally:
         os.remove(png)
 
@@ -119,7 +140,7 @@ def post_recap(pre, channel, tok, roles, note=None):
     lines.append(f"<{SITE}#schedule>")
     rids = [r for t in [m.get("champion"), *(m.get("upset") or {}).values()] if isinstance(t, str) for r in [ping(t)[1]] if r]
     try:
-        return post(tok, channel, "\n".join(lines), png, rids)
+        return post(tok, channel, "\n".join(lines), png, rids, roles)
     finally:
         os.remove(png)
 
