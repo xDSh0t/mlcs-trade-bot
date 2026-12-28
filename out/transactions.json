@@ -159,7 +159,13 @@
   "teams": [
    "Las Vegas Lights"
   ],
-  "players": [],
+  "players": [
+   {
+    "name": "tomzz",
+    "discord": "tomzz",
+    "unpinged": true
+   }
+  ],
   "kinds": [
    "release"
   ],
@@ -2171,7 +2177,13 @@
   "teams": [
    "Oklahoma City Bison"
   ],
-  "players": [],
+  "players": [
+   {
+    "name": "spiritz",
+    "discord": "spiritz",
+    "unpinged": true
+   }
+  ],
   "kinds": [
    "release"
   ],
@@ -2698,7 +2710,13 @@
   "teams": [
    "Cincinnati Aces"
   ],
-  "players": [],
+  "players": [
+   {
+    "name": "guacmanjon",
+    "discord": "guacmanjon",
+    "unpinged": true
+   }
+  ],
   "kinds": [
    "release"
   ],
@@ -3383,13 +3401,21 @@
   "teams": [
    "New Orleans Krewe"
   ],
-  "players": [],
+  "players": [
+   {
+    "name": "jkn",
+    "discord": "jkn",
+    "unpinged": true
+   }
+  ],
   "kinds": [
    "release"
   ],
   "text": "@New Orleans Krewe drops jkn as a player (left the server)",
+  "approval": "approved",
   "exception": true,
-  "exception_note": "Player left the server"
+  "exception_by": "bus",
+  "approved_by": "bus"
  },
  {
   "id": "1585493292861104189",
@@ -3399,13 +3425,21 @@
   "teams": [
    "Toronto Tempest"
   ],
-  "players": [],
+  "players": [
+   {
+    "name": "Speedkoops",
+    "discord": "speedykoops",
+    "unpinged": true
+   }
+  ],
   "kinds": [
    "release"
   ],
   "text": "@Toronto Tempest drops speedykoops as a player (left the server)",
+  "approval": "approved",
   "exception": true,
-  "exception_note": "Player left the server"
+  "exception_by": "bus",
+  "approved_by": "bus"
  },
  {
   "id": "1585502820314910775",
@@ -3479,11 +3513,21 @@
   "teams": [
    "Toronto Tempest"
   ],
-  "players": [],
+  "players": [
+   {
+    "name": "atootuff",
+    "discord": "atootuff",
+    "unpinged": true
+   }
+  ],
   "kinds": [
    "release"
   ],
-  "text": "@Toronto Tempest drop @atootuff (banned) (free)"
+  "text": "@Toronto Tempest drop @atootuff (banned) (free)",
+  "approval": "approved",
+  "exception": true,
+  "exception_by": "Mystiyz",
+  "approved_by": "Mystiyz"
  },
  {
   "id": "1586097935903629453",
