@@ -80,7 +80,7 @@ def post(tok, channel, content, png, role_ids):
         return json.load(r)
 
 
-def post_result(key, channel, tok, roles):
+def post_result(key, channel, tok, roles, note=None):
     m = dom_json("card/" + key, "cardmeta")
     if not m or not m.get("winner"):
         raise RuntimeError(f"the website has no finished series {key}")
@@ -89,7 +89,7 @@ def post_result(key, channel, tok, roles):
     (pw, rw), (pl, rl) = team_ping(w, roles), team_ping(l, roles)
     mvp = f" · MVP: **{m['mvp']['name']}**" if m.get("mvp") else ""
     head = "🏆" if m.get("final") else "🏁"
-    text = f"{head} **Final · {m['label']}**\n{pw} **{hi}-{lo}** {pl}{mvp}\n<{SITE}#series/{key}>"
+    text = f"{head} **Final · {m['label']}**\n{pw} **{hi}-{lo}** {pl}{mvp}" + (f"\n{note}" if note else "") + f"\n<{SITE}#series/{key}>"
     png = os.path.join(tempfile.gettempdir(), f"mlcs-{key}.png")
     screenshot(key, png)
     try:
@@ -98,7 +98,7 @@ def post_result(key, channel, tok, roles):
         os.remove(png)
 
 
-def post_recap(pre, channel, tok, roles):
+def post_recap(pre, channel, tok, roles, note=None):
     """The weekly recap graphic (#recap/<week>), sized to its content, with a short summary line."""
     m = dom_json("recap/" + pre, "cardmeta")
     if not m or not m.get("height"):
@@ -114,6 +114,8 @@ def post_recap(pre, channel, tok, roles):
     if m.get("upset"):
         u = m["upset"]
         lines.append(f"⚡ Biggest upset: {ping(u['winner'])[0]} beat {ping(u['loser'])[0]} ({u['chance']}% win chance)")
+    if note:   # a line staff added on the website
+        lines.append(note)
     lines.append(f"<{SITE}#schedule>")
     rids = [r for t in [m.get("champion"), *(m.get("upset") or {}).values()] if isinstance(t, str) for r in [ping(t)[1]] if r]
     try:

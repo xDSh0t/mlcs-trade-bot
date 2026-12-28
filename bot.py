@@ -159,6 +159,16 @@ def check_approvals(entries, roles, tok, cfg):
                 if who:
                     e["exception"], e["exception_by"] = True, who
                     e["approval"], e["approved_by"] = "approved", e.get("approved_by") or who
+    # approvals / exceptions staff made on the website (the bot reacted for them; see staff.py)
+    web = json.load(open(path("out/staff_reacts.json"), encoding="utf-8")) if os.path.exists(path("out/staff_reacts.json")) else {}
+    for e in entries:
+        w = web.get(e["id"])
+        if not w or e.get("approval") is None:
+            continue
+        if w.get("exception") and not e.get("exception"):
+            e["exception"], e["exception_by"] = True, w["exception"]
+        if e["approval"] != "approved" and (w.get("approve") or w.get("exception")):
+            e["approval"], e["approved_by"] = "approved", w.get("approve") or w.get("exception")
     pend = [e for e in entries if e.get("approval") == "pending"]
     if pend:
         print(f"{len(pend)} roster move(s) waiting for an MLCS Staff logo reaction:")
@@ -347,6 +357,12 @@ def main():
     if RAW:
         old = json.load(open(path("out/transactions.json"), encoding="utf-8")) if os.path.exists(path("out/transactions.json")) else []
         hub = hub_names()
+        # 6a) staff actions from the website (approve / exception reactions, delete a match thread, bot posts)
+        try:
+            import staff
+            staff.run(cfg, tok, api, NoAccess, GUILD, path)
+        except Exception as e:
+            print(f"(staff tools skipped: {e})")
         new = transactions.from_api(RAW, roles, hub)
         check_approvals(new, roles, tok, cfg)
         hist = transactions.merge(old, new)

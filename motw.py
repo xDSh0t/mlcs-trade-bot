@@ -121,7 +121,7 @@ def threads(tok, channel, pre, mock=False, have=None):
         call(tok, "PATCH", f"/channels/{th['id']}/messages/{msg['id']}", {"content": thread_text(pre, m, ping, score, staff, mock), "allowed_mentions": {"parse": [], "roles": rids + sids}})
         out[m["key"]] = th["id"]
     print(f"Match threads: {len(out)} opened for {pre}.")
-    return {"pre": pre, "channel": channel, "threads": out, "mock": mock}
+    return {"pre": pre, "channel": channel, "guild": info.get("guild_id"), "threads": out, "mock": mock}
 
 
 def team_of(tok, guild, uid, roles, cache):
@@ -185,10 +185,26 @@ def save(path, state):
         f.write("\n")
 
 
+def staff_dates():
+    """Week starts MLCS Staff set on the website (Staff > Dates); the calendar above fills the rest."""
+    import results
+    u = urllib.parse.urlparse(results.SITE)
+    try:
+        req = urllib.request.Request(f"{u.scheme}://{u.netloc}/api/staff/dates", headers={"User-Agent": "MLCSTradeBot (local, 1.0)"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            weeks = json.load(r).get("weeks") or {}
+        for k in WEEK_START:
+            if isinstance(weeks.get(k), str) and len(weeks[k]) == 10:
+                WEEK_START[k] = weeks[k]
+    except Exception as e:
+        print(f"MOTW: staff dates unavailable, using the built-in calendar ({e})")
+
+
 def run(cfg, tok, api, NoAccess, guild, path):
     channel = cfg.get("motw_channel")
     if not channel:
         return
+    staff_dates()
     state, changed = load(path), False
     team_guild = cfg.get("team_guild") or MLCS_GUILD
     for e in state["weeks"].values():   # finished polls: count + announce

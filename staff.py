@@ -1,0 +1,187 @@
+"""MLCS Staff tools on the website: what staff ask for there, done in Discord by the bot.
+
+The website (Staff section, server = Cloudflare /api/staff) keeps a list of staff actions. Every run this picks up the new ones:
+  react          approve a roster move (react :MLCSLogoS1:) or mark it an exception (react 🆓) in #transactions
+  delete_thread  delete a match thread (staff can only delete them; the bot opens them at week start, see motw.py)
+  post           post a weekly recap, a result card or a player ranking graphic (screenshotted from the website)
+and tells the website how each one went (shown next to the button, with the staff member's name).
+
+Approvals made this way are saved in out/staff_reacts.json so bot.py counts them as MLCS Staff approvals.
+
+config.json:
+  "staff_test_channel": channel id -> TEST MODE: nothing touches the real channels. Approvals are shown as a copy of the
+                        roster move in this channel with the bot's reaction on it; posts go here too.
+  "staff_post_channel": where posts go when not in test mode.
+Match threads are deleted wherever they are (they live in motw.py's "thread_channel").
+Test by hand:  python staff.py --site http://127.0.0.1:8788/
+"""
+import json
+import os
+import sys
+import tempfile
+import urllib.error
+import urllib.parse
+import urllib.request
+
+import results
+
+UA = "MLCSTradeBot (local, 1.0)"
+API = "https://discord.com/api/v10"
+LOGO = "MLCSLogoS1:1585445746864296118"
+MLCS_GUILD = "1486451046053183621"
+
+
+def origin():
+    u = urllib.parse.urlparse(results.SITE)
+    return f"{u.scheme}://{u.netloc}"
+
+
+def site_api(tok, body=None):
+    req = urllib.request.Request(origin() + "/api/staff/bot", data=json.dumps(body).encode() if body is not None else None,
+                                 headers={"Authorization": "Bot " + tok, "User-Agent": UA, "content-type": "application/json"}, method="POST" if body is not None else "GET")
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return json.load(r)
+
+
+def call(tok, method, route, body=None):
+    data = json.dumps(body).encode() if body is not None else None
+    req = urllib.request.Request(API + route, data=data, method=method, headers={"Authorization": "Bot " + tok, "User-Agent": UA, **({"Content-Type": "application/json"} if data else {})})
+    import time
+    for _ in range(5):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                t = r.read()
+                return json.loads(t) if t else None
+        except urllib.error.HTTPError as e:
+            if e.code == 429:
+                time.sleep(float(json.load(e).get("retry_after", 1)) + .3)
+                continue
+            raise
+
+
+def react(tok, ch, msg, kind):
+    emoji = urllib.parse.quote(LOGO if kind == "approve" else "🆓")
+    call(tok, "PUT", f"/channels/{ch}/messages/{msg}/reactions/{emoji}/@me")
+
+
+def load_json(path, name, default):
+    p = path(name)
+    return json.load(open(p, encoding="utf-8")) if os.path.exists(p) else default
+
+
+def save_json(path, name, data):
+    with open(path(name), "w", encoding="utf-8", newline="\n") as f:
+        json.dump(data, f, indent=1, ensure_ascii=False)
+        f.write("\n")
+
+
+def do_react(a, tok, test, path):
+    d, by = a["data"], a["by_name"]
+    if test:   # a copy of the roster move in the test channel, with the reaction the real one would get
+        link = f"https://discord.com/channels/{MLCS_GUILD}/{d['channel']}/{d['message']}"
+        verb = "approved" if d["kind"] == "approve" else "marked as an exception (🆓)"
+        quoted = "\n".join("> " + x for x in (d.get("text") or "").splitlines()[:6])
+        m = call(tok, "POST", f"/channels/{test}/messages", {"content": f"🧪 **Test:** **{by}** {verb} this roster move on the website\n{quoted}\n<{link}>",
+                                                            "allowed_mentions": {"parse": []}})
+        react(tok, test, m["id"], d["kind"])
+        return "Test mode: shown in the test channel (the real move wasn't touched)"
+    react(tok, d["channel"], d["message"], d["kind"])
+    done = load_json(path, "out/staff_reacts.json", {})
+    done.setdefault(d["message"], {})[d["kind"]] = by
+    save_json(path, "out/staff_reacts.json", done)
+    return "Reacted in #transactions"
+
+
+def do_delete(a, tok, path):
+    d = a["data"]
+    try:
+        call(tok, "DELETE", f"/channels/{d['thread']}")
+        res = "Thread deleted"
+    except urllib.error.HTTPError as e:
+        if e.code != 404:
+            raise
+        res = "The thread was already gone"
+    state = load_json(path, "out/motw.json", {"weeks": {}})
+    for wk in (state.get("threads") or {}).values():   # remembered, so the bot never opens it again
+        if d["key"] in (wk.get("threads") or {}) and d["key"] not in wk.setdefault("deleted", []):
+            wk["deleted"].append(d["key"])
+            save_json(path, "out/motw.json", state)
+    return res
+
+
+def post_pprank(key, channel, tok, label, note):
+    m = results.dom_json(key, "cardmeta") or {}
+    png = os.path.join(tempfile.gettempdir(), "mlcs-pprank.png")
+    results._run([f"--screenshot={png}"], results.SITE + "#" + key, height=m.get("height") or 900)
+    if not os.path.exists(png) or os.path.getsize(png) < 5000:
+        raise RuntimeError("no screenshot of the player rankings")
+    try:
+        return results.post(tok, channel, f"📊 **{m.get('label') or label}**" + (f"\n{note}" if note else ""), png, [])
+    finally:
+        os.remove(png)
+
+
+def do_post(a, tok, channel, roles):
+    d = a["data"]
+    if d["what"] == "recap":
+        results.post_recap(d["key"], channel, tok, roles, d.get("note"))
+    elif d["what"] == "card":
+        results.post_result(d["key"], channel, tok, roles, d.get("note"))
+    elif d["what"] == "pprank":
+        post_pprank(d["key"], channel, tok, d.get("label") or "Player rankings", d.get("note"))
+    else:
+        raise RuntimeError("unknown post")
+    return "Posted"
+
+
+def run(cfg, tok, api, NoAccess, guild, path):
+    test = cfg.get("staff_test_channel")
+    channel = test or cfg.get("staff_post_channel")
+    try:
+        got = site_api(tok)
+    except Exception as e:
+        print(f"Staff: couldn't reach the website ({e})")
+        return
+    info = {"test": bool(test)}
+    roles = {}
+    if channel:
+        try:
+            ch = call(tok, "GET", f"/channels/{channel}")
+            info["post_channel"] = ch.get("name", "")
+            g = call(tok, "GET", f"/guilds/{ch['guild_id']}")
+            info["post_guild"] = g.get("name", "")
+            roles = {r["id"]: r["name"] for r in call(tok, "GET", f"/guilds/{ch['guild_id']}/roles")}
+        except Exception as e:
+            print(f"Staff: can't see the post channel {channel} ({e})")
+    done = []
+    for a in got.get("actions", []):
+        try:
+            if a["type"] == "react":
+                res = do_react(a, tok, test, path)
+            elif a["type"] == "delete_thread":
+                res = do_delete(a, tok, path)
+            elif a["type"] == "post":
+                if not channel:
+                    raise RuntimeError("no post channel set (config staff_post_channel)")
+                res = do_post(a, tok, channel, roles)
+            else:
+                raise RuntimeError(f"unknown action {a['type']}")
+            done.append({"id": a["id"], "ok": True, "result": res})
+            print(f"Staff: {a['type']} #{a['id']} by {a['by_name']}: {res}")
+        except Exception as e:
+            done.append({"id": a["id"], "ok": False, "result": f"Failed: {e}"[:300]})
+            print(f"Staff: {a['type']} #{a['id']} failed: {e}")
+    try:
+        site_api(tok, {"done": done, "info": info})
+    except Exception as e:
+        print(f"Staff: couldn't report back to the website ({e})")
+
+
+if __name__ == "__main__":
+    if "--site" in sys.argv:
+        results.SITE = sys.argv[sys.argv.index("--site") + 1]
+        import bot
+        here = bot.path
+        run(bot.load_config(), bot.token(), bot.api, bot.NoAccess, None, here)
+    else:
+        print(__doc__)
