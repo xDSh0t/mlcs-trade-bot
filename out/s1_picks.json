@@ -562,5 +562,7 @@
   }
  ],
  "trades": [],
- "warnings": []
+ "warnings": [
+  "[2026-12-28 msg 1586960906783432855] skipped (season 2): TOR S2 R2"
+ ]
 }

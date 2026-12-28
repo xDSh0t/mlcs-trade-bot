@@ -118,7 +118,7 @@
    "label": "TOR RD2",
    "round": 2,
    "original": "Toronto Tempest",
-   "owner": "Toronto Tempest"
+   "owner": "Cincinnati Aces"
   },
   {
    "label": "CLE RD2",
@@ -625,6 +625,14 @@
    "from": "Cincinnati Aces",
    "to": "San Diego Sol",
    "text": "cincinatti s2 r5"
+  },
+  {
+   "message_id": "1586960906783432855",
+   "date": "2026-12-27",
+   "pick": "TOR RD2",
+   "from": "Toronto Tempest",
+   "to": "Cincinnati Aces",
+   "text": "TOR S2 R2"
   }
  ]
 }

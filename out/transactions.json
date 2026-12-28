@@ -3530,5 +3530,28 @@
   "exception": true,
   "exception_by": "bus",
   "approved_by": "bus"
+ },
+ {
+  "id": "1586960906783432855",
+  "date": "2026-12-27",
+  "season": "Season 1",
+  "author": "JDS",
+  "teams": [
+   "Toronto Tempest",
+   "Cincinnati Aces"
+  ],
+  "players": [
+   {
+    "name": "Tank",
+    "discord": "tankohhh"
+   }
+  ],
+  "kinds": [
+   "trade",
+   "picks"
+  ],
+  "text": "@Toronto Tempest Receive @Tank\n@Cincinnati Aces Receive TOR S2 R2",
+  "approval": "approved",
+  "approved_by": "Mystiyz"
  }
 ]
