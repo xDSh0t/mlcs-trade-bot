@@ -21,7 +21,7 @@ import tempfile
 import urllib.request
 import uuid
 
-SITE = "https://mlcs-website.pages.dev/"
+SITE = os.environ.get("MLCS_SITE") or "https://mlcs-website.pages.dev/"   # MLCS_SITE: test against another copy
 MAX_PER_RUN = 6
 
 
@@ -73,7 +73,7 @@ def test_safe(channel, content, role_ids, names=None):
     mentions become plain text and those people are mentioned instead (which also adds them to a private thread).
     Returns (content, allowed_mentions)."""
     cfg = _cfg()
-    if not channel or str(channel) != str(cfg.get("test_channel") or ""):
+    if not channel or str(channel) not in {str(c) for c in [cfg.get("test_channel"), *(cfg.get("test_channels") or [])] if c}:
         return content, {"parse": [], "roles": list(role_ids)}
     users = [str(u) for u in cfg.get("test_pings") or []]
     content = re.sub(r"<@&(\d+)>", lambda x: "@" + (names or {}).get(x.group(1), "team"), content)
@@ -145,6 +145,79 @@ def post_recap(pre, channel, tok, roles, note=None):
         os.remove(png)
 
 
+# ---- text posts: the website writes the post ("text" in #cardmeta) with team tokens, filled in here with the
+# MLCS server's team emojis and team role pings: {{T:Team}} = emoji + ping, {{N:Team}} = emoji + **Team**, {{e:Team}} = emoji
+API = "https://discord.com/api/v10"
+MLCS_GUILD = "1486451046053183621"
+EMOJI_ALIAS = {"Chicago Union": "ChicagoFlamesMLCS", "Los Angeles Devils": "LosAngelesPulseMLCS", "Oklahoma City Bison": "OKCBisonMLCS"}
+
+
+def team_emojis(tok):
+    req = urllib.request.Request(f"{API}/guilds/{MLCS_GUILD}/emojis", headers={"Authorization": "Bot " + tok, "User-Agent": "MLCSTradeBot (local, 1.0)"})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            by = {e["name"].lower(): f"<{'a' if e.get('animated') else ''}:{e['name']}:{e['id']}>" for e in json.load(r)}
+    except Exception as e:
+        print(f"(no team emojis: {e})")
+        return lambda team: ""
+    return lambda team: by.get((EMOJI_ALIAS.get(team) or re.sub(r"[^A-Za-z]", "", team) + "MLCS").lower(), "")
+
+
+def fill_text(text, roles, emoji):
+    """-> (content, role ids pinged)"""
+    pinged = []
+
+    def one(m):
+        kind, team = m.group(1), m.group(2)
+        e = emoji(team)
+        if kind == "e":
+            return e or f"**{team}**"
+        if kind == "T":
+            rid = next((i for i, n in roles.items() if n.strip().lower() == team.lower()), None)
+            if rid:
+                pinged.append(rid)
+                return f"{e} <@&{rid}>".strip()
+        return f"{e} **{team}**".strip()
+    return re.sub(r"\{\{([TNe]):([^}]+)\}\}", one, text), pinged
+
+
+def post_text(tok, channel, text, roles, emoji=None):
+    """Posts the website's text version, split to stay under Discord's 2000 characters (between sections where it can)."""
+    content, rids = fill_text(text, roles, emoji or team_emojis(tok))
+    parts, cur = [], ""
+    for sec in content.split("\n\n"):
+        for i, ln in enumerate([sec] if len(sec) <= 1900 else sec.split("\n")):
+            if cur and len(cur) + len(ln) + 2 > 1900:
+                parts.append(cur); cur = ""
+            cur += ("\n\n" if i == 0 else "\n") + ln if cur else ln
+    parts.append(cur)
+    out = []
+    for i, part in enumerate(parts):
+        body, allowed = test_safe(channel, part, rids if i == 0 else [], roles)
+        if i:   # only the first message pings
+            body = body.split("\n-# 🧪 test ·")[0]
+            allowed = {"parse": []}
+        req = urllib.request.Request(f"{API}/channels/{channel}/messages", data=json.dumps({"content": body, "allowed_mentions": allowed}).encode(), method="POST",
+                                     headers={"Authorization": "Bot " + tok, "User-Agent": "MLCSTradeBot (local, 1.0)", "Content-Type": "application/json"})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            out.append(json.load(r))
+    return out
+
+
+def post_result_text(key, channel, tok, roles):
+    m = dom_json("card/" + key, "cardmeta")
+    if not m or not m.get("text"):
+        raise RuntimeError(f"the website has no result for {key}")
+    return post_text(tok, channel, m["text"], roles)
+
+
+def post_recap_text(pre, channel, tok, roles, note=None):
+    m = dom_json("recap/" + pre, "cardmeta")
+    if not m or not m.get("text"):
+        raise RuntimeError(f"the website has no recap for {pre}")
+    return post_text(tok, channel, m["text"] + (f"\n{note}" if note else ""), roles)
+
+
 def run(cfg, tok, api, NoAccess, guild, path):
     channel = cfg.get("results_channel")
     if not channel:
@@ -178,7 +251,13 @@ def run(cfg, tok, api, NoAccess, guild, path):
 
 
 if __name__ == "__main__":
-    if len(sys.argv) == 4 and sys.argv[1] == "--test":
+    if len(sys.argv) == 4 and sys.argv[1] in ("--text-card", "--text-recap"):   # text post test: python results.py --text-card S0-P3-S1 <channel>
+        import bot
+        tok = bot.token()
+        roles = {r["id"]: r["name"] for r in bot.api(f"/guilds/{MLCS_GUILD}/roles", tok)}   # team roles live in the MLCS server
+        msgs = (post_result_text if sys.argv[1] == "--text-card" else post_recap_text)(sys.argv[2], sys.argv[3], tok, roles)
+        print("Posted", [m["id"] for m in msgs])
+    elif len(sys.argv) == 4 and sys.argv[1] == "--test":
         import bot
         tok = bot.token()
         info = bot.api(f"/channels/{sys.argv[3]}", tok)
