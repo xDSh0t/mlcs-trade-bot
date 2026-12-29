@@ -7,7 +7,34 @@ Test by hand:  python members.py
 """
 import json
 import os
+import re
 import time
+import unicodedata
+
+
+def norm(s):
+    """'LĘMŲR' -> 'lemur', '_.sakuta_.' -> 'sakuta': letters and numbers only, accents dropped."""
+    s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]", "", s)
+
+
+def names_of(m):
+    """Every way a member can be written: username, display name, nickname and the name part of "TEAM | Name"."""
+    u, nick = m["user"], m.get("nick") or ""
+    out = {norm(u["username"]), norm(u.get("global_name")), norm(nick), norm(nick.split("|")[-1])}
+    return {x for x in out if x}
+
+
+def present(user, name, keys):
+    """The hub player is in the server if a member's name matches the hub username or the sheet name, or one contains
+    the other (4+ letters both, so 'innitbruv42' finds 'innitbruv420' but short names don't match by accident)."""
+    want = {x for x in (norm(user), norm(name)) if x}
+    for k in want:
+        if k in keys["exact"]:
+            return True
+        if len(k) >= 4 and any(len(c) >= 4 and (k in c or c in k) for c in keys["all"]):
+            return True
+    return False
 
 
 def run(cfg, tok, api, NoAccess, guild, path, hub=None):
@@ -31,6 +58,8 @@ def run(cfg, tok, api, NoAccess, guild, path, hub=None):
         print(f"Left players: only {len(members)} members read, skipped.")
         return
     here = {m["user"]["username"].lower() for m in members}
+    keys = {"exact": set().union(*(names_of(m) for m in members))}
+    keys["all"] = keys["exact"]
     banned = None
     try:
         banned, b_after = set(), "0"
@@ -50,7 +79,7 @@ def run(cfg, tok, api, NoAccess, guild, path, hub=None):
     now = int(time.time() * 1000)
     out = []
     for user, name in sorted(hub.items(), key=lambda kv: kv[1].lower()):
-        if user in here:
+        if user in here or present(user, name, keys):   # a slightly different Discord name isn't "left"
             continue
         how = "banned" if banned is not None and user in banned else "left"
         prev = old.get(user) or {}
