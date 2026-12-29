@@ -409,6 +409,12 @@ def main():
             motw.run(cfg, tok, api, NoAccess, GUILD, path)
         except Exception as e:
             print(f"(match of the week skipped: {e})")
+        # 11b) scheduling: read the match threads for the agreed time + caster/official -> out/schedule.json (read only)
+        try:
+            import scheduling
+            scheduling.run(cfg, tok, api, NoAccess, GUILD, path)
+        except Exception as e:
+            print(f"(scheduling skipped: {e})")
         # 12) result graphics for finished series (only once config.json has "results_channel")
         try:
             import results
