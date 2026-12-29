@@ -409,7 +409,7 @@ def main():
             motw.run(cfg, tok, api, NoAccess, GUILD, path)
         except Exception as e:
             print(f"(match of the week skipped: {e})")
-        # 11b) scheduling: read the match threads for the agreed time + caster/official -> out/schedule.json (read only)
+        # 11b) scheduling: read the match threads for the staff ping (agreed time) + caster/official -> out/schedule.json (read only)
         try:
             import scheduling
             scheduling.run(cfg, tok, api, NoAccess, GUILD, path)
