@@ -160,11 +160,31 @@ def do_post(a, tok, channel, roles):
         results.post_recap(d["key"], channel, tok, roles, d.get("note"))
     elif d["what"] == "card":
         results.post_result(d["key"], channel, tok, roles, d.get("note"))
+    elif d["what"] == "recaptext":
+        results.post_recap_text(d["key"], channel, tok, roles, d.get("note"))
+    elif d["what"] == "cardtext":
+        results.post_result_text(d["key"], channel, tok, roles)
     elif d["what"] == "pprank":
         post_pprank(d["key"], channel, tok, d.get("label") or "Player rankings", d.get("note"))
     else:
         raise RuntimeError("unknown post")
     return "Posted"
+
+
+def do_test_post(a, tok, cfg, roles):
+    """A test from the website's Bot Posts tab: the made-up season (?demo&upto=<week>, optionally the v2 design),
+    always posted in the test channel (config demo_channel, else the first of test_channels: far. #test)."""
+    d = a["data"]
+    channel = cfg.get("demo_channel") or (cfg.get("test_channels") or [None])[0]
+    if not channel:
+        raise RuntimeError("no test channel set (config demo_channel / test_channels)")
+    base = results.SITE
+    results.SITE = base.split("?")[0].split("#")[0] + f"?demo&upto={d.get('upto') or 'F3'}" + ("&v2" if d.get("v2") else "")
+    try:
+        do_post(a, tok, channel, roles)
+    finally:
+        results.SITE = base
+    return "Posted in the test channel"
 
 
 def run(cfg, tok, api, NoAccess, guild, path):
@@ -195,6 +215,8 @@ def run(cfg, tok, api, NoAccess, guild, path):
                 res = do_react(a, tok, test, path)
             elif a["type"] == "delete_thread":
                 res = do_delete(a, tok, path)
+            elif a["type"] == "post" and (a.get("data") or {}).get("test"):
+                res = do_test_post(a, tok, cfg, roles)
             elif a["type"] == "post":
                 if not channel:
                     raise RuntimeError("no post channel set (config staff_post_channel)")
