@@ -29,6 +29,7 @@ UA = "MLCSTradeBot (local, 1.0)"
 API = "https://discord.com/api/v10"
 LOGO = "MLCSLogoS1:1585445746864296118"
 MLCS_GUILD = "1486451046053183621"
+TX_CHANNEL = "1502469570215022632"
 
 
 def origin():
@@ -76,20 +77,52 @@ def save_json(path, name, data):
 
 
 def do_react(a, tok, test, path):
+    """A website approval / exception counts straight away (out/staff_reacts.json, read by bot.check_approvals), the
+    same as a staff reaction in Discord. In test mode the real message isn't touched: the reaction is remembered and
+    added in #transactions once test mode is switched off (react_later)."""
     d, by = a["data"], a["by_name"]
-    if test:   # a copy of the roster move in the test channel, with the reaction the real one would get
+    done = load_json(path, "out/staff_reacts.json", {})
+    w = done.setdefault(d["message"], {})
+    w[d["kind"]] = by
+    w["channel"] = d["channel"]
+    if test:
+        if d["kind"] not in w.setdefault("unreacted", []):
+            w["unreacted"].append(d["kind"])
+        save_json(path, "out/staff_reacts.json", done)   # counts now, even if the test copy below fails
         link = f"https://discord.com/channels/{MLCS_GUILD}/{d['channel']}/{d['message']}"
         verb = "approved" if d["kind"] == "approve" else "marked as an exception (🆓)"
         quoted = "\n".join("> " + x for x in (d.get("text") or "").splitlines()[:6])
-        m = call(tok, "POST", f"/channels/{test}/messages", {"content": f"🧪 **Test:** **{by}** {verb} this roster move on the website\n{quoted}\n<{link}>",
-                                                            "allowed_mentions": {"parse": []}})
-        react(tok, test, m["id"], d["kind"])
-        return "Test mode: shown in the test channel (the real move wasn't touched)"
+        try:   # a copy of the roster move in the test channel, with the reaction the real one would get
+            m = call(tok, "POST", f"/channels/{test}/messages", {"content": f"🧪 **Test:** **{by}** {verb} this roster move on the website\n{quoted}\n<{link}>",
+                                                                "allowed_mentions": {"parse": []}})
+            react(tok, test, m["id"], d["kind"])
+        except Exception as e:
+            print(f"Staff: test copy failed ({e})")
+        return "Counts on the website now · test mode: the real #transactions message gets the reaction once test mode is off"
     react(tok, d["channel"], d["message"], d["kind"])
-    done = load_json(path, "out/staff_reacts.json", {})
-    done.setdefault(d["message"], {})[d["kind"]] = by
     save_json(path, "out/staff_reacts.json", done)
     return "Reacted in #transactions"
+
+
+def react_later(tok, path):
+    """Out of test mode: put the reactions for approvals made on the website during test mode on the real messages."""
+    done = load_json(path, "out/staff_reacts.json", {})
+    changed = False
+    for msg, w in done.items():
+        for kind in list(w.get("unreacted") or []):
+            try:
+                react(tok, w.get("channel") or TX_CHANNEL, msg, kind)
+                print(f"Staff: added the {kind} reaction from test mode on {msg}")
+            except urllib.error.HTTPError as e:
+                if e.code != 404:   # message deleted: nothing to react to
+                    print(f"Staff: couldn't react on {msg} ({e})")
+                    continue
+            w["unreacted"].remove(kind)
+            changed = True
+        if "unreacted" in w and not w["unreacted"]:
+            del w["unreacted"]
+    if changed:
+        save_json(path, "out/staff_reacts.json", done)
 
 
 def do_delete(a, tok, path):
@@ -143,6 +176,8 @@ def run(cfg, tok, api, NoAccess, guild, path):
         print(f"Staff: couldn't reach the website ({e})")
         return
     info = {"test": bool(test)}
+    if not test:
+        react_later(tok, path)
     roles = {}
     if channel:
         try:
