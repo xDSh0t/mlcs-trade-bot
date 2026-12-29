@@ -8,7 +8,10 @@ The league lives on the website (mlcs-website.pages.dev, Power Ranking Team tab;
        trade, pickup  -> #pr-fantasy-log, as they happen
        draft_done     -> #pr-fantasy-log: every team after the draft
        lineups        -> #pr-fantasy-log: everyone's locked lineup + captain at each deadline
-  3. posts the leaderboard in #pr-fantasy-board 12 hours after each fantasy week's games end.
+       draft_skip     -> #pr-fantasy-log: the admin skipped someone's pick (no ping)
+  3. during the slow draft (config "prt_draft_pings": true): pings whoever is up in #pr-fantasy-log, then again every
+     6 hours they're still up, but never between midnight and 10 AM US Eastern (a ping due then waits until 10 AM).
+  4. posts the leaderboard in #pr-fantasy-board 12 hours after each fantasy week's games end.
 
 config.json:
   "prt_channels": {"offers": id, "log": id, "board": id}, "prt_role": role id,
@@ -31,6 +34,8 @@ UA = "MLCSTradeBot (local, 1.0)"
 LINKS = "https://mlcs-website.pages.dev/"   # buttons always point at the real website
 MOCK_NOTE = ""   # test posts look exactly like the real ones
 EXAMPLE_NOTE = chr(10) + "-# Example post (made-up league) to show what this channel will look like. The real league starts after the draft."
+REMIND_MS = 6 * 3600 * 1000      # slow draft: remind whoever is up every 6 hours
+QUIET_ET = (0, 10)               # ...but never from midnight to 10 AM US Eastern
 BOARD_DELAY = 12 * 3600 * 1000   # leaderboard: 12 h after a fantasy week's last games (score reports usually in by then)
 
 
@@ -103,6 +108,51 @@ def graphic(spec):
     return png, meta
 
 
+def et_hour(ms):
+    """Hour of the day in US Eastern time (EDT from the 2nd Sunday of March to the 1st Sunday of November, 2 AM)."""
+    import datetime as dt
+    t = dt.datetime.fromtimestamp(ms / 1000, dt.timezone.utc)
+    def nth_sunday(y, m, n):
+        d = dt.datetime(y, m, 1, tzinfo=dt.timezone.utc)
+        return d + dt.timedelta(days=(6 - d.weekday()) % 7 + 7 * (n - 1))
+    start = nth_sunday(t.year, 3, 2) + dt.timedelta(hours=7)    # 2 AM EST = 7 AM UTC
+    end = nth_sunday(t.year, 11, 1) + dt.timedelta(hours=6)     # 2 AM EDT = 6 AM UTC
+    return (t + dt.timedelta(hours=-4 if start <= t < end else -5)).hour
+
+
+def mention(cfg, u):
+    """(text, user ids) to ping a member; in test mode ("prt_ping_only") only that user is ever pinged."""
+    only = cfg.get("prt_ping_only")
+    if only:
+        return (f"<@{only}> (for **{u['name']}**)" if only != u["id"] else f"<@{only}>"), [only]
+    return f"<@{u['id']}>", [u["id"]]
+
+
+def draft_pings(cfg, tok, ch, draft, state, path, now=None, note=""):
+    """The slow draft's turn ping + a reminder every 6 hours, never between midnight and 10 AM ET."""
+    now = now or time.time() * 1000
+    if not draft or now < draft["start"] or not cfg.get("prt_draft_pings"):
+        return None
+    last = state.get("draft_ping") or {}
+    turn = last.get("no") != draft["no"]
+    due = draft["since"] if turn else last["at"] + REMIND_MS
+    if now < due or QUIET_ET[0] <= et_hour(now) < QUIET_ET[1]:
+        return None
+    who, users = mention(cfg, draft["owner"])
+    L = max(1, draft["total"] // max(1, draft["rounds"]))
+    nxt = ", ".join(f"**{x['name']}**" for x in draft.get("next", []))
+    if turn:
+        text = f"⏰ {who} you're up in the PR Team draft! Pick **#{draft['no']}** of {draft['total']} (round {(draft['no'] - 1) // L + 1}). Pick whenever you're ready on the website." + (f"\n-# Up next: {nxt}" if nxt else "")
+    else:
+        h = int((now - draft["since"]) // 3600000)
+        text = f"⏰ {who} reminder: you've been up for **{h}h** in the PR Team draft (pick **#{draft['no']}** of {draft['total']}). The admin can skip a pick that's held up too long." + (f"\n-# Up next: {nxt}" if nxt else "")
+    post(tok, ch["log"], text + note, None, users, ("Make your pick", LINKS + "#prteam/draft"))
+    state["draft_ping"] = {"no": draft["no"], "at": now}
+    save(path, state)
+    print(f"PR fantasy: draft {'turn' if turn else 'reminder'} ping for pick #{draft['no']} ({draft['owner']['name']})")
+    return text
+
+
 def names(ps):
     return " + ".join(f"**{p['name']}**" for p in ps) or "nobody"
 
@@ -143,6 +193,8 @@ def compose(e, ch, cfg, periods):
     if t == "draft_done":
         return (ch["log"], "📋 **The PR Team draft is done!** Here's every team. Set your starting 3 (under the 4,675 cap) and captain, then confirm your lineup on the website before the deadline.",
                 "draft", [], ("Set your lineup", site + "#prteam/team"))
+    if t == "draft_skip":
+        return (ch["log"], f"⏭ **Pick #{d['no']} skipped** · {nm(d['member'])} took too long, so the admin skipped their pick. They'll sign a free agent for it after the draft.", None, [], None)
     if t == "lineups":
         p = next((x for x in periods if x["key"] == d["week"]), {"label": d["week"]})
         return (ch["log"], f"🔒 **{p['label']} lineups are locked** · captains score ×1.5", f"lineups/{d['week']}", [], ("Full teams on the website", site + "#prteam/home"))
@@ -210,8 +262,12 @@ def run(cfg, tok, api, NoAccess, guild, path, channel_override=None, force_board
                 os.remove(png)
     if posted:
         site_api(tok, "bot", {"ack": posted})
-    # weekly leaderboard
     state, now = load(path), time.time() * 1000
+    try:   # slow draft: whoever is up
+        draft_pings(cfg, tok, ch, got.get("draft"), state, path, now, note)
+    except Exception as ex:
+        print(f"PR fantasy: couldn't send the draft ping: {ex}")
+    # weekly leaderboard
     st = json.load(urllib.request.urlopen(urllib.request.Request(origin() + "/api/prt/state", headers={"User-Agent": UA}), timeout=60))
     for p in st["periods"]:
         if p["key"] in state["boards"] or not st["lineups"].get(p["key"]) or (now < p["endAt"] + BOARD_DELAY and not force_board):
