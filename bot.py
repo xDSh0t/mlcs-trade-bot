@@ -385,6 +385,12 @@ def main():
         fa = free_agents(cfg, tok, hub)
         if fa is not None:
             write_if_changed("out/free_agents.json", json.dumps(fa, indent=1, ensure_ascii=False) + "\n")
+        # 7b) players who left the server or were banned -> out/left_players.json (the website's Health tab; nobody is pinged)
+        try:
+            import members
+            members.run(cfg, tok, api, NoAccess, GUILD, path, hub)
+        except (Exception, SystemExit) as e:
+            print(f"(left players skipped: {e})")
         # 8) community Pick'Ems + fan power rankings from the share images posted in the Pick'Ems channels
         try:
             import community
