@@ -172,14 +172,14 @@ def do_post(a, tok, channel, roles):
 
 
 def do_test_post(a, tok, cfg, roles):
-    """A test from the website's Bot Posts tab: the made-up season (?demo&upto=<week>, optionally the v2 design),
+    """A test from the website's Bot Posts tab: the made-up season (?demo&upto=<week>, the v2 design unless the old v1 one was picked),
     always posted in the test channel (config demo_channel, else the first of test_channels: far. #test)."""
     d = a["data"]
     channel = cfg.get("demo_channel") or (cfg.get("test_channels") or [None])[0]
     if not channel:
         raise RuntimeError("no test channel set (config demo_channel / test_channels)")
     base = results.SITE
-    results.SITE = base.split("?")[0].split("#")[0] + f"?demo&upto={d.get('upto') or 'F3'}" + ("&v2" if d.get("v2") else "")
+    results.SITE = base.split("?")[0].split("#")[0] + f"?demo&upto={d.get('upto') or 'F3'}" + ("" if d.get("v2", True) else "&v1")
     try:
         do_post(a, tok, channel, roles)
     finally:
