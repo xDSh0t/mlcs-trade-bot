@@ -9,6 +9,8 @@ config.json:  "motw_channel": channel for the polls, "motw_hours": how long a po
 Match threads: when the week starts the bot also opens a private thread per series in "thread_channel" with the league's
 match thread message, pinging both teams' roles, then edits in MLCS Caster / Officials / Staff so they're added without a ping.
 Mock now:  python motw.py --mock S1G1 <channel id> [poll hours]   (poll + match threads)
+Showmatch: python motw.py --showmatch <channel id> PHI NY "Saturday, January 2nd at 8:00 PM EST" [--yes]
+           one private thread like a match thread; without --yes it only prints a preview.
 """
 import datetime as dt
 import json
@@ -126,6 +128,46 @@ def threads(tok, channel, pre, mock=False, have=None):
         out[m["key"]] = th["id"]
     print(f"Match threads: {len(out)} opened for {pre}.")
     return {"pre": pre, "channel": channel, "guild": info.get("guild_id"), "threads": out, "mock": mock}
+
+
+def showmatch_text(a, b, ping, when, staff):
+    return (f"Welcome to the MLCS Season 1 Official Showmatch\n{ping(a)} Vs. {ping(b)}\n\n"
+            f"This showmatch will be played on {when}.\n\n"
+            f"PLEASE ENSURE THAT PLAYER ANONYMIZATION IS DISABLED\n\n"
+            + (staff + "\n\n" if staff else "") + "Best of Luck!")
+
+
+def showmatch(tok, channel, a, b, when, post=False):
+    """A one-off private thread for a showmatch (not a league series): same as a match thread, the message pings both
+    teams' roles, then is edited to add MLCS Caster / Officials / Staff without a ping. `a`/`b` are team names or
+    abbreviations (PHI, NY...), `when` is the text after "played on". Without post=True it only prints a preview."""
+    import bot
+    import results
+    full = lambda t: bot.TEAM_NAMES.get(t.upper(), t)
+    a, b = full(a), full(b)
+    ab = {v: k for k, v in bot.TEAM_NAMES.items()}
+    name = f"{ab.get(a, a)} vs {ab.get(b, b)} · Showmatch"
+    info = call(tok, "GET", f"/channels/{channel}")
+    test = str(channel) in {str(c) for c in [results._cfg().get("test_channel"), *(results._cfg().get("test_channels") or [])] if c}
+    roles = {r["name"].lower(): r["id"] for r in call(tok, "GET", f"/guilds/{info['guild_id']}/roles")}
+    missing = [t for t in (a, b, *STAFF_ROLES) if t.lower() not in roles]
+    if missing:
+        raise SystemExit(f"Showmatch: no role named {', '.join(missing)} in that server, nothing made.")
+    ping = lambda t: f"<@&{roles[t.lower()]}>" if not test else f"@{t}"
+    rids, sids = [roles[a.lower()], roles[b.lower()]], [roles[r.lower()] for r in STAFF_ROLES]
+    staff = "\n".join(f"<@&{i}>" for i in sids)
+    if not post:
+        print(f"PREVIEW (nothing posted) · #{info.get('name')} · thread \"{name}\" · private\n--- first message (pings {a} + {b}):\n"
+              + showmatch_text(a, b, lambda t: '@' + t, when, "") + f"\n--- then edited to (adds {', '.join(STAFF_ROLES)} without a ping):\n"
+              + showmatch_text(a, b, lambda t: '@' + t, when, "\n".join('@' + r for r in STAFF_ROLES)) + "\n--- add --yes to make it.")
+        return None
+    th = call(tok, "POST", f"/channels/{channel}/threads", {"name": name[:100], "type": 12, "invitable": False, "auto_archive_duration": 10080})
+    text, allowed = results.test_safe(channel, showmatch_text(a, b, ping, when, ""), rids)
+    msg = call(tok, "POST", f"/channels/{th['id']}/messages", {"content": text, "allowed_mentions": allowed})
+    if not test:   # in a test channel only the test people are added, never the staff roles
+        call(tok, "PATCH", f"/channels/{th['id']}/messages/{msg['id']}", {"content": showmatch_text(a, b, ping, when, staff), "allowed_mentions": {"parse": [], "roles": rids + sids}})
+    print(f"Showmatch thread made: {name} ({th['id']}).")
+    return {"a": a, "b": b, "when": when, "channel": channel, "guild": info.get("guild_id"), "thread": th["id"], "at": int(time.time())}
 
 
 def team_of(tok, guild, uid, roles, cache):
@@ -260,5 +302,13 @@ if __name__ == "__main__":
             state["weeks"][sys.argv[2]] = e
         state.setdefault("threads", {})[sys.argv[2]] = threads(tok, sys.argv[3], sys.argv[2], mock=True)
         save(here, state)
+    elif len(sys.argv) >= 6 and sys.argv[1] == "--showmatch":
+        import bot
+        here = bot.path
+        e = showmatch(bot.token(), sys.argv[2], sys.argv[3], sys.argv[4], sys.argv[5], post="--yes" in sys.argv[6:])
+        if e:
+            state = load(here)
+            state.setdefault("showmatches", []).append(e)
+            save(here, state)
     else:
         print(__doc__)
