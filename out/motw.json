@@ -1,4 +1,17 @@
 {
-  "weeks": {},
-  "threads": {}
+ "weeks": {},
+ "threads": {},
+ "showmatches": [
+  {
+   "a": "Philadelphia Phantoms",
+   "b": "New York Knights",
+   "when": "Saturday, January 2nd at 8:00 PM EST",
+   "channel": "1498206778465321041",
+   "guild": "1486451046053183621",
+   "thread": "1587943468469329970",
+   "at": 1798665627,
+   "test": false,
+   "by": "Dan-gle Bells"
+  }
+ ]
 }
