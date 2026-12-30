@@ -142,6 +142,21 @@ def do_delete(a, tok, path):
     return res
 
 
+def do_showmatch(a, tok, cfg, path):
+    """A showmatch thread from Match Ops on the website: in "showmatch_channel" (#matchthreads), or with test on in the
+    test channel (role pings become text there and only the test people are added)."""
+    import motw
+    d = a["data"]
+    channel = (cfg.get("test_channel") or (cfg.get("test_channels") or [None])[0]) if d.get("test") else cfg.get("showmatch_channel")
+    if not channel:
+        raise RuntimeError("no showmatch channel set (config showmatch_channel)")
+    e = motw.showmatch(tok, channel, d["a"], d["b"], d["when"], post=True)
+    state = load_json(path, "out/motw.json", {"weeks": {}})
+    state.setdefault("showmatches", []).append({**e, "test": bool(d.get("test")), "by": a.get("by_name")})
+    save_json(path, "out/motw.json", state)
+    return f"Thread made · {e['guild']}/{e['thread']}"
+
+
 def post_pprank(key, channel, tok, label, note):
     m = results.dom_json(key, "cardmeta") or {}
     png = os.path.join(tempfile.gettempdir(), "mlcs-pprank.png")
@@ -215,6 +230,8 @@ def run(cfg, tok, api, NoAccess, guild, path):
                 res = do_react(a, tok, test, path)
             elif a["type"] == "delete_thread":
                 res = do_delete(a, tok, path)
+            elif a["type"] == "showmatch":
+                res = do_showmatch(a, tok, cfg, path)
             elif a["type"] == "post" and (a.get("data") or {}).get("test"):
                 res = do_test_post(a, tok, cfg, roles)
             elif a["type"] == "post":

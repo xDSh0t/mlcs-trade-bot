@@ -132,7 +132,7 @@ def threads(tok, channel, pre, mock=False, have=None):
 
 def showmatch_text(a, b, ping, when, staff):
     return (f"Welcome to the MLCS Season 1 Official Showmatch\n{ping(a)} Vs. {ping(b)}\n\n"
-            f"This showmatch will be played on {when}.\n\n"
+            f"This showmatch will be played on {when}. You must use the Team Voice Channels provided in the MLCS Server.\n\n"
             f"PLEASE ENSURE THAT PLAYER ANONYMIZATION IS DISABLED\n\n"
             + (staff + "\n\n" if staff else "") + "Best of Luck!")
 
