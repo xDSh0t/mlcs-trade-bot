@@ -169,6 +169,19 @@ def post_pprank(key, channel, tok, label, note):
         os.remove(png)
 
 
+def post_gfx(key, channel, tok, label, note):
+    """Any graphic from the website's graphics studio (gfx/<type>/<arg>): screenshot it and post it."""
+    m = results.dom_json(key, "cardmeta") or {}
+    png = os.path.join(tempfile.gettempdir(), "mlcs-gfx.png")
+    results._run([f"--screenshot={png}"], results.SITE + "#" + key, height=m.get("height") or 1000, width=1280 if key.startswith("gfx/thumb/") else None)
+    if not os.path.exists(png) or os.path.getsize(png) < 5000:
+        raise RuntimeError("no screenshot of the graphic")
+    try:
+        return results.post(tok, channel, f"🖼 **{m.get('label') or label}**" + (f"\n{note}" if note else ""), png, [])
+    finally:
+        os.remove(png)
+
+
 def do_post(a, tok, channel, roles):
     d = a["data"]
     if d["what"] == "recap":
@@ -181,6 +194,8 @@ def do_post(a, tok, channel, roles):
         results.post_result_text(d["key"], channel, tok, roles)
     elif d["what"] == "pprank":
         post_pprank(d["key"], channel, tok, d.get("label") or "Player rankings", d.get("note"))
+    elif d["what"] == "gfx":
+        post_gfx(d["key"], channel, tok, d.get("label") or "MLCS", d.get("note"))
     else:
         raise RuntimeError("unknown post")
     return "Posted"
@@ -224,7 +239,10 @@ def run(cfg, tok, api, NoAccess, guild, path):
         except Exception as e:
             print(f"Staff: can't see the post channel {channel} ({e})")
     done = []
+    import time as _t
     for a in got.get("actions", []):
+        if (a.get("data") or {}).get("at") and _t.time() * 1000 < a["data"]["at"]:
+            continue   # a scheduled post: not yet
         try:
             if a["type"] == "react":
                 res = do_react(a, tok, test, path)

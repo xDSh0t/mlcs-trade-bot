@@ -34,10 +34,10 @@ def chrome():
     raise RuntimeError("Chrome not found (set CHROME to its path)")
 
 
-def _run(args, url, height=675):
+def _run(args, url, height=675, width=None):
     prof = tempfile.mkdtemp(prefix="mlcs-card-")
     try:
-        return subprocess.run([chrome(), "--headless=new", "--disable-gpu", "--no-sandbox", "--hide-scrollbars", f"--window-size=1200,{height}",
+        return subprocess.run([chrome(), "--headless=new", "--disable-gpu", "--no-sandbox", "--hide-scrollbars", f"--window-size={width or 1200},{height}",
                                "--virtual-time-budget=30000", f"--user-data-dir={prof}", *args, url],
                               capture_output=True, timeout=180).stdout.decode("utf-8", "replace")
     finally:
