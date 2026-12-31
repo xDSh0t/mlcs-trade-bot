@@ -173,7 +173,8 @@ def post_gfx(key, channel, tok, label, note):
     """Any graphic from the website's graphics studio (gfx/<type>/<arg>): screenshot it and post it."""
     m = results.dom_json(key, "cardmeta") or {}
     png = os.path.join(tempfile.gettempdir(), "mlcs-gfx.png")
-    results._run([f"--screenshot={png}"], results.SITE + "#" + key, height=m.get("height") or 1000, width=1280 if key.startswith("gfx/thumb/") else None)
+    thumb = key.startswith("gfx/thumb/")   # thumbnails: 1280x720 at 2x = 2560x1440
+    results._run([f"--screenshot={png}", *(["--force-device-scale-factor=2"] if thumb else [])], results.SITE + "#" + key, height=720 if thumb else (m.get("height") or 1000), width=1280 if thumb else None)
     if not os.path.exists(png) or os.path.getsize(png) < 5000:
         raise RuntimeError("no screenshot of the graphic")
     try:
@@ -250,6 +251,10 @@ def run(cfg, tok, api, NoAccess, guild, path):
                 res = do_delete(a, tok, path)
             elif a["type"] == "showmatch":
                 res = do_showmatch(a, tok, cfg, path)
+            elif a["type"] == "showmatch_edit":
+                import motw
+                d = a["data"]
+                res = motw.showmatch_edit(tok, d["thread"], d["a"], d["b"], d["when"], test=bool(d.get("test")))
             elif a["type"] == "post" and (a.get("data") or {}).get("test"):
                 res = do_test_post(a, tok, cfg, roles)
             elif a["type"] == "post":

@@ -170,6 +170,36 @@ def showmatch(tok, channel, a, b, when, post=False):
     return {"a": a, "b": b, "when": when, "channel": channel, "guild": info.get("guild_id"), "thread": th["id"], "at": int(time.time())}
 
 
+def showmatch_edit(tok, thread, a, b, when, test=False):
+    """Change a showmatch thread made earlier (from Match Ops on the website): the teams, the time, and the thread name.
+    The bot edits its own first message; an edit never pings anyone, and the roles mentioned stay added to the thread."""
+    import bot
+    import results
+    full = lambda t: bot.TEAM_NAMES.get(t.upper(), t)
+    a, b = full(a), full(b)
+    ab = {v: k for k, v in bot.TEAM_NAMES.items()}
+    info = call(tok, "GET", f"/channels/{thread}")
+    me = call(tok, "GET", "/users/@me")["id"]
+    msgs = [m for m in (call(tok, "GET", f"/channels/{thread}/messages?limit=50") or []) if m["author"]["id"] == me]
+    if not msgs:
+        raise RuntimeError("couldn't find the bot's message in that thread")
+    first = sorted(msgs, key=lambda m: int(m["id"]))[0]
+    roles = {r["name"].lower(): r["id"] for r in call(tok, "GET", f"/guilds/{info['guild_id']}/roles")}
+    missing = [t for t in (a, b, *STAFF_ROLES) if t.lower() not in roles]
+    if missing:
+        raise RuntimeError(f"no role named {', '.join(missing)}")
+    ping = lambda t: f"<@&{roles[t.lower()]}>" if not test else f"@{t}"
+    rids, sids = [roles[a.lower()], roles[b.lower()]], [roles[r.lower()] for r in STAFF_ROLES]
+    if test:
+        text, allowed = results.test_safe(info.get("parent_id") or thread, showmatch_text(a, b, ping, when, ""), rids)
+        body = {"content": text, "allowed_mentions": {"parse": []}}
+    else:
+        body = {"content": showmatch_text(a, b, ping, when, "\n".join(f"<@&{i}>" for i in sids)), "allowed_mentions": {"parse": [], "roles": rids + sids}}
+    call(tok, "PATCH", f"/channels/{thread}/messages/{first['id']}", body)
+    call(tok, "PATCH", f"/channels/{thread}", {"name": f"{ab.get(a, a)} vs {ab.get(b, b)} · Showmatch"[:100]})
+    return f"Thread updated · {info.get('guild_id')}/{thread}"
+
+
 def team_of(tok, guild, uid, roles, cache):
     if uid not in cache:
         try:
