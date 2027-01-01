@@ -92,7 +92,13 @@ def week_title(pre):   # "S1G1" -> "Split 1 Group Stage Week 1"
     return f"{split} Group Stage Week {pre[3]}" if pre[2] == "G" else f"{split} Regionals " + {"R1": "Quarterfinals", "R2": "Quarterfinals", "R3": "Semifinals", "R4": "Grand Final"}[pre[2:4]]
 
 
-def thread_text(pre, m, ping, score, staff, mock):
+def thread_text(pre, m, ping, score, staff, mock, tpl=None):
+    if tpl:   # the message staff set on the website (Match Ops > Match threads): {a} {b} {week} {bo} {scores} {staff}
+        t = (tpl.replace("{a}", ping(m["a"])).replace("{b}", ping(m["b"])).replace("{week}", week_title(pre))
+             .replace("{bo}", str(m["bo"])).replace("{scores}", score))
+        if "{staff}" in t:
+            return t.replace("{staff}", staff + "\n\n" if staff else "")
+        return t + ("\n\n" + staff if staff else "")   # the staff roles always have to be mentioned, or they can't see the thread
     return (f"Welcome to MLCS Season 1 {week_title(pre)}\n{ping(m['a'])} Vs. {ping(m['b'])}\n\n"
             f"This series will be a best of {m['bo']}. Replays must be submitted with a ballchasing link in {score} by the winning team's captain or owner "
             f"by Sunday at 11:59PM EST. You must use the Team Voice Channels provided in the MLCS Server.\n\n"
@@ -100,7 +106,7 @@ def thread_text(pre, m, ping, score, staff, mock):
             + (staff + "\n\n" if staff else "") + "Best of Luck!")
 
 
-def threads(tok, channel, pre, mock=False, have=None):
+def threads(tok, channel, pre, mock=False, have=None, tpl=None):
     """One private thread per series of the week. The message pings both teams (which adds them to the thread), then is
     edited to add the MLCS Caster / Officials / Staff roles: an edit never notifies anyone, but the mention still adds
     those roles to the thread so they can see it. Skips series in `have`."""
@@ -121,10 +127,10 @@ def threads(tok, channel, pre, mock=False, have=None):
         ping = lambda t: f"<@&{roles[t.lower()]}>" if t.lower() in roles and not test else f"@{t}"
         rids = [roles[t.lower()] for t in (m["a"], m["b"]) if t.lower() in roles]
         th = call(tok, "POST", f"/channels/{channel}/threads", {"name": f"{m['ab']} vs {m['bb']} · {m['tab']}"[:100], "type": 12, "invitable": False, "auto_archive_duration": 10080})
-        text, allowed = results.test_safe(channel, thread_text(pre, m, ping, score, "", mock), rids)
+        text, allowed = results.test_safe(channel, thread_text(pre, m, ping, score, "", mock, tpl), rids)
         msg = call(tok, "POST", f"/channels/{th['id']}/messages", {"content": text, "allowed_mentions": allowed})
         if not test:   # in the test channel only the test people are added, never the staff roles
-            call(tok, "PATCH", f"/channels/{th['id']}/messages/{msg['id']}", {"content": thread_text(pre, m, ping, score, staff, mock), "allowed_mentions": {"parse": [], "roles": rids + sids}})
+            call(tok, "PATCH", f"/channels/{th['id']}/messages/{msg['id']}", {"content": thread_text(pre, m, ping, score, staff, mock, tpl), "allowed_mentions": {"parse": [], "roles": rids + sids}})
         out[m["key"]] = th["id"]
     print(f"Match threads: {len(out)} opened for {pre}.")
     return {"pre": pre, "channel": channel, "guild": info.get("guild_id"), "threads": out, "mock": mock}
@@ -276,6 +282,26 @@ def staff_dates():
         print(f"MOTW: staff dates unavailable, using the built-in calendar ({e})")
 
 
+def staff_threads():
+    """Match thread settings staff set on the website (Match Ops > Match threads): {"def": message, "weeks": {"S1G1": {"open", "text"}}}."""
+    import results
+    u = urllib.parse.urlparse(results.SITE)
+    try:
+        req = urllib.request.Request(f"{u.scheme}://{u.netloc}/api/staff/threads", headers={"User-Agent": "MLCSTradeBot (local, 1.0)"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            c = json.load(r)
+        return c if isinstance(c, dict) else {}
+    except Exception as e:
+        print(f"Match threads: website settings unavailable, using the standard message and Monday 12:00 AM ({e})")
+        return {}
+
+
+def et_time(s):   # "2027-01-10 20:00" (US Eastern) -> UTC epoch seconds
+    d = dt.datetime.fromisoformat(s.replace(" ", "T"))
+    dst = dt.datetime(d.year, 3, 8) <= d < dt.datetime(d.year, 11, 1)
+    return (d + dt.timedelta(hours=4 if dst else 5)).replace(tzinfo=dt.timezone.utc).timestamp()
+
+
 def run(cfg, tok, api, NoAccess, guild, path):
     channel = cfg.get("motw_channel")
     if not channel:
@@ -303,15 +329,21 @@ def run(cfg, tok, api, NoAccess, guild, path):
                 changed = True
     # match threads: every series of the current week, including ones whose teams are only known mid-week (lower bracket)
     tch = cfg.get("thread_channel")
+    tcfg = staff_threads() if tch else {}
     for pre, day in WEEK_START.items():
-        start = et_monday_midnight(day)
-        if not (tch and start <= now < start + 7 * 86400):
+        monday = et_monday_midnight(day)
+        wk = (tcfg.get("weeks") or {}).get(pre) or {}
+        try:   # staff can move when a week's threads open (e.g. Sunday evening); they stay open for new series until the week ends
+            start = et_time(wk["open"]) if wk.get("open") else monday
+        except Exception:
+            start = monday
+        if not (tch and start <= now < max(monday + 7 * 86400, start + 86400)):
             continue
         ct = state["threads"].get(pre)
         if ct and ct.get("mock"):
             ct = None
         try:
-            new = threads(tok, tch, pre, have=(ct or {}).get("threads"))
+            new = threads(tok, tch, pre, have=(ct or {}).get("threads"), tpl=wk.get("text") or tcfg.get("def"))
             if new["threads"] or not ct:
                 state["threads"][pre] = {**(ct or new), "threads": {**((ct or {}).get("threads") or {}), **new["threads"]}, "mock": False}
                 changed = True
