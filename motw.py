@@ -6,7 +6,7 @@ that series as Match of the Week on the Schedule, Standings, team pages, result 
 
 config.json:  "motw_channel": channel for the polls, "motw_hours": how long a poll runs (default 24),
               "team_guild": server whose team roles say which team a voter is on (default: the MLCS server).
-Match threads: when the week starts the bot also opens a private thread per series in "thread_channel" with the league's
+Match threads: the Sunday before each week at 8:00 PM ET (or the time staff set in Match Ops) the bot opens a private thread per series in "thread_channel" with the league's
 match thread message, pinging both teams' roles, then edits in MLCS Caster / Officials / Staff so they're added without a ping.
 Mock now:  python motw.py --mock S1G1 <channel id> [poll hours]   (poll + match threads)
 Showmatch: python motw.py --showmatch <channel id> PHI NY "Saturday, January 2nd at 8:00 PM EST" [--yes]
@@ -333,10 +333,13 @@ def run(cfg, tok, api, NoAccess, guild, path):
     for pre, day in WEEK_START.items():
         monday = et_monday_midnight(day)
         wk = (tcfg.get("weeks") or {}).get(pre) or {}
-        try:   # staff can move when a week's threads open (e.g. Sunday evening); they stay open for new series until the week ends
-            start = et_time(wk["open"]) if wk.get("open") else monday
+        # threads open the Sunday before the week at 8:00 PM ET, unless staff picked another time on the website;
+        # they stay open for new series (e.g. lower bracket teams found mid-week) until the week ends
+        sunday = et_time((dt.date.fromisoformat(day) - dt.timedelta(days=1)).isoformat() + " 20:00")
+        try:
+            start = et_time(wk["open"]) if wk.get("open") else sunday
         except Exception:
-            start = monday
+            start = sunday
         if not (tch and start <= now < max(monday + 7 * 86400, start + 86400)):
             continue
         ct = state["threads"].get(pre)
